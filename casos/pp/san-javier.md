@@ -10,7 +10,7 @@ recursoPendiente: Sin determinar
 firmeza: Sin determinar
 estado: desconocido
 descripcion: |-
-  La adjudicación a FCC Aqualia del servicio de agua y alcantarillado de San Javier fue anulada por el TACRC el 14 de diciembre de 2023 por defectos del procedimiento, entre ellos la falta de autorización e identificación del asesoramiento externo y de motivación del informe publicado. La sentencia 400/2025 del TSJ de Murcia confirmó la anulación; no se ha obtenido su PDF original ni verificado firmeza o recursos posteriores. Según la comunicación municipal de marzo de 2024, la Fiscalía archivó la denuncia de Pleamar sobre la licitación, sin que se haya obtenido el decreto original. Esto no equivale a validar el procedimiento administrativo ni a una absolución penal de todas las conductas denunciadas. En 2026 se devolvió la garantía de Aqualia y se documentaron actuaciones preparatorias de un nuevo expediente. No se ha verificado su adjudicación posterior ni el desenlace de las informaciones sobre la contratación de defensa jurídica. El valor de la concesión y los gastos de abogados no se consideran daño público acreditado.
+  La adjudicación a FCC Aqualia del servicio de agua y alcantarillado de San Javier fue anulada por el TACRC el 14 de diciembre de 2023 por defectos del procedimiento, entre ellos la falta de autorización e identificación del asesoramiento externo y de motivación del informe publicado. La sentencia 400/2025 del TSJ de Murcia confirmó la anulación; el alcalde anunció en noviembre de 2025 que el Ayuntamiento [no recurriría al Supremo y volvería a licitar el servicio](https://www.laverdad.es/murcia/sanjavier/alcalde-san-javier-descarta-supremo-licitara-vez-20251112230944-nt.html). No se dispone del original de la sentencia ni de una declaración de firmeza. Según la comunicación municipal de marzo de 2024, la Fiscalía archivó la denuncia de Pleamar sobre la licitación, sin que se haya obtenido el decreto original. Esto no equivale a validar el procedimiento administrativo ni a una absolución penal de todas las conductas denunciadas. En 2026 se devolvió la garantía de Aqualia y se documentaron actuaciones preparatorias de un nuevo expediente. No se ha verificado su adjudicación posterior ni el desenlace de las informaciones sobre la contratación de defensa jurídica. El valor de la concesión y los gastos de abogados no se consideran daño público acreditado.
 
   El expediente de contratación **1419/2022** dio lugar a una licitación publicada el **31 de enero de 2023**. La [resolución TACRC 1596/2023](https://www.hacienda.gob.es/tacrc/resoluciones/a%C3%B1o%202023/recurso%201545%20mu%20115-2023%20%28res%201596%29%2014-12-2023.pdf) recoge un valor estimado de **224.251.491,37 euros**, que no debe confundirse con daño público, pagos ejecutados, presupuesto con impuestos, inversiones ofertadas o garantías. Tampoco se presenta como probado que una oferta de inversión superior a cierto umbral equivaliera automáticamente a un sobreprecio del servicio.
 
@@ -162,6 +162,14 @@ cronologia:
     urls:
       - https://www.iberley.es/jurisprudencia/sentencia-contencioso-administrativo-tribunal-superior-justicia-sala-lo-contencioso-administrativo-seccion-primera-30-10-25-48719605
       - https://www.hacienda.gob.es/tacrc/resoluciones/a%C3%B1o%202026/recurso%201885-2025%20val%20368-2025%20%28res%20306%29%2019-02-2026.pdf
+  - fecha: '2025-11-11'
+    titulo: El Ayuntamiento descarta recurrir al Supremo
+    descripcion: El alcalde comunica a La Verdad que no se recurrirá la sentencia del TSJ y que se licitará de nuevo
+      el servicio de agua y alcantarillado, para evitar años de espera. Atribuye la anulación a un defecto formal.
+    type: contratación
+    relevancia: media
+    urls:
+      - https://www.laverdad.es/murcia/sanjavier/alcalde-san-javier-descarta-supremo-licitara-vez-20251112230944-nt.html
   - fecha: '2026-02-12'
     titulo: El Ayuntamiento informa de la devolución de la garantía de Aqualia
     descripcion: La nota municipal sobre el pleno de febrero comunica la devolución de 11.212.548,69 euros depositados

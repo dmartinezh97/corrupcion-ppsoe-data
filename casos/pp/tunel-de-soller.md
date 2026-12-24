@@ -12,7 +12,7 @@ estado: Absoluciones; cohecho prescrito
 descripcion: |-
   La causa penal examinó la concesión del túnel de Sóller y la entrega de 50 millones de pesetas por su adjudicatario, Antoni Cuart, con fondos destinados a pagos del PP balear. Gabriel Cañellas y José Antonio Berastáin fueron absueltos por prescripción del cohecho; la prevaricación no quedó establecida. Jeroni Saiz fue absuelto de prevaricación. La sentencia 1417/1998 del Supremo, de 16 de diciembre, estimó parcialmente el recurso de Izquierda Unida respecto de Cuart, apreció también en su conducta cohecho y lo absolvió por prescripción en una segunda sentencia. No hubo condena penal ejecutable por esos hechos. Los 50 millones de pesetas son la dádiva examinada, no un perjuicio patrimonial público cuantificado.
 
-  Debe distinguirse ese proceso del litigio contencioso sobre el rescate de la concesión acordado en 2017: el Supremo confirmó su anulación en julio de 2023. Se han verificado ambas sentencias del Supremo, pero falta el original autónomo de la sentencia penal balear de 1997, el testimonio de firmeza y la liquidación económica final del rescate. No está acreditada su ejecución al 17 de octubre de 2026.
+  Debe distinguirse ese proceso del litigio contencioso sobre el rescate de la concesión acordado en 2017: el Supremo confirmó su anulación en julio de 2023. Se han verificado ambas sentencias del Supremo, pero faltan el original autónomo de la sentencia penal balear de 1997 y el testimonio de firmeza. En noviembre de 2026 se conoció que un juzgado de Palma había fijado en unos 16,9 millones de euros la cantidad adicional que el Consell de Mallorca debe pagar a la concesionaria por ese rescate; la decisión no era firme.
 
   ### Hechos y decisiones penales
 
@@ -28,7 +28,11 @@ descripcion: |-
 
   La apertura del túnel el 19 de febrero de 1997 fue un hito de la obra, no una resolución penal. El rescate aprobado por el Consell en 2017 generó un litigio contencioso-administrativo propio. La sentencia 1097/2023 del Supremo, de 25 de julio, confirmó su anulación. En sus antecedentes recoge el importe de 16.288.200,50 euros fijado en el acuerdo de diciembre de 2017: es una indemnización administrativa prevista en el rescate, no el soborno de 1989 ni una responsabilidad civil penal. No se suman ambas cantidades.
 
-  Europa Press informó el 16 de enero de 2025 de que la concesionaria reclamaba 11,9 millones adicionales a los 16,3 millones abonados en 2017, mientras el Consell defendía una valoración de 13 millones. La previsión de 31,5 millones de la noticia era condicional e incluía intereses estimados, no un importe judicialmente concedido. La información sitúa la sentencia del Supremo en septiembre de 2023; se mantiene como fecha del acto el 25 de julio que consta en el original. La liquidación final y los posibles actos de ejecución posteriores del rescate no se han verificado. Tampoco se dispone del original independiente de la sentencia penal balear de 1997 ni de un testimonio separado de firmeza. Estas lagunas no se cubren suponiendo que no hubo más actuaciones.
+  Europa Press informó el 16 de enero de 2025 de que la concesionaria reclamaba 11,9 millones adicionales a los 16,3 millones abonados en 2017, mientras el Consell defendía una valoración de 13 millones. La previsión de 31,5 millones de la noticia era condicional e incluía intereses estimados, no un importe judicialmente concedido. La información sitúa la sentencia del Supremo en septiembre de 2023; se mantiene como fecha del acto el 25 de julio que consta en el original.
+
+  En noviembre de 2026 un juzgado de lo contencioso-administrativo de Palma resolvió esa disputa a favor de los cálculos de la empresa, según la prensa. Fijó los perjuicios en 28.233.293 euros, en valor de diciembre de 2017. Descontado lo ya pagado quedaban 11.945.092 euros que, actualizados hasta 2022, rondan los 16,9 millones, más intereses legales. El coste total del rescate supera así los 33 millones. [OKDIARIO, contenido del auto](https://okdiario.com/baleares/consell-mallorca-debera-pagar-169-millones-mas-rescate-ilegal-del-tunel-soller-que-llevo-cabo-pacte-izquierdas-20951380) y [Fibwi Diario, cuantía adicional](https://www.fibwidiario.com/baleares/mallorca/consell-mallorca-debera-pagar-casi-17-millones-euros-mas-rescate-tunel-soller/20261116190149327822.html). El Consell anunció que recurriría, según [COPE](https://www.cope.es/emisoras/illes-balears/baleares/mallorca/noticias/consell-mallorca-afronta-factura-33-2-millones-tunel-soller-prepara-limitar-entrada-coches-retos-importantes-legislatura-20261118_3477594.html); no se ha confirmado la presentación del recurso. Es una obligación derivada del rescate de 2017, posterior y ajena al caso penal de los años noventa.
+
+  No se dispone del original independiente de la sentencia penal balear de 1997 ni de un testimonio separado de firmeza. Estas lagunas no se cubren suponiendo que no hubo más actuaciones.
 
   ### Fuentes
 
@@ -157,4 +161,15 @@ cronologia:
   type: recurso
   urls:
   - https://www.europapress.es/illes-balears/noticia-empresa-tunel-soller-pide-12-millones-euros-mas-rescate-anulado-20250116100818.html
+- fecha: '2026-11-16'
+  titulo: Un juzgado fija 16,9 millones más por el rescate anulado
+  descripcion: La prensa informa de un auto de un juzgado de Palma que obliga al Consell de Mallorca a pagar a la concesionaria
+    unos 16,9 millones de euros, más intereses, además de los 16,3 millones abonados en 2017. El auto no era firme
+    y el Consell anunció recurso. Es la fecha de publicación. Pertenece al litigio administrativo sobre el rescate
+    de 2017, no a la causa penal.
+  type: sentencia
+  urls:
+  - https://okdiario.com/baleares/consell-mallorca-debera-pagar-169-millones-mas-rescate-ilegal-del-tunel-soller-que-llevo-cabo-pacte-izquierdas-20951380
+  - https://www.fibwidiario.com/baleares/mallorca/consell-mallorca-debera-pagar-casi-17-millones-euros-mas-rescate-tunel-soller/20261116190149327822.html
+  - https://www.cope.es/emisoras/illes-balears/baleares/mallorca/noticias/consell-mallorca-afronta-factura-33-2-millones-tunel-soller-prepara-limitar-entrada-coches-retos-importantes-legislatura-20261118_3477594.html
 ---

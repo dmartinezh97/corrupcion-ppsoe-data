@@ -23,13 +23,13 @@ descripcion: |-
 
   El procedimiento abreviado se acordó el 26 de julio de 2016. Bárcenas fue tenido por desistido de la acción penal el 14 de septiembre, con reserva de acciones civiles. El juicio oral se abrió el 30 de noviembre de 2017; Fiscalía formuló calificación absolutoria el 25 de enero de 2018 y la mantuvo en el juicio, según los antecedentes judiciales. No se convierte esa postura fiscal en defensa procesal del partido ni se reduce su razonamiento a la propiedad de los equipos. Las reclamaciones de multa de las acusaciones no son penas impuestas ni un coste patrimonial acreditado.
 
-  ### Información disponible a 17 de octubre de 2026
+  ### Información disponible a 24 de diciembre de 2026
 
   La sentencia de apelación está disponible en el CENDOJ y consta de 29 páginas. La identificación nominal se apoya también en la copia nominativa de la sentencia 267/2019, de 74 páginas, recuperada de ARA. No se deducen nombres de los seudónimos del PDF de apelación.
 
   La firmeza consta expresamente en el fallo de 13 de julio de 2020. Persisten la diferencia entre entrega del 19 o 20 de agosto de 2013, el cotejo de los documentos originales de registro y la falta de cotejo integral de los documentos de instrucción y de los fundamentos de primera instancia. La calificación, el resultado y la propiedad de los equipos se explican con los límites de lo probado. La falta de un daño probado no equivale a una cuantificación económica de cero euros.
 
-  Los otros procedimientos de Bárcenas y Kitchen no alteran automáticamente esta absolución. Las declaraciones políticas o noticias posteriores sobre la destrucción de pruebas no sustituyen una resolución que modifique el fallo. No se ha localizado tal modificación hasta la fecha indicada.
+  Los otros procedimientos de Bárcenas y Kitchen no alteran automáticamente esta absolución. En [Kitchen](/casos/pp/kitchen/), sobre el espionaje policial al extesorero, la [Audiencia Nacional condenó a seis acusados el 15 de diciembre de 2026](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-Nacional-condena-a-12-anos-de-carcel-al-exministro-de-Interior-y-al-exsecretario-de-Seguridad-acusados-en-la--operacion-Kitchen--), en una sentencia no firme dictada en otra causa. Las declaraciones políticas o noticias posteriores sobre la destrucción de pruebas no sustituyen una resolución que modifique el fallo. No se ha localizado tal modificación hasta la fecha indicada.
 resumen: Absolución firme del PP y de tres empleados por la destrucción de los discos duros usados por Bárcenas.
   La sentencia de apelación es de 13 de julio de 2020; distingue el borrado acreditado de los elementos delictivos
   no probados.
@@ -66,6 +66,7 @@ tags:
 - daños informáticos investigados
 - encubrimiento investigado
 - absolución firme
+- Luis Bárcenas
 impactoSocial: El procedimiento examinó la responsabilidad penal de un partido como persona jurídica y suscitó debate
   público sobre el borrado de datos en una investigación judicial. El resultado absolutorio no se sustituye por
   juicios sobre una supuesta intención probada de destruir pruebas.

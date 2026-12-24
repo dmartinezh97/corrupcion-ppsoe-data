@@ -15,7 +15,7 @@ descripcion: |-
 
   La Sección Primera de la Audiencia Provincial de Badajoz dictó la sentencia 152/2026 el 14 de julio de 2026. Condenó a David Sánchez a nueve años de inhabilitación especial para empleo o cargo público y sufragio pasivo, como cooperador necesario en la prevaricación relativa a la modificación de su puesto en 2022. Gallardo recibió dos penas de nueve años por la creación y adjudicación inicial y por la modificación posterior; los otros nueve acusados recibieron una pena de nueve años cada uno por distintos bloques de hechos. No se impusieron penas de prisión. Hubo absolución del resto de infracciones imputadas, incluido el tráfico de influencias; el delito de aceptación de nombramiento ilegal atribuido a David Sánchez se había declarado prescrito.
 
-  La sentencia no es firme. En septiembre se conocieron un auto que aclaró el alcance de las inhabilitaciones y el recurso de HazteOir, que pide también condena por tráfico de influencias. En octubre se conocieron las apelaciones de David Sánchez y Gallardo y la de la Fiscalía, que pide absolver a los once condenados. A 15 de octubre no consta una resolución de esas apelaciones. La nueva denuncia de HazteOir contra Gallardo por la plaza de Carrero corresponde a hechos que no fueron enjuiciados respecto de él; no consta aquí su admisión ni un resultado judicial.
+  La sentencia no es firme. En septiembre se conocieron un auto que aclaró el alcance de las inhabilitaciones y el recurso de HazteOir, que pide también condena por tráfico de influencias. En octubre se conocieron las apelaciones de David Sánchez y Gallardo y la de la Fiscalía, que pide absolver a los once condenados. A 22 de diciembre las apelaciones seguían pendientes. La nueva denuncia de HazteOir contra Gallardo por la plaza de Carrero, hechos que no fueron enjuiciados respecto de él, dio lugar a un auto de 10 de diciembre que abre diligencias previas; según el TSJ de Extremadura están en una fase muy inicial y no hay nadie investigado ni citado. Aparte, el Tribunal de Cuentas acordó en noviembre investigar si hubo responsabilidad contable en los salarios de David Sánchez y Carrero, sin prejuzgar que exista.
 
   Los 340.572,36 euros publicados como salarios brutos de David Sánchez no son un perjuicio fijado por la sentencia. El tribunal no hizo pronunciamiento sobre responsabilidad civil por falta de legitimación de las acusaciones populares. Faltan los originales del auto aclaratorio y de los recursos para precisar íntegramente su alcance.
 
@@ -25,11 +25,11 @@ descripcion: |-
 
   Gallardo es condenado como autor por los bloques A y B a dos penas de nueve años de inhabilitación. Elisa Moriano, Cristina Núñez y Félix González lo son como cooperadores necesarios del bloque A. Juana Cinta Calderón, María Emilia Parejo, Francisco Martos y David Sánchez lo son por el bloque B. En el bloque C, Ricardo Cabezas es condenado como autor y Manuel Candalija y Luis María Carrero como cooperadores necesarios. Cada uno de estos diez recibe una pena de nueve años. La posible responsabilidad de Gallardo en el bloque C quedó fuera del juicio por no haber sido oído como investigado sobre esos hechos; no se le puede atribuir una condena ni una absolución de fondo por ese bloque.
 
-  No se impuso prisión ni se fijó responsabilidad civil: el tribunal consideró que las acusaciones populares carecían de legitimación para reclamar la devolución de salarios. Por ello, los 340.572,36 euros publicados como retribuciones brutas de David Sánchez en nueve ejercicios, con años parciales, no se incorporan como daño. Tampoco se agregan a sueldos de otros empleados, presupuestos de actividades, fianzas o costas para construir un coste global.
+  No se impuso prisión ni se fijó responsabilidad civil: el tribunal consideró que las acusaciones populares carecían de legitimación para reclamar la devolución de salarios. Por ello, los 340.572,36 euros publicados como retribuciones brutas de David Sánchez en nueve ejercicios, con años parciales, no se incorporan como daño. El Tribunal de Cuentas rechazó en noviembre archivar las denuncias sobre esos salarios y los de Carrero y remitió el asunto a su Sección de Enjuiciamiento para que un instructor los examine; las cifras que manejan los denunciantes no están fijadas por ninguna resolución. Tampoco se agregan a sueldos de otros empleados, presupuestos de actividades, fianzas o costas para construir un coste global.
 
-  El auto aclaratorio conocido el 16 de septiembre precisa que la inhabilitación afecta a los puestos electivos o discrecionales y que no elimina la condición de funcionario o empleado público que se tuviera previamente. No debe describirse como una prohibición absoluta de cualquier empleo público ni como una pena ya firme. En septiembre se conoció el recurso de HazteOir contra la absolución por tráfico de influencias y una nueva denuncia contra Gallardo por la plaza de Carrero. No se ha acreditado la admisión de esa denuncia.
+  El auto aclaratorio conocido el 16 de septiembre precisa que la inhabilitación afecta a los puestos electivos o discrecionales y que no elimina la condición de funcionario o empleado público que se tuviera previamente. No debe describirse como una prohibición absoluta de cualquier empleo público ni como una pena ya firme. En septiembre se conoció el recurso de HazteOir contra la absolución por tráfico de influencias y una nueva denuncia contra Gallardo por la plaza de Carrero. El 10 de diciembre un juzgado de Badajoz incoó diligencias previas por esa denuncia, sin citar a nadie como investigado.
 
-  En octubre se conocieron las apelaciones de David Sánchez, la Fiscalía y Gallardo. La Fiscalía pide la absolución de los once condenados; las defensas impugnan las condenas, mientras algunas acusaciones pretenden ampliarlas. El 15 de octubre el fiscal superior de Extremadura reiteró la posición absolutoria y anunció que acudiría al Supremo si no prosperaba, lo que no equivale a un recurso de casación ya interpuesto. No consta una resolución de las apelaciones ante el TSJ de Extremadura. Faltan el original del auto aclaratorio y los escritos íntegros de recurso para precisar su alcance y las fechas de presentación. La investigación sobre supuestas maniobras contra la jueza Biedma en el caso Leire Díez es un procedimiento distinto y no determina el resultado de esta apelación.
+  En octubre se conocieron las apelaciones de David Sánchez, la Fiscalía y Gallardo. La Fiscalía pide la absolución de los once condenados; las defensas impugnan las condenas, mientras algunas acusaciones pretenden ampliarlas. El 15 de octubre el fiscal superior de Extremadura reiteró la posición absolutoria y anunció que acudiría al Supremo si no prosperaba, lo que no equivale a un recurso de casación ya interpuesto. A 22 de diciembre no se había resuelto ninguna de las apelaciones ante el TSJ de Extremadura. Faltan el original del auto aclaratorio y los escritos íntegros de recurso para precisar su alcance y las fechas de presentación. La investigación sobre supuestas maniobras contra la jueza Biedma en el caso Leire Díez es un procedimiento distinto y no determina el resultado de esta apelación.
 
   Fuentes principales: [sentencia oficial de CENDOJ](https://www.poderjudicial.es/portal/site/cgpj/viewDocument?ECLI=ECLI:ES:APBA:2026:795), [copia notificada de 377 páginas](https://descargables.elpais.com/sentencia-condena-david-sanchez-miguel-angel-gallardo.pdf), [auto aclaratorio, Canal Extremadura/Europa Press](https://www.canalextremadura.es/noticias/provinciadebadajoz/la-audiencia-provincial-de-badajoz-concreta-las-inhabilitaciones-del), [recurso de David Sánchez, RTVE](https://www.rtve.es/noticias/20261008/defensa-david-sanchez-recurre-apelacion-sentencia-audiencia-provincial-badajoz-pide-su-absolucion/17258265.shtml), [recurso de la Fiscalía](https://elpais.com/espana/2026-10-09/la-fiscalia-insiste-en-la-absolucion-del-hermano-de-pedro-sanchez-y-gallardo-por-falta-de-pruebas.html), [recurso de Gallardo](https://www.eldiario.es/extremadura/politica/gallardo-recurre-condena-18-anos-inhabilitacion-niega-plan-trazado-contratar-hermano-sanchez_1_13582875.html), [recurso de HazteOir y nueva denuncia](https://www.eldiario.es/extremadura/politica/hazteoir-recurre-sentencia-caso-david-sanchez-pide-seis-anos-carcel-hermano-pedro-sanchez_1_13518386.amp.html) y [posición de la Fiscalía a 15 de octubre](https://elpais.com/espana/2026-10-15/el-fiscal-superior-de-extremadura-defiende-la-absolucion-de-los-condenados-en-el-caso-del-hermano-del-presidente-del-gobierno.html).
 resumen: Once condenas no firmes por prevaricación en puestos de la Diputación de Badajoz; apelaciones de las defensas,
@@ -51,8 +51,9 @@ implicados:
     cargo: Presidente de la Diputación de Badajoz durante los hechos y posteriormente exsecretario general del PSOE
       de Extremadura
     rol: 'Autor de dos delitos de prevaricación, bloques A y B: dos penas no firmes de nueve años de inhabilitación.
-      Su posible responsabilidad en el bloque C, plaza de Carrero, quedó fuera del enjuiciamiento. Su recurso se
-      conoció el 13 de octubre de 2026.'
+      Su posible responsabilidad en el bloque C, plaza de Carrero, quedó fuera del enjuiciamiento; desde
+      diciembre de 2026 hay diligencias previas sobre ella, sin que conste como investigado. Su recurso se conoció
+      el 13 de octubre de 2026.'
   - nombre: Ricardo Cabezas Martín
     cargo: Diputado delegado del Área de Cultura de la Diputación en los hechos de 2023
     rol: Autor de la prevaricación del bloque C, plaza adjudicada a Carrero. Condena no firme de nueve años de inhabilitación;
@@ -272,4 +273,26 @@ cronologia:
     relevancia: alta
     urls:
       - https://www.eldiario.es/extremadura/politica/gallardo-recurre-condena-18-anos-inhabilitacion-niega-plan-trazado-contratar-hermano-sanchez_1_13582875.html
+  - fecha: '2026-11-18'
+    titulo: El Tribunal de Cuentas rechaza archivar las denuncias sobre los salarios
+    descripcion: Un auto conocido este día eleva las actuaciones a la Sección de Enjuiciamiento para designar un
+      instructor que examine las retribuciones de David Sánchez y Luis María Carrero. Rechaza el archivo pedido por la
+      Diputación, cuenta con el apoyo de la Fiscalía y no prejuzga si existe responsabilidad contable. Es un
+      procedimiento distinto de la causa penal.
+    type: investigacion
+    relevancia: alta
+    urls:
+      - https://www.eldiario.es/extremadura/politica/tribunal-cuentas-rechaza-archivo-pedido-diputacion-badajoz-e-investigara-sueldos-hermano-sanchez_1_13673357.html
+      - https://www.articulo14.es/politica/tribunal-cuentas-salarios-david-sanchez-badajoz-psoe-20261118.html
+  - fecha: '2026-12-10'
+    titulo: Diligencias previas por la denuncia contra Gallardo sobre la plaza de Carrero
+    descripcion: El titular de la plaza 1 de Instrucción de Badajoz incoa diligencias por la denuncia de HazteOir,
+      por presunta prevaricación en el puesto creado en 2023. El TSJ de Extremadura precisó el 14 de diciembre que la
+      causa está en fase muy inicial, que solo se ha pedido documentación de los procedimientos anteriores y que no
+      hay nadie investigado ni citado a declarar.
+    type: investigacion
+    relevancia: alta
+    urls:
+      - https://www.infobae.com/espana/agencias/2026/12/14/un-juzgado-de-badajoz-incoa-diligencias-previas-tras-una-denuncia-contra-gallardo-por-la-contratacion-de-luis-carrero/
+      - https://www.eldiario.es/extremadura/politica/juzgado-badajoz-abre-diligencias-miguel-angel-gallardo-contratacion-amigo-david-sanchez_1_13734334.html
 ---

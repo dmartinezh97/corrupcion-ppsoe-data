@@ -7,25 +7,26 @@ año: 2014
 estadoPrincipal: Sobreseído / archivado
 recursoPendiente: Sin determinar
 firmeza: Sin determinar
-estado: sobreseimiento
+estado: sobreseimiento confirmado por la Audiencia
+
 descripcion: |-
   Investigación penal sobre embargos y adjudicaciones directas de inmuebles por deudas tributarias del Ayuntamiento de Mijas. Fueron investigados el exalcalde Ángel Nozal y funcionarios municipales. Las sospechas policiales sobre notificaciones y precios no constituyen hechos penalmente probados.
 
   El Juzgado de Instrucción número 1 de Fuengirola acordó el sobreseimiento provisional el 20 de agosto de 2019, según elDiario.es; EFE confirmó el archivo el 3 de septiembre y señaló que cabía recurso. La Audiencia Provincial había anulado una prórroga de instrucción, impidiendo considerar actuaciones posteriores al 7 de junio de 2017. La jueza también concluyó, sobre las actuaciones válidas, que no apreciaba los delitos denunciados ni un patrón común entre los expedientes.
 
-  La nulidad contencioso-administrativa documentada en prensa afecta a un expediente concreto, no a todas las subastas municipales. No se han obtenido los originales judiciales ni verificado la firmeza, los posibles recursos o la evolución posterior al archivo hasta el corte del 17 de octubre de 2026.
+  La nulidad contencioso-administrativa documentada en prensa afecta a un expediente concreto, no a todas las subastas municipales. El 13 de noviembre de 2021 [Diario Sur informó](https://www.diariosur.es/costadelsol/archivo-caso-subastas-mijas-20211112171928-nt.html) de que la Audiencia Provincial de Málaga había rechazado el recurso contra el archivo, por falta de indicios suficientes, y de que con ello se agotaba la vía penal. Es el único medio localizado que recoge esa resolución.
 
   ### Alcance y cuestiones pendientes
 
-  Las fuentes periodísticas diferencian la investigación penal de los litigios sobre cada inmueble. La noticia de Málaga Hoy de 30 de noviembre de 2016 describe la nulidad de **un procedimiento de apremio**, incluida la adjudicación de una vivienda. No permite afirmar que se anularan todas las subastas de Mijas. La referencia histórica a una resolución del TSJA requiere localizar y leer esa resolución antes de precisar su alcance o firmeza.
+  Las fuentes periodísticas diferencian la investigación penal de los litigios sobre cada inmueble. La noticia de Málaga Hoy de 30 de noviembre de 2016 describe la nulidad de **un procedimiento de apremio**, incluida la adjudicación de una vivienda. No permite afirmar que se anularan todas las subastas de Mijas. Diario Sur recoge que también el TSJA anuló un procedimiento concreto; no se ha localizado esa resolución.
 
   El archivo penal es **provisional**, no una sentencia absolutoria ni un sobreseimiento libre. Además de la limitación temporal de la instrucción, EFE recoge la valoración de la jueza sobre la falta de fundamento penal en las actuaciones válidas, sin perjuicio de las vías administrativas o contenciosas.
 
   No se cuantifica un daño probado: las tasaciones, deudas tributarias y precios de adjudicación son conceptos distintos y sus diferencias no equivalen automáticamente a perjuicio penal o responsabilidad civil.
 
-  Quedan pendientes los autos del juzgado y de la Audiencia, las resoluciones contenciosas y sus recursos, las identidades y situación individual de los demás investigados y cualquier evolución posterior. Al 17 de octubre de 2026, la ausencia de noticias no acredita que no existan novedades. No consta una fecha exacta de apertura: las referencias periodísticas a denuncias y acumulaciones no bastan para fijarla. No se dispone de un original judicial verificable; el acta municipal no sustituye a esas resoluciones.
-resumen: Investigación sobre subastas de inmuebles en Mijas, archivada provisionalmente en agosto de 2019. Pendientes
-  los originales judiciales y la comprobación de recursos y firmeza.
+  No se dispone de los autos originales del juzgado y de la Audiencia. Entre los investigados estuvieron también el tesorero y el jefe de Recaudación, según Diario Sur. No consta una fecha exacta de apertura: las referencias periodísticas a denuncias y acumulaciones no bastan para fijarla. No se dispone de un original judicial verificable; el acta municipal no sustituye a esas resoluciones.
+resumen: Investigación sobre subastas de inmuebles en Mijas, archivada provisionalmente en agosto de 2019. La Audiencia
+  de Málaga confirmó el archivo, según se publicó en noviembre de 2021.
 lugar: Mijas, Málaga, Andalucía
 tribunal:
 - Juzgado de Instrucción número 1 de Fuengirola
@@ -34,7 +35,8 @@ tribunal:
 implicados:
 - nombre: Ángel Nozal
   cargo: Exalcalde de Mijas (PP)
-  rol: Investigado en la causa sobre subastas, archivada provisionalmente en 2019; no consta aquí sentencia condenatoria.
+  rol: Investigado en la causa sobre subastas, archivada provisionalmente en 2019; la Audiencia confirmó el archivo,
+    según se publicó en 2021. Sin condena.
 tags:
 - subastas
 - recaudación municipal
@@ -72,10 +74,18 @@ cronologia:
   titulo: Sobreseimiento provisional de la causa penal
   descripcion: El juzgado acordó el archivo tras la nulidad de una prórroga de instrucción. También descartó, con
     las actuaciones válidas, fundamento para los delitos denunciados. El auto se difundió el 3 de septiembre; EFE
-    indicó que podía recurrirse. No se acredita firmeza.
+    indicó que podía recurrirse.
   type: sentencia
   relevancia: alta
   urls:
   - https://www.eldiario.es/andalucia/malaga/juzgado-subastas-mijas-continuar-investigacion_1_1369175.html
   - https://www.lavanguardia.com/politica/20190903/47178276856/archivado-el-caso-subastas-en-el-que-se-denuncio-al-exalcalde-de-mijas-nozal.html
+- fecha: '2021-11-13'
+  titulo: Se conoce que la Audiencia confirma el archivo
+  descripcion: Diario Sur informa de que la Audiencia Provincial de Málaga rechazó el recurso contra el archivo por falta de
+    indicios suficientes y agotó la vía penal. La fecha es la de la noticia, no la del auto.
+  type: recurso
+  relevancia: alta
+  urls:
+  - https://www.diariosur.es/costadelsol/archivo-caso-subastas-mijas-20211112171928-nt.html
 ---

@@ -5,10 +5,10 @@ partido: PP
 completado: false
 año: 2011
 fechaInicio: '2011-10-18'
-estadoPrincipal: Sin determinar
+estadoPrincipal: Pendiente de juicio
 recursoPendiente: Sin determinar
-firmeza: Sin determinar
-estado: Resultado judicial no verificado
+firmeza: No procede
+estado: instrucción concluida en 2020; a la espera de fecha de juicio en junio de 2025
 descripcion: |-
   El caso Líber se refiere a una investigación sobre posibles irregularidades en la contratación y el urbanismo del Ayuntamiento de Aledo (Murcia), surgida como una derivación de la operación Biblioteca. El 18 octubre 2011 la UCO detuvo al entonces alcalde del PP, Simón Alcaraz, y a otras personas. Se investigaban presuntos delitos de cohecho, prevaricación, negociaciones prohibidas a funcionarios públicos y falsedad. Las noticias de las detenciones y las medidas cautelares no acreditan que los investigados recibieran pagos ilícitos ni que fueran condenados.
 
@@ -16,37 +16,42 @@ descripcion: |-
 
   La memoria oficial del TSJ de Murcia de 2013 confirma que el caso se instruía en el Juzgado de Instrucción 6 de Murcia. Una información de Europa Press de 2014, basada en un comunicado del TSJ, recoge que el juez rechazó una declinatoria y conservó la competencia para la pieza relativa a Aledo. Ese dato no permite trasladar a esta causa el resultado de otras piezas de Biblioteca.
 
-  Una información de La Verdad del 7 noviembre 2024 daba por terminada la instrucción de Líber y señalaba que la causa seguía tramitándose. No se ha recuperado el auto de conclusión, los escritos de acusación, un eventual señalamiento, archivo o sentencia posterior hasta el 15 octubre 2026. Tampoco se han comprobado los resultados individuales del alcalde, Antonio Alcaraz o las dos funcionarias. Por tanto, no se afirma que en 2026 siguiera en instrucción ni que nunca hubiera habido juicio o sentencia. No hay una cuantificación judicial de perjuicio verificada; la falta de cuantificación no acredita ausencia de daño.
+  Una información de La Verdad del 7 noviembre 2024 daba por terminada la instrucción de Líber y señalaba que la causa seguía tramitándose. El mismo diario había informado en julio de 2020 del [auto que cerró la instrucción y encaminó a juicio a catorce personas](https://www.laverdad.es/murcia/catorce-procesados-presunta-20200707003333-ntvo.html), entre ellas el exalcalde, Antonio Alcaraz y tres antiguas responsables de la secretaría municipal, por contratos presuntamente amañados entre 2002 y 2007. Al exalcalde se le atribuían falsedad documental y prevaricación continuadas, no cohecho. El empresario Santiago Martínez Esparza quedó exculpado.
+
+  En junio de 2025 la causa [seguía a la espera de fecha para la vista](https://www.laverdad.es/murcia/audiencia-aplaza-juicio-trama-consejerias-tras-anos-20250623175104-nt.html). La petición era de dos años y quince días de prisión para Simón Alcaraz, Antonio Alcaraz y Domingo Peñalver. No constan un señalamiento, un archivo ni una sentencia posteriores. No hay una cuantificación judicial de perjuicio verificada; la falta de cuantificación no acredita ausencia de daño.
 
   La [información inicial de Europa Press](https://www.eldiario.es/canariasahora/sociedad/detenido-aledo-personas-operacion-biblioteca_1_4890813.html) relaciona las pesquisas de Aledo con una segunda fase de Biblioteca. La existencia de ese antecedente no permite trasladar a Líber acusaciones, archivos o condenas de Librilla o de otros municipios. La [memoria del TSJ de Murcia de 2013](https://www.poderjudicial.es/stfls/TRIBUNALES%20SUPERIORES%20DE%20JUSTICIA/TSJ%20Region%20de%20Murcia/MEMORIA/DOCUMENTOSCGPJ/MEMORIA%20TSJRM%202013%20copia.pdf) identifica expresamente el juzgado que instruía Líber, sin resolver el fondo.
 
   La secuencia de octubre de 2011 debe distinguir la detención, la hospitalización, la declaración del 26 y la prisión provisional comunicada el 27. Las crónicas no son uniformes sobre si el auto se produjo la noche del 26 o la madrugada del 27. La [excarcelación publicada el 4 de noviembre](http://totanaweb.com/noticia.asp?id=2595) mantuvo obligaciones procesales; no demuestra un archivo y tampoco autoriza a prolongar aquel estado durante quince años sin nuevas resoluciones.
 
-  El [reportaje de La Verdad del 7 de noviembre de 2024](https://storage.googleapis.com/warehouse-europe-west3-prod-assets/8fcd6b59-2d61-4c07-ac79-a178825aac62/kiosko-2284-20241107-cartagena/6c9abae22ec510569f2c65200e54f843_sample.pdf) sitúa la instrucción como acabada. No se ha verificado el resultado posterior ni la situación individual de las personas incluidas en esta ficha. Los documentos judiciales originales necesarios para fijar los delitos finalmente acusados, los motivos de eventuales archivos y la firmeza de resoluciones siguen sin recuperarse. Se mantienen las identidades limitadas de las fuentes y no se inventan apellidos a partir de iniciales.
+  El [reportaje de La Verdad del 7 de noviembre de 2024](https://storage.googleapis.com/warehouse-europe-west3-prod-assets/8fcd6b59-2d61-4c07-ac79-a178825aac62/kiosko-2284-20241107-cartagena/6c9abae22ec510569f2c65200e54f843_sample.pdf) sitúa la instrucción como acabada. No se dispone de los autos ni de los escritos de acusación originales.
 
   No se incorpora como perjuicio económico una cifra global de contratos ni se sustituye la falta de cuantificación por cero. Las medidas cautelares y las imputaciones de 2011 se describen como tales, con presunción de inocencia.
-resumen: Investigación sobre contratación municipal en Aledo iniciada públicamente en 2011; la prensa daba la instrucción
-  por concluida en 2024, sin desenlace individual verificado.
+resumen: Investigación sobre contratación municipal en Aledo iniciada públicamente en 2011; catorce
+  personas encaminadas a juicio en 2020 y vista sin fecha en junio de 2025.
 lugar: Aledo, Región de Murcia
 tribunal:
-- Juzgado de Instrucción número 6 de Murcia (instrucción histórica del caso)
+- Juzgado de Instrucción número 6 de Murcia (instrucción)
 implicados:
 - nombre: Simón Alcaraz
   cargo: Alcalde de Aledo (PP) en 2011
-  rol: Detenido en octubre de 2011; sometido a prisión provisional y excarcelado en noviembre con obligaciones. Resultado
-    judicial individual posterior no verificado.
+  rol: Detenido en octubre de 2011; sometido a prisión provisional y excarcelado en noviembre con obligaciones. Encaminado
+    a juicio en 2020 por presunta falsedad y prevaricación; petición de dos años y quince días de prisión, según La Verdad.
+    Sin sentencia conocida.
 - nombre: Antonio Alcaraz
   cargo: Exteniente de alcalde de Aledo en 2011
-  rol: Identificado en las noticias de 2011 entre los detenidos en la investigación; no se ha verificado acusación final,
-    archivo o sentencia individual.
-- nombre: Rosario Hita
+  rol: Identificado en las noticias de 2011 entre los detenidos en la investigación. Encaminado a juicio
+    en 2020; petición de dos años y quince días de prisión, según La Verdad. Sin sentencia conocida.
+- nombre: Rosario Hita Vera
   cargo: Secretaria municipal de Aledo en 2011
-  rol: Identificada en las noticias de 2011 entre los detenidos; no se ha verificado acusación final, archivo o sentencia
-    individual.
-- nombre: Concepción P.
+  rol: Identificada en las noticias de 2011 entre los detenidos. Encaminada a juicio en 2020, según
+    La Verdad. Sin sentencia conocida.
+- nombre: Concepción Pajarón Fernández
   cargo: Exsecretaria municipal de Aledo, según las noticias de 2011
-  rol: Identificada con nombre y una inicial en las noticias de detenciones. No se completa su identidad ni se atribuye un
-    resultado judicial posterior sin resolución.
+  rol: Detenida en 2011. Encaminada a juicio en 2020, según La Verdad. Sin sentencia conocida.
+- nombre: Domingo Peñalver Rojo
+  cargo: Responsable de la firma asesora ACADI
+  rol: Encaminado a juicio en 2020; petición de dos años y quince días de prisión, según La Verdad. Sin sentencia conocida.
 tags:
 - Líber
 - contratación pública
@@ -98,13 +103,28 @@ cronologia:
   - https://www.poderjudicial.es/stfls/TRIBUNALES%20SUPERIORES%20DE%20JUSTICIA/TSJ%20Region%20de%20Murcia/MEMORIA/DOCUMENTOSCGPJ/MEMORIA%20TSJRM%202013%20copia.pdf
   type: investigacion
   relevancia: alta
+- fecha: '2020-07-07'
+  titulo: Se conoce el auto que encamina a juicio a catorce personas
+  descripcion: El Juzgado de Instrucción 6 de Murcia pone fin a la instrucción y transforma la causa en procedimiento abreviado
+    contra el exalcalde Simón Alcaraz y otras trece personas. Un empresario queda exculpado. No es una condena.
+  type: imputacion
+  relevancia: alta
+  urls:
+  - https://www.laverdad.es/murcia/catorce-procesados-presunta-20200707003333-ntvo.html
 - fecha: '2024-11-07'
   titulo: La prensa da por concluida la instrucción
   descripcion: El reportaje de La Verdad incluye a Líber entre las causas que seguían tramitándose y su cuadro de situación
-    indica instrucción acabada. No identifica un auto ni concreta acusados o señalamiento, por lo que no acredita un resultado
-    individual ni la situación a octubre de 2026.
+    indica instrucción acabada. No concreta acusados ni señalamiento.
   urls:
   - https://storage.googleapis.com/warehouse-europe-west3-prod-assets/8fcd6b59-2d61-4c07-ac79-a178825aac62/kiosko-2284-20241107-cartagena/6c9abae22ec510569f2c65200e54f843_sample.pdf
   type: investigacion
   relevancia: alta
+- fecha: '2025-06-23'
+  titulo: El juicio sigue sin fecha
+  descripcion: La Verdad informa de que Líber aguarda señalamiento y de que la petición es de dos años y quince días de prisión
+    para Simón Alcaraz, Antonio Alcaraz y Domingo Peñalver.
+  type: juicio
+  relevancia: alta
+  urls:
+  - https://www.laverdad.es/murcia/audiencia-aplaza-juicio-trama-consejerias-tras-anos-20250623175104-nt.html
 ---

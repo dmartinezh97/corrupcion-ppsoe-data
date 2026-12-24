@@ -188,6 +188,15 @@ cronologia:
       - https://www.rtpa.es/noticias-asturias/2026-02-18/La-jueza-del-caso-Hulla-da-por-finalizada-la-instruccion_111771421613.html
     type: investigacion
     relevancia: alta
+  - fecha: '2026-04-01'
+    titulo: El Montepío pide abrir juicio contra nueve investigados
+    descripcion: RTPA informa del escrito de acusación de la mutualidad, que solicita 76 años de prisión para
+      Postigo por 24 delitos, 59 y 30 para los dos responsables de Alcedo y penas menores para otras seis personas,
+      además de más de 1.340.000 euros por los perjuicios. Son peticiones de la acusación particular, no una condena.
+    type: acusacion
+    relevancia: alta
+    urls:
+      - https://www.rtpa.es/noticias-asturias/2026-04-01/El-Montepio-solicita-la-apertura-de-juicio-oral-por-el-caso-de-la-residencia-de-Felechosa_111775068076.html
   - fecha: '2026-07-30'
     titulo: Se conoce la acusación fiscal contra quince personas
     descripcion: La Fiscalía pidió abrir juicio contra quince personas, con una petición máxima de 24 años y seis

@@ -5,14 +5,14 @@ partido: PP
 completado: false
 año: 2018
 fechaFin: ''
-estadoPrincipal: Pendiente de juicio
+estadoPrincipal: En juicio
 recursoPendiente: Sin determinar
 firmeza: No procede
-estado: Juicio de juegos interescolares anulado; otras piezas sin desenlace comprobado
+estado: Juicio de juegos interescolares repetido desde octubre de 2026, sin sentencia conocida; otras piezas sin desenlace comprobado
 descripcion: |-
   El caso Deportes de Crevillent reúne investigaciones distintas sobre contratos municipales con Tot Sport Crevi y otras entidades relacionadas con los hijos del coordinador de Deportes, Francisco Manuel Serna González. La Fiscalía cuestionó adjudicaciones de servicios de conserjería, mantenimiento, monitores y juegos deportivos; esas acusaciones no equivalen a hechos delictivos declarados probados. Los contratos se remontan a años anteriores a la investigación de 2018 y no se usa una adjudicación de 2004 como fecha de inicio del procedimiento penal.
 
-  En la pieza de los juegos deportivos interescolares, la Audiencia Provincial de Alicante, Sección Séptima con sede en Elche, absolvió a cuatro acusados y a Tot Sport Crevi como responsable civil subsidiaria por sentencia 44/2025, de 31 de enero. La sentencia 159/2025 del TSJCV, de 6 de mayo (ECLI:ES:TSJCV:2025:57; rollo 157/2025), estimó el recurso de la Fiscalía y anuló tanto aquella sentencia como el juicio oral. Ordenó repetirlo con magistrados distintos para decidir libremente sobre absolución o condena por prevaricación y negociaciones prohibidas, así como la eventual responsabilidad de la empresa. No cabe casación contra esa decisión de anulación. No es una condena ni permite conservar la absolución anulada como desenlace vigente. No se ha documentado aquí el nuevo juicio o su fallo hasta el 17 de octubre de 2026.
+  En la pieza de los juegos deportivos interescolares, la Audiencia Provincial de Alicante, Sección Séptima con sede en Elche, absolvió a cuatro acusados y a Tot Sport Crevi como responsable civil subsidiaria por sentencia 44/2025, de 31 de enero. La sentencia 159/2025 del TSJCV, de 6 de mayo (ECLI:ES:TSJCV:2025:57; rollo 157/2025), estimó el recurso de la Fiscalía y anuló tanto aquella sentencia como el juicio oral. Ordenó repetirlo con magistrados distintos para decidir libremente sobre absolución o condena por prevaricación y negociaciones prohibidas, así como la eventual responsabilidad de la empresa. No cabe casación contra esa decisión de anulación. No es una condena ni permite conservar la absolución anulada como desenlace vigente. El nuevo juicio comenzó el 29 de octubre de 2026 en la misma sección, con un tribunal distinto y sesiones señaladas hasta el 6 de noviembre. La Fiscalía pide cinco años de prisión para el coordinador de Deportes, tres años y ocho meses para su hijo y tres años y tres meses para cada exconcejal. No consta todavía la sentencia.
 
   La prensa identifica a los cuatro acusados de esa pieza como los exconcejales Pedro García y Manuel Moya, el coordinador Francisco Serna y su hijo, el responsable de Tot Sport Crevi. La resolución original usa seudónimos, que no se convierten por sí solos en identidades nominales. Su cabecera sitúa la pieza en el procedimiento abreviado 77/2022 de la Audiencia, procedente del 236/2019 del Juzgado de Instrucción número 2 de Elche. El TSJCV expresa que no acepta los hechos probados de la sentencia anulada que transcribe. Por eso los detalles del contrato de 2014 y sus prórrogas no se presentan como hechos firmes. La fecha de constitución de la sociedad que aparece en esa transcripción (12 de julio de 2016) es incompatible con otros antecedentes que el propio documento recoge; no se ha resuelto la discrepancia con documentación mercantil.
 
@@ -24,16 +24,15 @@ descripcion: |-
 
   Las investigaciones sobre Deportes abarcan objetos distintos: juegos interescolares, monitores y conserjería y mantenimiento. Un auto de apertura de juicio o una acusación en uno de esos ámbitos no identifica por sí solo a los acusados de los demás.
 
-  La resolución original comprobada es la sentencia 159/2025 del TSJCV: anuló el juicio y la absolución de los juegos interescolares y ordenó celebrar otro juicio con magistrados distintos. No impuso una condena ni confirmó como hechos probados el relato de la sentencia que anuló. El resultado del nuevo juicio no se ha documentado.
+  La resolución original comprobada es la sentencia 159/2025 del TSJCV: anuló el juicio y la absolución de los juegos interescolares y ordenó celebrar otro juicio con magistrados distintos. No impuso una condena ni confirmó como hechos probados el relato de la sentencia que anuló. El nuevo juicio arrancó el 29 de octubre de 2026 y no consta su fallo.
 
   ### Cantidades y límites
 
-  Los 53.365,46 euros eran responsabilidad civil reclamada por la Fiscalía y los 90.000 euros una fianza solidaria para cinco encausados. El valor anual del contrato de juegos,25.308,36 euros en el relato transcrito por el TSJCV, es otro concepto. No se suman ni se presentan como daño judicial firme.
+  Los 53.365,46 euros eran responsabilidad civil reclamada por la Fiscalía y los 90.000 euros una fianza solidaria para cinco encausados. En la repetición del juicio de los juegos interescolares, la Fiscalía reclama 4.931,75 euros más intereses como indemnización al Ayuntamiento. El valor anual del contrato de juegos,25.308,36 euros en el relato transcrito por el TSJCV, es otro concepto. No se suman ni se presentan como daño judicial firme.
 
   La información sobre monitores consultada anuncia una vista y contiene una fecha discordante. No se han obtenido el acta de celebración o las resoluciones posteriores sobre suspensión y anulación de diligencias. Tampoco consta aquí el desenlace del procedimiento de conserjería ni el del nuevo juicio de juegos. La fecha de constitución de Tot Sport Crevi transcrita en la sentencia mantiene una incompatibilidad interna con contratos anteriores; falta documentación mercantil para resolverla.
 resumen: Investigación de la Fiscalía Anticorrupción sobre la contratación del área de Deportes de Crevillent con
-  Tot Sport Crevi (2004-2018); la absolución de la pieza de los juegos interescolares fue anulada en 2025 y el TSJCV
-  ordenó repetir el juicio
+  Tot Sport Crevi (2004-2018); la absolución de la pieza de los juegos interescolares fue anulada en 2025 y el juicio se repite desde el 29 de octubre de 2026
 lugar: Crevillent, Alicante
 tribunal:
 - Juzgado de Instrucción número 2 de Elche (PA236/2019, pieza de juegos interescolares)
@@ -51,25 +50,29 @@ implicados:
   cargo: Coordinador municipal de Deportes durante los hechos investigados
   rol: Identificado por prensa como acusado en la pieza de juegos interescolares. La absolución de 31 de enero de
     2025 y el juicio fueron anulados por el TSJCV el 6 de mayo, que ordenó repetir el juicio con otra composición.
-    No se ha documentado el resultado posterior. No se trasladan a esta pieza las acusaciones o decisiones de los
+    El nuevo juicio comenzó el 29 de octubre de 2026; la
+    Fiscalía pide cinco años de prisión y catorce de inhabilitación. Sin sentencia conocida. No se trasladan a esta pieza las acusaciones o decisiones de los
     contratos de monitores o conserjería.
 - nombre: Cayetano Ramón Serna Villaescusa
   cargo: Administrador de Tot Sport Crevi S.L.
   rol: Identificado por prensa como acusado en la pieza de juegos interescolares. La absolución de 31 de enero de
     2025 y el juicio fueron anulados por el TSJCV el 6 de mayo, que ordenó repetir el juicio con otra composición.
-    No se ha documentado el resultado posterior. No se trasladan a esta pieza las acusaciones o decisiones de los
+    El nuevo juicio comenzó el 29 de octubre de 2026; la
+    Fiscalía pide tres años y ocho meses de prisión. Sin sentencia conocida. No se trasladan a esta pieza las acusaciones o decisiones de los
     contratos de monitores o conserjería.
 - nombre: Pedro García Navarro
   cargo: Exconcejal de Deportes del PP
   rol: Identificado por prensa como acusado en la pieza de juegos interescolares. La absolución de 31 de enero de
     2025 y el juicio fueron anulados por el TSJCV el 6 de mayo, que ordenó repetir el juicio con otra composición.
-    No se ha documentado el resultado posterior. No se trasladan a esta pieza las acusaciones o decisiones de los
+    El nuevo juicio comenzó el 29 de octubre de 2026; la
+    Fiscalía pide tres años y tres meses de prisión y doce años y medio de inhabilitación. Sin sentencia conocida. No se trasladan a esta pieza las acusaciones o decisiones de los
     contratos de monitores o conserjería.
 - nombre: Manuel Moya
   cargo: Exconcejal de Deportes del PP
   rol: Identificado por prensa como acusado en la pieza de juegos interescolares. La absolución de 31 de enero de
     2025 y el juicio fueron anulados por el TSJCV el 6 de mayo, que ordenó repetir el juicio con otra composición.
-    No se ha documentado el resultado posterior. No se trasladan a esta pieza las acusaciones o decisiones de los
+    El nuevo juicio comenzó el 29 de octubre de 2026; la
+    Fiscalía pide tres años y tres meses de prisión y doce años y medio de inhabilitación. Sin sentencia conocida. No se trasladan a esta pieza las acusaciones o decisiones de los
     contratos de monitores o conserjería.
 - nombre: María del Carmen Candela
   cargo: Concejala de Contratación (2011-2015)
@@ -179,9 +182,20 @@ cronologia:
   titulo: El TSJCV anula la sentencia absolutoria y ordena repetir el juicio (STSJCV 159/2025)
   descripcion: El TSJCV estima la apelación fiscal y anula la sentencia 44/2025 y el juicio de los juegos interescolares.
     Ordena repetir la vista con magistrados distintos, sin prejuzgar condena o absolución. El fallo advierte que
-    no cabe casación. No se ha documentado la celebración o resolución del nuevo juicio.
+    no cabe casación. El nuevo juicio comenzó el 29 de octubre de 2026.
   type: sentencia
   relevancia: alta
   urls:
   - https://www.poderjudicial.es/search/contenidos.action?action=getdocumentpdf&databasematch=*&idcendoj=46250312012025100028
+- fecha: '2026-10-29'
+  titulo: Comienza la repetición del juicio de los juegos interescolares
+  descripcion: La Sección Séptima de la Audiencia Provincial de Alicante, con un tribunal renovado, vuelve a juzgar
+    a los exconcejales Pedro García y Manuel Moya, al coordinador Francisco Manuel Serna y a su hijo. Las sesiones
+    se señalan para el 29 y 30 de octubre y el 5 y 6 de noviembre. La Fiscalía acusa de prevaricación, fraude y negociaciones
+    prohibidas y pide entre tres años y tres meses y cinco años de prisión. Son peticiones, no penas impuestas.
+  type: juicio
+  relevancia: alta
+  urls:
+  - https://www.eldebate.com/espana/comunidad-valenciana/20261029/dos-exconcejales-pp-crevillente-vuelven-banquillo-presunto-amano-juegos-escolares_474211.html
+  - https://alicantealdia.es/juzgan-a-cuatro-acusados-por-presuntas-irregularidades-en-los-contratos-deportivos-de-crevillent/
 ---

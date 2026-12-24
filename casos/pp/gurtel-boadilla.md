@@ -22,7 +22,7 @@ descripcion: |-
 
   El fallo original distingue 1.423.853,85 euros de responsabilidad civil por canon no abonado y 31.215,94 euros por sobrefacturación, además de otros conceptos tributarios, comisos y responsabilidad a título lucrativo. El auto aclaratorio recoge separadamente 500.000 euros satisfechos por Ulibarri y aceptados por el Ayuntamiento. La noticia de enero de 2024 se refiere a su recepción municipal, no al nacimiento de una nueva indemnización. La casación también elimina la responsabilidad de algunos condenados. Por ello no se presenta una suma global que mezcle contratos, sobornos, multas, comisos y daños, ni se afirma que el perjuicio esté completamente recuperado.
 
-  La ejecución patrimonial continuó después de la firmeza. La resolución de la DGSJFP de 23 de octubre de 2025, publicada el 23 de febrero de 2026, estimó el recurso de la EMSV contra la negativa registral a cancelar derechos sobre tres fincas. Consideró que debía cumplirse el mandato judicial y valoró el conocimiento del proceso por el acreedor hipotecario. Esa decisión admite impugnación civil; no se ha acreditado una resolución posterior ni la efectiva inscripción definitiva. Los planes deportivos conocidos en julio de 2026 tampoco prueban por sí solos una recuperación íntegra del daño.
+  La ejecución patrimonial continuó después de la firmeza. La resolución de la DGSJFP de 23 de octubre de 2025, publicada el 23 de febrero de 2026, estimó el recurso de la EMSV contra la negativa registral a cancelar derechos sobre tres fincas. Consideró que debía cumplirse el mandato judicial y valoró el conocimiento del proceso por el acreedor hipotecario. Esa decisión admite impugnación civil; no se ha acreditado una resolución posterior ni la efectiva inscripción definitiva. En octubre de 2026, [según Infobae](https://www.infobae.com/espana/2026/10/30/un-ayuntamiento-madrileno-quiere-pagar-la-deuda-de-uno-de-los-condenados-de-la-trama-gurtel-examigo-de-aznar-para-recuperar-locales-comerciales-que-ahora-son-de-un-banco/), la empresa municipal retiró de la votación de su consejo un acuerdo extrajudicial con CaixaBank para pagar 600.000 euros y cancelar la hipoteca sobre las tres fincas. Los planes deportivos conocidos en julio de 2026 tampoco prueban por sí solos una recuperación íntegra del daño.
 
   Fuentes principales: [sentencia de instancia](https://www.poderjudicial.es/search/contenidos.action?action=accessToPDF&publicinterface=true&tab=AN&reference=b34b6b707d00b5d0&encode=true&databasematch=AN), [casación y segunda sentencia](https://www.poderjudicial.es/search/contenidos.action?action=accessToPDF&publicinterface=true&tab=AN&reference=ccc6327c0268f8dea0a8778d75e36f0d&encode=true&databasematch=AN), [auto de nulidad](https://www.poderjudicial.es/search/contenidos.action?action=accessToPDF&publicinterface=true&tab=AN&reference=9d76a4b3be610c00a0a8778d75e36f0d&encode=true&databasematch=AN), [nota oficial del Supremo](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-que-la-Audiencia-Nacional-impuso-al-exalcalde-de-Boadilla-en-el-caso-Gurtel) y [resolución registral del BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4172).
 resumen: Contratación municipal irregular y beneficios para cargos públicos y para el PP; sentencia firme con absoluciones
@@ -226,4 +226,14 @@ cronologia:
       - https://www.infobae.com/espana/2026/07/17/boadilla-quiere-cerrar-la-penultima-herida-de-la-gurtel-20-anos-despues-construira-una-piscina-olimpica-en-el-esqueleto-fantasma-por-el-que-el-exalcalde-se-llevo-510000-euros/
     type: resumen
     relevancia: alta
+  - fecha: '2026-10-27'
+    titulo: La EMSV aplaza el acuerdo con CaixaBank sobre los locales
+    descripcion: Infobae informa de que la empresa municipal retiró de la votación de su consejo de administración
+      un acuerdo para pagar 600.000 euros a CaixaBank y liberar de la hipoteca las tres fincas adjudicadas en su día
+      a la sociedad de Ramón Blanco Balín. El PSOE había pedido más tiempo para estudiarlo. El banco devolvería esa
+      cantidad si recuperase los 4.145.553 euros que reclama al condenado.
+    urls:
+      - https://www.infobae.com/espana/2026/10/30/un-ayuntamiento-madrileno-quiere-pagar-la-deuda-de-uno-de-los-condenados-de-la-trama-gurtel-examigo-de-aznar-para-recuperar-locales-comerciales-que-ahora-son-de-un-banco/
+    type: resumen
+    relevancia: media
 ---

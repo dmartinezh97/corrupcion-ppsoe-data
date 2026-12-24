@@ -13,7 +13,7 @@ descripcion: |-
 
   La Audiencia Provincial de Cádiz dictó sentencia el 13 de mayo de 2013. La sentencia 600/2014 del Tribunal Supremo, de 3 de septiembre y difundida el día 19, rechazó los recursos de los condenados y estimó el de la Fiscalía, incorporando la falsedad documental y modificando las penas por prevaricación, malversación y falsedad. A Pacheco le impuso cinco años y seis meses de prisión, veinte meses de multa a cien euros diarios y seis años de inhabilitación especial. Las penas de los otros dos condenados se individualizan debajo.
 
-  El perjuicio acreditado por estos pagos fue de 206.833,66 euros. Las indemnizaciones se distribuyeron solidariamente entre Pacheco y cada beneficiario, sin multiplicar el importe por condenado. La libertad condicional de Pacheco se informó a finales de mayo de 2019, no el día de su cumpleaños; tampoco supuso por sí sola la extinción de todas las penas. En 2023 se informó de una petición de revisión y en octubre de 2026 seguía publicándose como pendiente su petición de indulto. No se han obtenido sus expedientes ni el desenlace judicial de la revisión.
+  El perjuicio acreditado por estos pagos fue de 206.833,66 euros. Las indemnizaciones se distribuyeron solidariamente entre Pacheco y cada beneficiario, sin multiplicar el importe por condenado. La libertad condicional de Pacheco se informó a finales de mayo de 2019, no el día de su cumpleaños; tampoco supuso por sí sola la extinción de todas las penas. En 2023 se informó de una petición de revisión y el Consejo de Ministros del 21 de diciembre de 2026 no incluyó su indulto entre los concedidos; la solicitud seguía sin respuesta. No se han obtenido sus expedientes ni el desenlace judicial de la revisión.
 
   La [sentencia oficial del Supremo](https://www.poderjudicial.es/stfls/SALA%20DE%20PRENSA/NOTAS%20DE%20PRENSA/TS%20Penal%2003-09-2014.pdf) reúne la casación y la segunda sentencia. La primera instancia había absuelto de falsedad, pero el recurso del Ministerio Fiscal prosperó. La segunda sentencia sustituye las penas: la inhabilitación de Pacheco pasa a **seis años de inhabilitación especial**, y no se conserva como pena final la de ocho años que recogía la instancia. No se suman ambas. Los nombres se han contrastado con la nota oficial nominal y la [copia nominal de la misma resolución](https://static.ecestaticos.com/file/d01/1f2/632/d011f2632ba1dffce9af41868a289e48.pdf), sin deducir identidades de los pseudónimos de la versión pública.
 
@@ -21,7 +21,7 @@ descripcion: |-
 
   La [noticia de libertad condicional](https://cadenaser.com/emisora/2019/06/01/radio_jerez/1559396821_420669.html) relata también otras causas de Pacheco. Casa del Rocío, Estación de Autobuses y Huertos de Ocio tienen procedimientos propios: sus penas y resultados no se trasladan a Asesores. La progresión penitenciaria individual no permite establecer la fecha de extinción de cada pena ni la situación de López o Cobacho.
 
-  La [petición de revisión publicada en 2023](https://www.elconfidencial.com/espana/andalucia/2023-01-30/prision-indulto-rebaja-malversacion-proces-pedro-pacheco-rehabilitarse_3565771/) y las informaciones sobre el indulto son solicitudes distintas. La [noticia de 15 de octubre de 2026](https://www.andaluciainformacion.es/articulo/jerez/atentos-ventana-garcia-ortiz-penultima-oportunidad-indulto-pacheco-antes-29n/202610151840263507882.amp.html) lo presenta todavía como expectativa. No se ha obtenido el expediente de gracia ni una resolución de revisión; tampoco se infiere de su ausencia una denegación o una concesión.
+  La [petición de revisión publicada en 2023](https://www.elconfidencial.com/espana/andalucia/2023-01-30/prision-indulto-rebaja-malversacion-proces-pedro-pacheco-rehabilitarse_3565771/) y las informaciones sobre el indulto son solicitudes distintas. La [noticia de 15 de octubre de 2026](https://www.andaluciainformacion.es/articulo/jerez/atentos-ventana-garcia-ortiz-penultima-oportunidad-indulto-pacheco-antes-29n/202610151840263507882.amp.html) lo presentaba todavía como expectativa. El 21 de diciembre el Gobierno aprobó cuatro indultos y [el de Pacheco no figuró entre ellos](https://www.andaluciainformacion.es/jerez/pedro-pacheco-queda-indulto-que-habria-permitido-volver-politica/202612211154353571690.html). La misma información precisa que las inhabilitaciones que siguen vigentes proceden de los casos Estación de Autobuses y Casa del Rocío, no de Asesores, y que habría un último Consejo de Ministros en enero. No se ha obtenido el expediente de gracia ni una resolución de revisión; tampoco se infiere de su ausencia una denegación o una concesión.
 
   El original judicial consta de 64 páginas y reproduce el fallo de instancia y la segunda sentencia con sus penas e indemnizaciones. La copia nominal tiene 69 páginas y fue contrastada en esos pasajes. La fecha de generación del PDF oficial, 22 de septiembre de 2014, no cambia la fecha judicial de 3 de septiembre. Los condenados pertenecían al PSA andalucista, distinto del PSOE; el pacto municipal no cambia esa adscripción.
 resumen: 'Pagos sin servicios a dos asesores del PSA en empresas municipales de Jerez: el Supremo condenó a Pedro
@@ -133,4 +133,14 @@ cronologia:
   relevancia: alta
   urls:
   - https://www.andaluciainformacion.es/articulo/jerez/atentos-ventana-garcia-ortiz-penultima-oportunidad-indulto-pacheco-antes-29n/202610151840263507882.amp.html
+- fecha: '2026-12-21'
+  titulo: El Consejo de Ministros no incluye el indulto a Pacheco
+  descripcion: El Gobierno aprueba cuatro indultos y deja fuera el del exalcalde de Jerez, que algunos medios
+    habían dado por hecho. La solicitud sigue sin respuesta. Las inhabilitaciones vigentes que motivan la petición
+    corresponden, según la prensa, a los casos Estación de Autobuses y Casa del Rocío.
+  type: indulto
+  relevancia: alta
+  urls:
+  - https://www.andaluciainformacion.es/jerez/pedro-pacheco-queda-indulto-que-habria-permitido-volver-politica/202612211154353571690.html
+  - https://www.lavozdelsur.es/actualidad/politica/el-gobierno-concede-cuatro-indultos-en-su-penultimo-consejo-de-ministros-y-deja-fuera-a-pacheco.html
 ---

@@ -25,7 +25,7 @@ descripcion: |-
 
   La absolución de Matas en 2019 se refiere a su posible intervención en una orden de pago; no anula las condenas de otros acusados. Su firmeza y eventuales recursos no se han comprobado.
 
-  Última Hora identificó nominalmente a Gálvez al informar en febrero de 2025 sobre su solicitud de rehabilitación funcionarial. El ATC 32/2025, que anonimiza al interesado y cita la sentencia 8/2014, documenta que un auto del tribunal sentenciador de 17 de julio de 2015 sustituyó la inhabilitación absoluta de diez años por una especial de ocho. No se atribuye esa modificación al Supremo ni se deduce la identidad solo de iniciales. El Constitucional resolvió una cuestión de aplicación de normas sobre rehabilitación, sin ordenar por sí mismo el reingreso. Queda pendiente la resolución contenciosa posterior y el original de revisión penal.
+  Última Hora identificó nominalmente a Gálvez al informar en febrero de 2025 sobre su solicitud de rehabilitación funcionarial. El ATC 32/2025, que anonimiza al interesado y cita la sentencia 8/2014, documenta que un auto del tribunal sentenciador de 17 de julio de 2015 sustituyó la inhabilitación absoluta de diez años por una especial de ocho. No se atribuye esa modificación al Supremo ni se deduce la identidad solo de iniciales. El Constitucional resolvió una cuestión de aplicación de normas sobre rehabilitación, sin ordenar por sí mismo el reingreso. En noviembre de 2025 se conoció que el TSJIB había estimado el recurso de Gálvez y ordenado a la Administración revisar su petición en tres meses, sin imponer el reingreso, según [Menorca - Es Diari](https://www.menorca.info/balears/noticias/2025/11/20/2515325/tsjib-levanta-veto-rehabilitar-como-funcionarios-corruptos.html). El 5 de diciembre, [Última Hora](https://www.ultimahora.es/noticias/local/2025/12/05/2525705/condenado-caso-turisme-jove-logra-plaza-libre-designacion-govern.html) informó de que ya estaba rehabilitado como funcionario y había obtenido un puesto de libre designación en el Govern; el portavoz del Ejecutivo afirmó que [no tenía ninguna inhabilitación](https://www.ultimahora.es/noticias/local/2025/12/05/2526023/govern-justifica-ascenso-trabajador-condenado-por-corrupcion-tiene-ninguna-inhabilitacion.html). Queda pendiente el original de la revisión penal.
 
   ### Límites documentales
 
@@ -44,8 +44,8 @@ implicados:
 - nombre: Juan Francisco Gálvez Díaz
   cargo: Exdirector general de Juventud del Govern balear
   rol: Condenado en la causa principal de 2014 por malversación, prevaricación, falsedad mercantil y fraude. Tres
-    años de prisión según resumen periodístico; revisión posterior de inhabilitación y rehabilitación funcionarial
-    diferenciadas.
+    años de prisión según resumen periodístico. Inhabilitación revisada en 2015; rehabilitado como funcionario según prensa de
+    diciembre de 2025.
 - nombre: Damián Amengual Aloy
   cargo: Exgerente del Consorcio Turisme Jove
   rol: Condenado en 2014 por malversación, prevaricación, falsedad mercantil, fraude y cohecho; tres años de prisión
@@ -116,4 +116,22 @@ cronologia:
   urls:
   - https://hj.tribunalconstitucional.es/es/Resolucion/Show/31527
   - https://www.ultimahora.es/noticias/local/2025/02/08/2321829/corrupcion-balears-decide-rehabilita-funcionario-condenado.html
+- fecha: '2025-11-20'
+  titulo: El TSJIB abre la puerta a la rehabilitación de Gálvez
+  descripcion: Se informa de que la Sala de lo Contencioso estima el recurso de Gálvez y deja sin aplicar la norma balear
+    que impedía rehabilitar a funcionarios condenados. La Administración debía revisar la petición en tres meses. No
+    modifica la condena penal. Es la fecha de publicación.
+  type: recurso
+  relevancia: media
+  urls:
+  - https://www.menorca.info/balears/noticias/2025/11/20/2515325/tsjib-levanta-veto-rehabilitar-como-funcionarios-corruptos.html
+- fecha: '2025-12-05'
+  titulo: Gálvez obtiene un puesto de libre designación en el Govern
+  descripcion: Última Hora informa de que Gálvez, rehabilitado como funcionario, ocupa en comisión de servicios una jefatura
+    en la Conselleria de Famílies. El portavoz del Govern defendió que no tenía ninguna inhabilitación.
+  type: declaración
+  relevancia: media
+  urls:
+  - https://www.ultimahora.es/noticias/local/2025/12/05/2525705/condenado-caso-turisme-jove-logra-plaza-libre-designacion-govern.html
+  - https://www.ultimahora.es/noticias/local/2025/12/05/2526023/govern-justifica-ascenso-trabajador-condenado-por-corrupcion-tiene-ninguna-inhabilitacion.html
 ---

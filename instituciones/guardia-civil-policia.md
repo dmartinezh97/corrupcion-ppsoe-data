@@ -1,15 +1,20 @@
 ---
 title: "Cúpula de Interior: Guardia Civil y Policía Nacional"
 description: "Direcciones generales de la Guardia Civil y de la Policía, dependientes del Ministerio del Interior y nombradas por el Consejo de Ministros"
-descripcionBreve: "Las direcciones las ocupan políticos del partido en el Gobierno. Con el PP, la cúpula de Interior está acusada de usar la Policía contra adversarios (Kitchen). Con el PSOE, el Supremo anuló el cese de un coronel por informar a una jueza, y la directora de la Guardia Civil está imputada"
+descripcionBreve: "Las direcciones las ocupan políticos del partido en el Gobierno. Con el PP, la Audiencia Nacional ha condenado a la cúpula de Interior por espiar a Bárcenas con medios policiales (Kitchen, sentencia no firme). Con el PSOE, el Supremo anuló el cese de un coronel por informar a una jueza, y la directora de la Guardia Civil está imputada"
 icon: "Shield"
 status: "Politizado"
 statusColor: "destructive"
 order: 14
 issues:
-  - descripcionCorta: "Operación Kitchen: la cúpula de Interior del PP en el banquillo"
-    descripcionBreve: "La cúpula de Interior de Rajoy, juzgada por el presunto espionaje a Bárcenas con fondos reservados (sin sentencia)"
+  - descripcionCorta: "Operación Kitchen: la cúpula de Interior del PP, condenada en primera instancia"
+    descripcionBreve: "El exministro Fernández Díaz y otras cinco personas, condenados en 2026 por espiar a Bárcenas con fondos reservados (sentencia no firme)"
     sources:
+      - title: "La Audiencia Nacional condena a 12 años de cárcel al exministro de Interior y al exsecretario de Seguridad por la operación Kitchen"
+        url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-Nacional-condena-a-12-anos-de-carcel-al-exministro-de-Interior-y-al-exsecretario-de-Seguridad-acusados-en-la--operacion-Kitchen--"
+        tipo: "oficial"
+        fecha: "2026-12-15"
+        partido: "PP"
       - title: "El caso Kitchen queda visto para sentencia con los informes finales de la defensa: «La verdad saldrá a la luz»"
         url: "https://www.eldebate.com/espana/20260728/caso-kitchen-queda-visto-sentencia-informes-finales-defensa-verdad-saldra-luz_444574.html"
         tipo: "noticia"

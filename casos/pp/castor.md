@@ -16,9 +16,9 @@ descripcion: |-
 
   Las vías penales son diferentes. La querella de ODG, Xnet y el Institut de Drets Humans contra Florentino Pérez, Recaredo del Potro, cinco exministros y dos exaltos cargos fue archivada por Carmen Lamela, según la información publicada el 21 de junio de 2018; no se han recuperado el auto ni la resolución posterior que permita precisar su firmeza. En la causa medioambiental, la Audiencia de Castellón absolvió en 2021 a Recaredo del Potro, José Luis Martínez Dalmau y Escal UGS, sin pronunciarse sobre responsabilidad civil. Europa Press informó el 30 de marzo de 2022 de que la Fiscalía y Aplaca desistían de recurrir y de que, según la compañía, la absolución se volvería firme. No se ha obtenido la resolución formal de firmeza: el anuncio de desistimientos no se convierte en una fecha de firmeza judicial comprobada. Tampoco se ha documentado aquí el resultado de las reclamaciones civiles anunciadas por los afectados.
 
-  El Supremo, en su sentencia 1580/2025, de 4 de diciembre, reconoció a Enagás el derecho a cobrar por administración y conservación del almacenamiento, con IVA e intereses y un beneficio industrial del 5 %, dejando la cantidad para ejecución de sentencia. No fijó una condena de 250 o 330 millones. En el informe anual de 2025, Enagás registraba por separado cuentas a cobrar de 125.007 miles de euros por operación y mantenimiento y 129.677 miles por desmantelamiento; son saldos contables a cierre de ese ejercicio, no la liquidación judicial definitiva. No se ha recuperado el auto relacionado AATS 2107/2026 citado en la cabecera de la sentencia ni el resultado de su ejecución.
+  El Supremo, en su sentencia 1580/2025, de 4 de diciembre, reconoció a Enagás el derecho a cobrar por administración y conservación del almacenamiento, con IVA e intereses y un beneficio industrial del 5 %, dejando la cantidad para ejecución de sentencia. No fijó una condena de 250 o 330 millones. En el informe anual de 2025, Enagás registraba por separado cuentas a cobrar de 125.007 miles de euros por operación y mantenimiento y 129.677 miles por desmantelamiento; son saldos contables a cierre de ese ejercicio, no la liquidación judicial. En ejecución de esa sentencia, el Supremo ordenó al Gobierno pagar a Enagás 272,9 millones de euros más intereses, según se conoció el 30 de noviembre de 2026: 134,9 millones por operación y mantenimiento y 138 millones por la primera fase del sellado de los pozos. Rechazó incluir los costes posteriores a 2025. El plazo de pago termina el 21 de enero de 2027 y no consta que se haya abonado.
 
-  El 5 de octubre de 2026 Enagás comunicó que había completado el sellado definitivo de los trece pozos, con tres tapones por pozo. Estimó esos trabajos en 241 millones de euros, pendientes de certificaciones finales. El sellado prepara la fase final de desmantelamiento de las instalaciones de superficie marinas y terrestres; no equivale a que haya terminado todo el desmantelamiento. Las cifras de compensación, financiación, devoluciones, mantenimiento y sellado no se suman como un perjuicio penal global. Al 17 de octubre de 2026, faltan los originales de los cierres penales y documentación suficiente sobre la ejecución y los recursos económicos posteriores.
+  El 5 de octubre de 2026 Enagás comunicó que había completado el sellado definitivo de los trece pozos, con tres tapones por pozo. Estimó esos trabajos en 241 millones de euros, pendientes de certificaciones finales. El sellado prepara la fase final de desmantelamiento de las instalaciones de superficie marinas y terrestres; no equivale a que haya terminado todo el desmantelamiento. Las cifras de compensación, financiación, devoluciones, mantenimiento y sellado no se suman como un perjuicio penal global. Al 17 de octubre de 2026, faltan los originales de los cierres penales y documentación suficiente sobre los demás recursos económicos.
 
   ### Procedimientos con objetos diferentes
 
@@ -372,4 +372,16 @@ cronologia:
   type: documento
   urls:
   - https://www.enagas.es/es/sala-comunicacion/actualidad/notas-prensa/almacenamiento-castor/
+- fecha: '2026-11-30'
+  titulo: Se conoce la orden del Supremo de pagar 272,9 millones a Enagás
+  descripcion: En ejecución de la STS 1580/2025, el Tribunal Supremo ordena al Gobierno abonar 134,9 millones de euros
+    por operación y mantenimiento y 138 millones por la primera fase del sellado de los pozos, más intereses. Excluye
+    los costes previstos para ejercicios posteriores a 2025, por no estar definitivamente determinados. El pago debe
+    hacerse antes del 21 de enero de 2027. Es una liquidación entre el Estado y el gestor del almacén, no un daño declarado
+    por un delito. La fecha es la de publicación.
+  type: sentencia
+  relevancia: alta
+  urls:
+  - https://www.diaridetarragona.com/economia/277042/supremo-obliga-pagar-272-9-millones-enagas-fallido-almacen-castor.html
+  - https://www.diarimes.com/es/ebre/261130/supremo-ordena-gobierno-pagar-273-meur-enagas-mantenimiento-sellado-pozos-castor_245142.html
 ---

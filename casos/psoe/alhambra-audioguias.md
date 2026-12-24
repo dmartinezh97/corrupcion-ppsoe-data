@@ -7,10 +7,10 @@ año: 2015
 fechaInicio: '2007-09-03'
 estadoPrincipal: Absuelto
 recursoPendiente: Sin determinar
-firmeza: Sin determinar
-estado: Absolución penal y responsabilidad contable
+firmeza: Firme
+estado: Absolución penal firme y responsabilidad contable
 descripcion: |-
-  El procedimiento penal examinó la adjudicación y gestión del servicio de audioguías del Patronato de la Alhambra y Generalife a GTP Museum Solutions, posteriormente Stendhal Museum Solutions. La Audiencia Provincial de Granada absolvió a los cuatro acusados en su sentencia 86/2023, de 27 de febrero, notificada el 6 de marzo. Según las crónicas de Europa Press y El Independiente de Granada publicadas en septiembre de 2026, el Tribunal Supremo rechazó el recurso de la Junta de Andalucía y confirmó esa absolución. No se ha podido contrastar el original del Supremo ni su número; la fecha de 10 de septiembre procede de la crónica periodística.
+  El procedimiento penal examinó la adjudicación y gestión del servicio de audioguías del Patronato de la Alhambra y Generalife a GTP Museum Solutions, posteriormente Stendhal Museum Solutions. La Audiencia Provincial de Granada absolvió a los cuatro acusados en su sentencia 86/2023, de 27 de febrero, notificada el 6 de marzo. Según las crónicas de Europa Press y El Independiente de Granada publicadas en septiembre de 2026, el Tribunal Supremo rechazó el recurso de la Junta de Andalucía y confirmó esa absolución, que [queda firme](https://www.andaluciainformacion.es/articulo/granada/andalucia-granada-tribunales-supremo-confirma-absolucion-villafranca-resto-acusados-caso-audioguias/202609241209243486345.html). No se ha podido contrastar el original del Supremo ni su número; la fecha de 10 de septiembre procede de la crónica periodística.
 
   La jurisdicción contable siguió un procedimiento distinto, referido tanto al contrato de audioguías como al de tiendas. La sentencia 1/2023 del Tribunal de Cuentas, de 13 de enero, declaró a María del Mar Villafranca responsable contable directa de un alcance de 404.265,19 euros, más intereses, y absolvió a su sucesor, Reynaldo Fernández Manzano. La Sala de Justicia confirmó íntegramente ese pronunciamiento el 21 de mayo de 2025, al desestimar los recursos de Villafranca y de la Junta. Del principal, 129.018,08 euros corresponden al reconocimiento de deuda relacionado con audioguías y 275.247,11 euros a deducciones del canon de tiendas. No son dos daños que deban añadirse al total.
 
@@ -122,4 +122,5 @@ cronologia:
   urls:
   - https://www.iustel.com/diario_del_Derecho/noticia.asp?ref_iustel=1269570
   - https://www.elindependientedegranada.es/politica/supremo-confirma-absolucion-mar-villafranca-tumbar-ultimo-recurso-junta
+  - https://www.andaluciainformacion.es/articulo/granada/andalucia-granada-tribunales-supremo-confirma-absolucion-villafranca-resto-acusados-caso-audioguias/202609241209243486345.html
 ---

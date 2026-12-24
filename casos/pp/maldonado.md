@@ -22,13 +22,16 @@ descripcion: |-
 
   Las fechas actuales de la cabecera del medio y los widgets no se usan como fecha de las noticias históricas. El exalcalde está identificado nominalmente en prensa; los seudónimos judiciales no se traducen a nombres reales. El nombre completo del hermano que figuraba antes no se ha revalidado nominalmente: la noticia lo llama Fernando y el original judicial confirma su posición familiar y societaria, sin revelar la identidad.
 
-  Está disponible en el CENDOJ la sentencia de la Audiencia 353/2017, de 6 de julio de 2017 (ECLI:ES:APGR:2017:1567), de 24 páginas. No se han obtenido originales del eventual amparo ni del estado final del técnico no recurrente. El convenio de 22 de agosto de 2005 es un antecedente contractual; no está acreditado el día de inicio de la investigación. Al 17 de octubre de 2026, no consta una resolución posterior que cambie las absoluciones; ello no acredita la inexistencia de otras actuaciones. La firmeza de los fallos del Supremo se apoya en su advertencia expresa de ausencia de recurso, sin fijar una fecha documental de cierre global. No se cuantifica coste: ni beneficios estimados, presupuestos de obra, tasas ni multas se suman como perjuicio patrimonial acreditado.
+  Está disponible en el CENDOJ la sentencia de la Audiencia 353/2017, de 6 de julio de 2017 (ECLI:ES:APGR:2017:1567), de 24 páginas. No se han obtenido originales del eventual amparo ni del estado final del técnico no recurrente. El convenio de 22 de agosto de 2005 es un antecedente contractual; no está acreditado el día de inicio de la investigación. No consta una resolución posterior que cambie las absoluciones; ello no acredita la inexistencia de otras actuaciones. La firmeza de los fallos del Supremo se apoya en su advertencia expresa de ausencia de recurso, sin fijar una fecha documental de cierre global. No se cuantifica coste: ni beneficios estimados, presupuestos de obra, tasas ni multas se suman como perjuicio patrimonial acreditado.
+
+  En la vía contencioso-administrativa, distinta de la penal, el TSJA desestimó el 11 de diciembre de 2026 una reclamación de 3,7 millones de euros contra el Ayuntamiento de Gójar por el convenio de 2005, según [Ideal](https://www.ideal.es/granada/tumban-reclamacion-cuatro-millones-ayuntamiento-gojar-convenio-20261216234602-nt.html), único medio localizado que lo recoge. Impuso 1.000 euros en costas y cabe recurso de casación. La decisión no afecta a las absoluciones ni fija un daño público.
 resumen: "El Supremo absolvió en octubre de 2018 al exalcalde de Gójar, a su hermano y al secretario habilitado tras condenas por actuaciones urbanísticas"
 lugar: "Gójar, Granada, Andalucía"
 tribunal:
   - "Juzgado de Instrucción nº 1 de Granada"
   - "Audiencia Provincial de Granada, Sección Primera"
   - "Tribunal Supremo, Sala de lo Penal"
+  - "TSJA, Sala de lo Contencioso-Administrativo, Sección Primera (reclamación contra el Ayuntamiento)"
 numeroSentencia: "STS 491/2018, de 23 de octubre; ROJ STS 3689/2018; recurso 2363/2017"
 implicados:
   - nombre: "Francisco Javier Maldonado Escobar"
@@ -107,4 +110,11 @@ cronologia:
     type: "recurso"
     urls:
       - "https://www.europapress.es/andalucia/noticia-psoe-estudia-recurrir-constitucional-sentencia-revoca-condena-exalcalde-gojar-pp-20181026143649.html"
+  - fecha: "2026-12-11"
+    titulo: "El TSJA rechaza la reclamación millonaria por el convenio de 2005"
+    descripcion: "La Sección Primera de lo Contencioso-Administrativo desestima la petición de 3,7 millones de euros contra el Ayuntamiento de Gójar. Cabe casación. Lo publica Ideal el 17 de diciembre; es un litigio administrativo que no altera las absoluciones penales."
+    type: "sentencia"
+    relevancia: "alta"
+    urls:
+      - "https://www.ideal.es/granada/tumban-reclamacion-cuatro-millones-ayuntamiento-gojar-convenio-20261216234602-nt.html"
 ---

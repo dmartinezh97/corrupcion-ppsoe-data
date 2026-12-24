@@ -8,7 +8,7 @@ recursoPendiente: Sin determinar
 firmeza: Sin determinar
 estado: cerrado con condenas
 resumen: 'Contratación pública y dádivas en Asturias: condenas modificadas por el Supremo en 2019; pieza Mareína
-  archivada en 2026.'
+  archivada en 2026 e indemnización de Otero y Muñiz ratificada por el Supremo, según prensa de noviembre de 2026.'
 descripcion: |-
   El caso investigó adjudicaciones y dádivas en varias consejerías asturianas, no sólo obras de Educación. El Supremo modificó las penas en septiembre de 2019; la firmeza de la causa principal y la orden de ejecución fueron comunicadas oficialmente en octubre de ese año. En 2023 se informó de una responsabilidad civil de 2.180.759 euros a favor del Principado. La pieza Mareína fue sobreseída por cosa juzgada en 2026. Información pendiente al 17 de octubre de 2026: faltan los originales de la liquidación civil y del archivo de Mareína, así como su evolución y firmeza; no se acredita el cobro de las indemnizaciones ni la extinción individual actual de todas las penas.
 
@@ -28,7 +28,7 @@ descripcion: |-
 
   ### Daño e indemnizaciones
 
-  La cuantía de coste corresponde exclusivamente a los 2.180.759 euros de responsabilidad civil a favor del Principado que RTPA/EFE comunicó el 6 de julio de 2023. La noticia describe cerca de 1,5 millones a cargo de Renedo, solidaridad de Muñiz hasta 198.000 euros dentro de esa obligación y algo más de 690.000 euros para Otero. No se vuelve a sumar el límite solidario. También informa de que no se fijaba indemnización a Sánchez por falta de pruebas. Los 4,9 millones reclamados y las multas son magnitudes distintas. Falta la ejecutoria original para cotejar el reparto exacto, recursos y cobro efectivo. [RTPA/EFE, 2023](https://www.rtpa.es/noticias-asturias%3ATres-condenados-por-el-caso-Renedo-deberan-devolver-2%2C2-millones-al-Principado_111688668817.html).
+  La cuantía de coste corresponde exclusivamente a los 2.180.759 euros de responsabilidad civil a favor del Principado que RTPA/EFE comunicó el 6 de julio de 2023. La noticia describe cerca de 1,5 millones a cargo de Renedo, solidaridad de Muñiz hasta 198.000 euros dentro de esa obligación y algo más de 690.000 euros para Otero. No se vuelve a sumar el límite solidario. También informa de que no se fijaba indemnización a Sánchez por falta de pruebas. Los 4,9 millones reclamados y las multas son magnitudes distintas. El 13 de noviembre de 2026, El Fielato informó de que el Supremo había desestimado los recursos contra los autos de ejecución y ratificado que Otero y Muñiz abonen conjuntamente 629.820 euros al Principado; es la única fuente disponible sobre esa resolución y la cifra no se suma al total de 2023, sino que forma parte de él. [El Fielato, 2026](https://www.elfielato.es/asturias/supremo-maria-jesus-otero-caso-marea-indemnizacion/20261113104126105498.amp.html). Falta la ejecutoria original para cotejar el reparto exacto, recursos y cobro efectivo. [RTPA/EFE, 2023](https://www.rtpa.es/noticias-asturias%3ATres-condenados-por-el-caso-Renedo-deberan-devolver-2%2C2-millones-al-Principado_111688668817.html).
 
   ### Mareína: pieza separada
 
@@ -51,7 +51,7 @@ implicados:
 - nombre: María Jesús Otero
   cargo: Exdirectora general de Planificación educativa
   rol: 'Pena fijada en casación: cinco años y cinco meses de prisión; responsabilidad civil cuantificada en ejecución
-    según la información de 2023.'
+    y, según El Fielato, ratificada por el Supremo en 2026: 629.820 euros conjuntamente con Muñiz.'
 - nombre: Marta Renedo
   cargo: Funcionaria de la Administración asturiana
   rol: El Supremo mantuvo nueve años de prisión; no nueve años y medio. Responsabilidad civil cuantificada en ejecución.
@@ -62,7 +62,8 @@ implicados:
 - nombre: Víctor Manuel Muñiz
   cargo: Empresario de Igrafo
   rol: 'Pena fijada en casación: cinco años y dos meses de prisión. La información de 2023 describe responsabilidad
-    civil solidaria limitada, no un daño adicional.'
+    civil solidaria limitada, no un daño adicional; en 2026 se informó de la ratificación por el Supremo de 629.820 euros
+    conjuntamente con Otero.'
 - nombre: Maximino Fernández Álvarez
   cargo: Empresario de Asac Comunicaciones
   rol: 'Pena fijada en casación: un año de prisión.'
@@ -137,4 +138,13 @@ cronologia:
   urls:
   - https://www.rtpa.es/noticias-asturias/2026-02-27/La-Fiscalia-no-recurrira-el-caso-Mareina_111772189100.html
   type: recurso
+- fecha: '2026-11-13'
+  titulo: Se informa de que el Supremo ratifica la indemnización de Otero y Muñiz
+  descripcion: El Fielato informa de que el Tribunal Supremo desestima los recursos contra los autos de ejecución
+    de la Audiencia y mantiene que ambos abonen conjuntamente 629.820 euros al Principado. Es la fecha de la
+    noticia, procedente de un único medio; la cantidad forma parte de la responsabilidad civil fijada en 2023.
+  type: recurso
+  relevancia: alta
+  urls:
+  - https://www.elfielato.es/asturias/supremo-maria-jesus-otero-caso-marea-indemnizacion/20261113104126105498.amp.html
 ---

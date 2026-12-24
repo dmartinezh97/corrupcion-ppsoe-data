@@ -16,7 +16,11 @@ descripcion: |-
 
   Por la contratación de Antonio Torres, exalcalde socialista de Lebrija, la sentencia 168/2025 de la Audiencia de Sevilla, de 29 de abril y notificada el 30, condenó a Villén a tres años y seis meses de prisión y a Torres a dos años y tres meses, además de inhabilitaciones. Ambos debían indemnizar solidariamente a la Junta con 359.973,51 euros. Esa sentencia admitía apelación; no se ha verificado su resultado posterior.
 
-  Las informaciones de 2025 sobre 84 contrataciones y 9.465.332 euros de contratos describen indicios de investigación, no 84 condenas ni una cifra global de daño probado. En marzo de 2026 se conoció la continuación por procedimiento abreviado contra Villén y otras cinco personas por las subvenciones del consorcio CTI de San Fernando. No equivale a una apertura de juicio o condena. Faltan originales y resultados individuales de esas ramas, el seguimiento de los recursos y el desenlace completo hasta el 15 de octubre de 2026.
+  Las informaciones de 2025 sobre 84 contrataciones y 9.465.332 euros de contratos describen indicios de investigación, no 84 condenas ni una cifra global de daño probado. En marzo de 2026 se conoció la continuación por procedimiento abreviado contra Villén y otras cinco personas por las subvenciones del consorcio CTI de San Fernando. No equivale a una apertura de juicio o condena. Faltan originales y resultados individuales de esas ramas, el seguimiento de los recursos y el desenlace completo.
+
+  Un informe de la UCO de 231 páginas, entregado al juzgado el 29 de julio de 2026, analizó diez de las contrataciones de personal y las consideró arbitrarias, según [El Debate](https://www.eldebate.com/espana/andalucia/20260914/uco-detecta-enchufes-medida-familiares-cargos-psoe-faffe-cuando-iba-disuelta_458376.html) y [Vozpópuli](https://www.vozpopuli.com/espana/andalucia/la-uco-cifra-en-35-millones-el-sueldo-cobrado-por-ocho-enchufados-por-el-psoe-en-la-faffe-que-aun-siguen-en-nomina.html). Cifra en 3.480.200 euros brutos las nóminas percibidas por esas diez personas, ocho de las cuales siguen en el SAE. Son conclusiones policiales, no hechos probados en sentencia.
+
+  En otra pieza, sobre ayudas a extrabajadores de Delphi canalizadas a través de la FAFFE, un auto de 15 de septiembre de 2026 acordó la continuación contra Villén, el exconsejero de Innovación Martín Soler, Jesús María Rodríguez Román, Jacinto Cañete y Antonio Diz-Lois por presunta prevaricación y malversación. La instructora de la plaza 10 de la Sección de Instrucción de Sevilla sitúa las transferencias en 1.823.611,63 euros y el perjuicio en 1.528.028,28, según [El Debate](https://www.eldebate.com/espana/andalucia/20261103/paso-banquillo-cinco-ex-altos-cargos-psoe-agujero-millonario-ayudas-delphi_476495.html) y [Vozpópuli](https://www.vozpopuli.com/espana/andalucia/la-herida-de-delphi-en-cadiz-becas-ayudas-y-prejubilaciones-para-sus-extrabajadores-bajo-la-lupa-de-la-justicia.html). Las acusaciones debían pronunciarse sobre la apertura de juicio oral; no es una condena.
 
   El procedimiento de las tarjetas y el de la contratación de Torres tienen hechos y condenas diferentes. En las tarjetas, EFE explica que la sentencia inicial, posterior al veredicto de un jurado, trató pagos en clubes de alterne y la simulación de devoluciones. La información de la apelación de 2026 recoge una indemnización de unos 24.000 euros a cargo de Villén, descontando una devolución de unos 8.400 euros, y otra obligación solidaria con Valls de 6.300 euros. Sin el fallo original de esta pieza no se reconstruye una liquidación exacta ni se suman esas cantidades como perjuicio global de toda la FAFFE.
 
@@ -32,6 +36,7 @@ resumen: 'FAFFE: condenas y apelación por tarjetas, condena recurrible por la c
 lugar: Sevilla, Andalucía
 tribunal:
 - Juzgado de Instrucción número 6 de Sevilla
+- Sección de Instrucción del Tribunal de Instancia de Sevilla, plaza 10 (ayudas a extrabajadores de Delphi)
 - Audiencia Provincial de Sevilla, Sección Tercera (contratación de Torres)
 - Audiencia Provincial de Sevilla, Tribunal del Jurado (tarjetas)
 - Tribunal Superior de Justicia de Andalucía (apelación de tarjetas)
@@ -41,7 +46,8 @@ implicados:
   cargo: Exdirector general técnico de la FAFFE
   rol: 'Tarjetas: pena de prisión rebajada por el TSJA a cinco años y tres meses, según EFE en abril de 2026. Contratación
     de Torres: condenado a tres años y seis meses de prisión, seis años de inhabilitación absoluta y siete de especial
-    en abril de 2025. Recursos/firmeza posteriores no verificados; investigado en otras ramas.'
+    en abril de 2025. Recursos/firmeza posteriores no verificados.
+    Afectado por la continuación por procedimiento abreviado en las piezas CTI y de ayudas a extrabajadores de Delphi.'
 - nombre: Ana Valls
   cargo: Exdirectora económico-financiera de la FAFFE
   rol: Condenada en la pieza de tarjetas; pena de prisión rebajada de cinco años y tres meses a cuatro años y seis
@@ -51,6 +57,22 @@ implicados:
   rol: Condenado en abril de 2025 como cooperador necesario de prevaricación y malversación a dos años y tres meses
     de prisión, cuatro años de inhabilitación absoluta y cuatro de especial; indemnización solidaria con Villén.
     Apelación y firmeza posteriores no verificadas.
+- nombre: Martín Soler Márquez
+  cargo: Exconsejero de Innovación de la Junta de Andalucía y expresidente de la Agencia IDEA
+  rol: Investigado en la pieza de ayudas a extrabajadores de Delphi canalizadas por la FAFFE; el auto de 15 de septiembre
+    de 2026 acuerda continuar contra él por presunta prevaricación y malversación. Sin condena en esta pieza.
+- nombre: Jesús Rodríguez Román
+  cargo: Exviceconsejero de Innovación de la Junta de Andalucía
+  rol: Investigado en la pieza de ayudas a extrabajadores de Delphi canalizadas por la FAFFE; el auto de 15 de septiembre
+    de 2026 acuerda continuar contra él por presunta prevaricación y malversación. Sin condena en esta pieza.
+- nombre: Jacinto Cañete
+  cargo: Exdirector general de IDEA
+  rol: Investigado en la pieza de ayudas a extrabajadores de Delphi canalizadas por la FAFFE; el auto de 15 de septiembre
+    de 2026 acuerda continuar contra él por presunta prevaricación y malversación. Sin condena en esta pieza.
+- nombre: Antonio Diz-Lois Ruiz
+  cargo: Exdirector financiero de IDEA
+  rol: Investigado en la pieza de ayudas a extrabajadores de Delphi canalizadas por la FAFFE; el auto de 15 de septiembre
+    de 2026 acuerda continuar contra él por presunta prevaricación y malversación. Sin condena en esta pieza.
 tags:
 - corrupción
 - malversación
@@ -129,5 +151,26 @@ cronologia:
   urls:
   - https://efe.com/andalucia/2026-04-24/rebajan-la-pena-al-exdirector-de-la-fundacion-andaluza-condenado-por-pagos-en-prostibulos/
   type: recurso
+  relevancia: alta
+- fecha: '2026-09-14'
+  titulo: Se conoce un nuevo informe de la UCO sobre diez contrataciones
+  descripcion: El informe, de 231 páginas y entregado al juzgado el 29 de julio, considera arbitrarias las incorporaciones
+    analizadas y cifra en 3.480.200 euros brutos las nóminas percibidas por las diez personas; ocho siguen en el SAE.
+    Son conclusiones policiales adelantadas por ABC, no una resolución judicial. La fecha es la de publicación.
+  urls:
+  - https://www.eldebate.com/espana/andalucia/20260914/uco-detecta-enchufes-medida-familiares-cargos-psoe-faffe-cuando-iba-disuelta_458376.html
+  - https://www.vozpopuli.com/espana/andalucia/la-uco-cifra-en-35-millones-el-sueldo-cobrado-por-ocho-enchufados-por-el-psoe-en-la-faffe-que-aun-siguen-en-nomina.html
+  type: investigacion
+  relevancia: media
+- fecha: '2026-09-15'
+  titulo: Fin de la instrucción de las ayudas a extrabajadores de Delphi
+  descripcion: La jueza Pilar Ordóñez acuerda continuar contra Fernando Villén, Martín Soler, Jesús María Rodríguez
+    Román, Jacinto Cañete y Antonio Diz-Lois por presunta prevaricación y malversación en ayudas de 1,8 millones canalizadas
+    por la FAFFE. Da diez días a las acusaciones para pronunciarse. El auto se conoció en noviembre y no equivale
+    a una apertura de juicio oral ni a una condena.
+  urls:
+  - https://www.eldebate.com/espana/andalucia/20261103/paso-banquillo-cinco-ex-altos-cargos-psoe-agujero-millonario-ayudas-delphi_476495.html
+  - https://www.vozpopuli.com/espana/andalucia/la-herida-de-delphi-en-cadiz-becas-ayudas-y-prejubilaciones-para-sus-extrabajadores-bajo-la-lupa-de-la-justicia.html
+  type: investigacion
   relevancia: alta
 ---

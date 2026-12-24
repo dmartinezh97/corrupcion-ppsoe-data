@@ -1,51 +1,74 @@
 ---
-coste: 109371
+coste: 0
 nombre: "Gran Alacant"
 partido: "PP"
 completado: false
 año: 2016
 estadoPrincipal: Resultados mixtos
 recursoPendiente: Sin determinar
-firmeza: Sin determinar
-estado: "desconocido"
+firmeza: No firme
+estado: "condenas rebajadas en apelación, recurribles en casación"
 descripcion: |-
   Procedimiento por la gestión de una clínica privada en dependencias municipales de Gran Alacant, en Santa Pola (Alicante). La sentencia 192/2025 de la Audiencia Provincial de Alicante, de 13 de mayo, consideró probado que el entonces alcalde del PP Miguel Zaragoza y el concejal de Personal Jorge Perelló toleraron incumplimientos de la concesionaria a cambio de contratar a personas de su entorno. El contrato de concesión se firmó el 13 de marzo de 2006; preveía un canon anual de 10.920 euros y diversas prestaciones, entre ellas el seguimiento de bajas del personal municipal.
 
-  La Audiencia condenó a Zaragoza, Perelló y los médicos Fernando Gómez Soler y Manuel Rodríguez Bernal a seis años y medio de prisión para cada uno por prevaricación en concurso con fraude y por cohecho. Pilar Zaragoza recibió dos años y tres meses como cómplice de cohecho. Loreto Cascales, Francisco Martín y Antonio Jesús Martínez fueron absueltos. La indemnización de 109.371,96 euros corresponde solidariamente a los cuatro primeros condenados, no a Pilar; de ella ya se habían abonado 13.022,96 euros.
+  La Audiencia condenó a Zaragoza, Perelló y los médicos Fernando Gómez Soler y Manuel Rodríguez Bernal a seis años y medio de prisión para cada uno por prevaricación en concurso con fraude y por cohecho. Pilar Zaragoza recibió dos años y tres meses como cómplice de cohecho. Loreto Cascales, Francisco Martín y Antonio Jesús Martínez fueron absueltos. La Audiencia impuso además a los cuatro primeros una indemnización solidaria de 109.371,96 euros.
 
-  El 21 de mayo de 2025 se informó de una aclaración de la Audiencia que habilitaba la apelación ante el Tribunal Superior de Justicia valenciano, corrigiendo la indicación inicial de casación directa. No se ha verificado la resolución de una eventual apelación, la firmeza individual de los pronunciamientos ni nuevas decisiones de este procedimiento en 2026. El estado actual queda, por tanto, sin determinar: la condena de primera instancia no se presenta como firme ni como cierre definitivo.
+  El Tribunal Superior de Justicia valenciano revocó parte de ese fallo en la sentencia 345/2026, de 3 de noviembre. Anuló todas las condenas por cohecho al no apreciar la dádiva o retribución que exige el delito, absolvió a Pilar Zaragoza y dejó sin efecto la indemnización. Mantuvo dos años de prisión para Zaragoza, Perelló y los dos médicos por prevaricación en concurso con fraude. La sentencia puede recurrirse en casación ante el Supremo.
+
+  El 21 de mayo de 2025 se informó de una aclaración de la Audiencia que habilitaba la apelación ante el Tribunal Superior de Justicia valenciano, corrigiendo la indicación inicial de casación directa. La apelación se resolvió en noviembre de 2026. La defensa de Perelló y Pilar Zaragoza anunció que estudiaba recurrir al Supremo la condena que subsiste; no consta que se haya presentado recurso de casación.
 
   La actividad médica privada en el edificio municipal precedía a la concesión: la sentencia de primera instancia sitúa el trabajo de Fernando Gómez en ese inmueble desde 1989 y su colaboración con Manuel Rodríguez desde 2004. El procedimiento de concesión comenzó el 20 de abril de 2005 y culminó con el contrato de marzo de 2006. No se ha verificado una fecha exacta de inicio de todas las conductas cuestionadas.
 
-  El contrato no consistía simplemente en regalar un local. Preveía el pago de un canon y servicios a favor del Ayuntamiento, cuya compensación exigía acreditar las prestaciones y practicar las liquidaciones. La Audiencia consideró que los responsables políticos y los médicos toleraron conscientemente los incumplimientos y que la contratación de auxiliares elegidos por el entorno municipal constituía la contrapartida. En 2012 se redujeron verbalmente la superficie utilizada y el canon, a 6.176 euros, sin la tramitación exigible. Estas conclusiones pertenecen a la sentencia de primera instancia y no se presentan como un pronunciamiento firme confirmado en recurso.
+  El contrato no consistía simplemente en regalar un local. Preveía el pago de un canon y servicios a favor del Ayuntamiento, cuya compensación exigía acreditar las prestaciones y practicar las liquidaciones. La Audiencia consideró que los responsables políticos y los médicos toleraron conscientemente los incumplimientos y que la contratación de auxiliares elegidos por el entorno municipal constituía la contrapartida. En 2012 se redujeron verbalmente la superficie utilizada y el canon, a 6.176 euros, sin la tramitación exigible. Estas conclusiones pertenecen a la sentencia de primera instancia. El TSJCV descartó después que la contratación de personal fuera una retribución para los responsables municipales.
 
-  La responsabilidad de cada persona es distinta. Los médicos fueron considerados cooperadores necesarios en la prevaricación en concurso con fraude y autores de cohecho; Pilar Zaragoza, cómplice de este último delito. Para Cascales y los dos trabajadores absueltos no se acreditó el conocimiento del pacto ilícito. Ni su contratación ni su vinculación política equivalen por sí solas a una condena.
+  En la sentencia de la Audiencia, la responsabilidad de cada persona era distinta. Los médicos fueron considerados cooperadores necesarios en la prevaricación en concurso con fraude y autores de cohecho; Pilar Zaragoza, cómplice de este último delito; el TSJCV anuló estas condenas por cohecho. Para Cascales y los dos trabajadores absueltos no se acreditó el conocimiento del pacto ilícito. Ni su contratación ni su vinculación política equivalen por sí solas a una condena.
 
-  El fallo fija **109.371,96 euros de responsabilidad civil**, con **13.022,96 euros ya pagados** al dictarse sentencia. Obliga conjunta y solidariamente a Zaragoza, Perelló y los dos médicos, con responsabilidad subsidiaria de la sociedad por estos últimos. Esa cantidad se distingue de las multas penales, las costas y los intereses. Existe una discrepancia aritmética en el desglose del hecho probado decimoquinto: sus dos partidas no suman el total allí expresado. Se conserva la cifra del fallo sin reconstruir un supuesto coste agregado ni atribuir toda la indemnización a suministros impagados.
+  El fallo de la Audiencia fijaba **109.371,96 euros de responsabilidad civil**, con **13.022,96 euros ya pagados** al dictarse sentencia. Obligaba conjunta y solidariamente a Zaragoza, Perelló y los dos médicos, con responsabilidad subsidiaria de la sociedad por estos últimos. Esa cantidad se distingue de las multas penales, las costas y los intereses. Existe una discrepancia aritmética en el desglose del hecho probado decimoquinto: sus dos partidas no suman el total allí expresado. El TSJCV eliminó esa indemnización porque se apoyaba en una liquidación municipal que la jurisdicción contencioso-administrativa había anulado en 2021. Por eso no se registra un coste.
 
-  Cada uno de los cuatro condenados a seis años y medio recibió además una multa de un año y seis meses a doce euros diarios, junto con las inhabilitaciones especificadas en el fallo. Pilar recibió nueve meses de multa con esa cuota y seis años de inhabilitación para cargos municipales; la sociedad, tres años de multa y cuatro de inhabilitación para las actividades públicas descritas. No se ha comprobado la ejecución de estas penas. La noticia de mayo de 2025 sobre la aclaración de la vía de recurso impide mantener sin matices la indicación inicial de casación directa. Quedan por localizar el auto íntegro de aclaración y las actuaciones posteriores, sin inferir firmeza o continuidad por ausencia de noticias hasta el 15 de octubre de 2026.
-resumen: "Condenas de primera instancia por la gestión de la clínica Gran Alacant y absolución de tres acusados; firmeza posterior no verificada"
+  En primera instancia, cada uno de los cuatro condenados a seis años y medio recibió además una multa de un año y seis meses a doce euros diarios, junto con las inhabilitaciones especificadas en el fallo. Pilar recibió nueve meses de multa con esa cuota y seis años de inhabilitación para cargos municipales; la sociedad, tres años de multa y cuatro de inhabilitación para las actividades públicas descritas. Las penas ligadas al cohecho quedaron anuladas en apelación.
+resumen: "Cuatro condenas a dos años de prisión por la gestión de la clínica Gran Alacant; el TSJCV anuló en noviembre de 2026 las condenas por cohecho y la indemnización. Cabe casación"
 lugar: "Santa Pola, Alicante, Comunidad Valenciana"
 tribunal:
   - "Juzgado de Instrucción número 2 de Elche"
   - "Audiencia Provincial de Alicante - Sección Undécima, sede en Elche"
-numeroSentencia: "Sentencia 192/2025, de 13 de mayo, Audiencia Provincial de Alicante, Sección Undécima"
+  - "Tribunal Superior de Justicia de la Comunitat Valenciana - Sala de lo Civil y Penal (apelación)"
+numeroSentencia: "Sentencia 192/2025, de 13 de mayo, Audiencia Provincial de Alicante, Sección Undécima; sentencia 345/2026, de 3 de noviembre, TSJCV"
 implicados:
   - nombre: "Miguel Zaragoza"
     cargo: "Alcalde de Santa Pola (PP) entre 2003 y 2015"
-    rol: "Condenado en primera instancia a dos años de prisión por prevaricación en concurso con fraude y cuatro años y seis meses por cohecho, además de multa e inhabilitaciones. Firmeza posterior no verificada."
+    rol: "Condenado a dos años de prisión por prevaricación en concurso con fraude, pena mantenida por el TSJCV en noviembre de 2026. Absuelto en apelación del cohecho, por el que la Audiencia le había impuesto otros cuatro años y seis meses, y de la indemnización. La sentencia admite casación."
+    situacionProcesal:
+      estado: Condenado
+      fechaRevision: '2026-12-24'
+      fuentes:
+        - https://alicanteplaza.es/alicanteplaza/elcheplaza/el-tsj-rebaja-a-dos-anos-la-condena-al-exalcalde-de-santa-pola-por-los-enchufes-de-la-clinica-de-gran-alacant
   - nombre: "Jorge Perelló"
     cargo: "Concejal de Personal de Santa Pola (PP) en 2003-2007 y 2011-2015"
-    rol: "Condenado en primera instancia a dos años de prisión por prevaricación en concurso con fraude y cuatro años y seis meses por cohecho, además de multa e inhabilitaciones. Firmeza posterior no verificada."
+    rol: "Condenado a dos años de prisión por prevaricación en concurso con fraude, pena mantenida por el TSJCV en noviembre de 2026. Absuelto en apelación del cohecho, por el que la Audiencia le había impuesto otros cuatro años y seis meses, y de la indemnización. La sentencia admite casación."
+    situacionProcesal:
+      estado: Condenado
+      fechaRevision: '2026-12-24'
+      fuentes:
+        - https://alicanteplaza.es/alicanteplaza/elcheplaza/el-tsj-rebaja-a-dos-anos-la-condena-al-exalcalde-de-santa-pola-por-los-enchufes-de-la-clinica-de-gran-alacant
   - nombre: "Pilar Zaragoza"
     cargo: "Trabajadora contratada por la clínica; hermana de Miguel Zaragoza y pareja de Jorge Perelló"
-    rol: "Condenada en primera instancia a dos años y tres meses de prisión como cómplice de cohecho, nueve meses de multa a doce euros diarios e inhabilitación. No figura entre los cuatro obligados solidarios a la indemnización municipal. Firmeza posterior no verificada."
+    rol: "Absuelta por el TSJCV en noviembre de 2026. La Audiencia la había condenado en 2025 a dos años y tres meses de prisión como cómplice de cohecho. La sentencia admite casación."
   - nombre: "Fernando Gómez Soler"
     cargo: "Médico y apoderado de Clínica Gran Alacant SL"
-    rol: "Condenado en primera instancia a dos años de prisión como cooperador necesario en prevaricación en concurso con fraude y cuatro años y seis meses como autor de cohecho, además de multa e inhabilitaciones. Firmeza posterior no verificada."
+    rol: "Condenado a dos años de prisión por prevaricación en concurso con fraude como cooperador necesario, pena mantenida por el TSJCV en noviembre de 2026. Absuelto en apelación del cohecho, por el que la Audiencia le había impuesto otros cuatro años y seis meses, y de la indemnización. La sentencia admite casación."
+    situacionProcesal:
+      estado: Condenado
+      fechaRevision: '2026-12-24'
+      fuentes:
+        - https://alicanteplaza.es/alicanteplaza/elcheplaza/el-tsj-rebaja-a-dos-anos-la-condena-al-exalcalde-de-santa-pola-por-los-enchufes-de-la-clinica-de-gran-alacant
   - nombre: "Manuel Rodríguez Bernal"
     cargo: "Médico y administrador único de Clínica Gran Alacant SL"
-    rol: "Condenado en primera instancia a dos años de prisión como cooperador necesario en prevaricación en concurso con fraude y cuatro años y seis meses como autor de cohecho, además de multa e inhabilitaciones. Firmeza posterior no verificada."
+    rol: "Condenado a dos años de prisión por prevaricación en concurso con fraude como cooperador necesario, pena mantenida por el TSJCV en noviembre de 2026. Absuelto en apelación del cohecho, por el que la Audiencia le había impuesto otros cuatro años y seis meses, y de la indemnización. La sentencia admite casación."
+    situacionProcesal:
+      estado: Condenado
+      fechaRevision: '2026-12-24'
+      fuentes:
+        - https://alicanteplaza.es/alicanteplaza/elcheplaza/el-tsj-rebaja-a-dos-anos-la-condena-al-exalcalde-de-santa-pola-por-los-enchufes-de-la-clinica-de-gran-alacant
   - nombre: "Loreto Cascales"
     cargo: "Concejala de Gran Alacant (PP) durante los hechos y exdiputada nacional"
     rol: "Absuelta en primera instancia: no se acreditó que conociera los acuerdos ilícitos ni que decidiera sobre la concesión. Firmeza individual posterior no verificada."
@@ -57,7 +80,7 @@ implicados:
     rol: "Absuelto en primera instancia: no se acreditó que conociera el pacto que motivó su contratación. Firmeza individual posterior no verificada."
   - nombre: "Clínica Gran Alacant SL"
     cargo: "Sociedad concesionaria del local municipal"
-    rol: "Condenada en primera instancia como persona jurídica por cohecho a tres años de multa a doce euros diarios y cuatro años de inhabilitación para ayudas, contratación pública y beneficios fiscales y de Seguridad Social. Responsable civil subsidiaria por los dos médicos; firmeza posterior no verificada."
+    rol: "Absuelta por el TSJCV en noviembre de 2026 del cohecho por el que la Audiencia la había condenado en 2025 a tres años de multa e inhabilitación. También decae su responsabilidad civil subsidiaria. La sentencia admite casación."
 tags:
   - "prevaricación"
   - "cohecho"
@@ -115,4 +138,13 @@ cronologia:
     type: "recurso"
     urls:
       - "https://alicanteplaza.es/alicanteplaza/elcheplaza/la-audiencia-de-alicante-rectifica-y-permite-la-apelacion-del-caso-clinica-gran-alacant-ante-el-tsj"
+  - fecha: "2026-11-03"
+    titulo: "El TSJCV anula las condenas por cohecho y rebaja las penas a dos años"
+    descripcion: "La sentencia 345/2026 absuelve de cohecho a las cinco personas y a la sociedad condenadas por ese delito, al no apreciar dádiva o retribución. Pilar Zaragoza queda absuelta. Miguel Zaragoza, Jorge Perelló y los dos médicos mantienen dos años de prisión por prevaricación en concurso con fraude. También queda sin efecto la indemnización de 109.371,96 euros. Cabe recurso de casación. La prensa la difundió el 6 de noviembre."
+    type: "sentencia"
+    relevancia: "alta"
+    urls:
+      - "https://alicanteplaza.es/alicanteplaza/elcheplaza/el-tsj-rebaja-a-dos-anos-la-condena-al-exalcalde-de-santa-pola-por-los-enchufes-de-la-clinica-de-gran-alacant"
+      - "https://www.elespanol.com/alicante/20261106/anulan-condena-hermana-exalcalde-santa-pola-abrir-clinica-privada-edificio-publico/1003744449580_0.html"
+      - "https://www.lawyerpress.com/2026/11/09/el-tsjcv-anula-las-condenas-por-cohecho-del-caso-gran-alacant-y-absuelve-a-pilar-zaragoza/"
 ---

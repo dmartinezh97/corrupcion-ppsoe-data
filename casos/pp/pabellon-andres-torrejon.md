@@ -172,4 +172,12 @@ cronologia:
   type: declaración
   urls:
   - https://cadenaser.com/cmadrid/2025/11/07/diez-anos-de-espera-mostoles-toma-el-control-del-pabellon-andres-torrejon-para-culminar-las-obras-ser-madrid-oeste/
+- fecha: '2026-11-18'
+  titulo: Vistas judiciales sobre el pabellón señaladas para 2027
+  descripcion: Noticias para Municipios informa, con fuentes municipales, de vistas en febrero y marzo de 2027 sobre el conflicto
+    que mantiene paradas las obras, ejecutadas al 70 %. El Ayuntamiento prevé resolver después el contrato con la constructora.
+    La noticia no indica que se haya reabierto la causa penal archivada.
+  type: juicio
+  urls:
+  - https://noticiasparamunicipios.com/municipios-madrid/noticias-mostoles/pabellon-andres-torrejon-mostoles-sin-terminar-25-millones/
 ---

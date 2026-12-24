@@ -35,7 +35,7 @@ implicados:
 - nombre: Llorenç Casasnovas Pons
   cargo: Exconcejal de Urbanismo de Ciutadella; expresidente del Partit Menorquí (PMQ)
   rol: Condenado a un año de prisión por fraude y falsedad documental; ingreso en prisión documentado en septiembre
-    de 2013.
+    de 2013. Falleció el 16 de abril de 2024.
 - nombre: Avel·lí Casasnovas Coll
   cargo: Exconcejal de Urbanismo y expresidente del PP de Ciutadella
   rol: Condenado a tres meses de prisión por cooperación necesaria en fraude en grado de tentativa según las crónicas de abril de 2012; sustitución y multa pendientes de resolución original.
@@ -88,4 +88,12 @@ cronologia:
   type: resumen
   urls:
   - https://www.menorca.info/menorca/local/2024/02/12/2104173/fiscalia-pide-anos-prision-millones-multa-800000-fianza-avel-casasnovas.html
+- fecha: '2024-04-16'
+  titulo: Fallece Llorenç Casasnovas
+  descripcion: Menorca informa del fallecimiento del exconcejal de Ciutadella y expresidente del Partit Menorquí, condenado
+    en 2012 en esta causa.
+  type: resumen
+  relevancia: baja
+  urls:
+  - https://www.menorca.info/menorca/local/2024/04/16/2145737/fallece-llorenc-casasnovas-exconcejal-ciutadella-presidente-del-partit-menorqui.html
 ---

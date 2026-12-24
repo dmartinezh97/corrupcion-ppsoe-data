@@ -10,11 +10,11 @@ recursoPendiente: Sin determinar
 firmeza: No procede
 estado: pendiente de juicio
 descripcion: |-
-  La pieza de ayudas sociolaborales a Santana Motor examina 100.660.167,79 euros concedidos entre 2001 y 2010, principalmente para obligaciones laborales y pólizas de prejubilación. La nota del CGPJ de 29 de junio de 2023 distingue cinco posibles responsables penales de cinco directivos incluidos como partícipes a título lucrativo: estos últimos no son acusados penales por ese solo concepto. Diario de Sevilla informa de la apertura de juicio oral el 28 de octubre de 2025 y de un incidente posterior sobre fianzas conocido en enero de 2026. No se ha obtenido el auto de apertura ni se han acreditado la lista nominal definitiva, las penas solicitadas, un juicio celebrado o una sentencia hasta el 17 de octubre de 2026.
+  La pieza de ayudas sociolaborales a Santana Motor examina 100.660.167,79 euros concedidos entre 2001 y 2010, principalmente para obligaciones laborales y pólizas de prejubilación. La nota del CGPJ de 29 de junio de 2023 distingue cinco posibles responsables penales de cinco directivos incluidos como partícipes a título lucrativo: estos últimos no son acusados penales por ese solo concepto. Diario de Sevilla informa de la apertura de juicio oral el 28 de octubre de 2025 y de un incidente posterior sobre fianzas conocido en enero de 2026. No se ha obtenido el auto de apertura ni se han acreditado la lista nominal definitiva, las penas solicitadas, un juicio celebrado o una sentencia hasta el 24 de diciembre de 2026.
 
   Deben separarse de esa pieza los préstamos de 36.105.044 euros del convenio Massif y la causa Centro de Negocios/Experience Management Group (EGM). El auto original de Massif de 22 de noviembre de 2022 continuó el procedimiento contra seis personas, sin ser firme entonces. En EGM se informó en 2024 del sobreseimiento libre de tres personas, incluido Juan Carlos Martínez, y en 2025 de la anulación del procedimiento abreviado respecto a Bienvenido Martínez por falta de interrogatorio sobre esos hechos: no equivale a una absolución de fondo ni a un archivo de todas las ramas. Falta verificar sus resoluciones posteriores y firmeza. Los importes de ayudas y préstamos no se suman como daño. El archivo de Vallejo y Barberá en 2023 se fundó en evitar doble enjuiciamiento, no en prescripción; la resolución posterior sobre Antonio Fernández no permite atribuir automáticamente idéntico resultado a Viera.
 
-  El caso comprende tres ramas distintas. Las ayudas sociolaborales de 2001–2010, principalmente destinadas a indemnizaciones, bajas incentivadas, gratificaciones y pólizas de prejubilación, son el objeto de la [nota del CGPJ de 2023](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-continua-el-procedimiento-contra-diez-personas-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-de-cien-millones-a-Santana-Motor). La cifra de 100.660.167,79 euros representa el volumen investigado, no una cuantificación firme del daño. El auto anunciado separa a cinco presuntos responsables penales —consejero delegado, responsable de Recursos Humanos, apoderado de las filiales, abogado y responsable de una mediadora— de cinco directivos considerados posibles beneficiarios a título lucrativo. La fuente no identifica sus nombres; no se sustituyen por los investigados de Massif. Ser partícipe a título lucrativo no supone ser autor de un delito.
+  El caso comprende cuatro ramas distintas: ayudas sociolaborales, convenio Massif, Centro de Negocios/EGM y Plan Linares Futuro. Las ayudas sociolaborales de 2001–2010, principalmente destinadas a indemnizaciones, bajas incentivadas, gratificaciones y pólizas de prejubilación, son el objeto de la [nota del CGPJ de 2023](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-continua-el-procedimiento-contra-diez-personas-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-de-cien-millones-a-Santana-Motor). La cifra de 100.660.167,79 euros representa el volumen investigado, no una cuantificación firme del daño. El auto anunciado separa a cinco presuntos responsables penales —consejero delegado, responsable de Recursos Humanos, apoderado de las filiales, abogado y responsable de una mediadora— de cinco directivos considerados posibles beneficiarios a título lucrativo. La fuente no identifica sus nombres; no se sustituyen por los investigados de Massif. Ser partícipe a título lucrativo no supone ser autor de un delito.
 
   En esa rama, Vallejo y Barberá quedaron excluidos por la prohibición del doble enjuiciamiento, mientras que el archivo inicial de Viera y Fernández se fundó en la prescripción. La [información de marzo de 2025](https://www.diariodesevilla.es/juzgado_de_guardia/actualidad/juez-exculpa-ex-consejero-antonio_0_2003496722.amp.html) describe la reforma posterior y el recurso favorable a Fernández. Falta el original para establecer el alcance respecto a Viera y la firmeza. No se sustituye esta verificación por las sentencias de la pieza política o sus recursos. La [noticia de enero de 2026](https://www.diariodesevilla.es/juzgado_de_guardia/actualidad/duro-reproche-juez-vilaplana-junta-acusacion-particular_0_2005643561.amp.html) acredita una apertura de juicio fechada el 28 de octubre de 2025 y un incidente posterior sobre fianzas; no prueba que se celebrase la vista ni que haya condena.
 
@@ -22,9 +22,11 @@ descripcion: |-
 
   La rama Centro de Negocios/Experience Management Group tiene sus propias resoluciones. [Europa Press](https://www.teleprensa.com/articulo/sevilla/audiencia-anula-procesamiento-expresidente-santana-motor-centro-negocios-andalucia/202502261202392045111.html) distingue el sobreseimiento libre de Carlos Fernández-Palacios, Manuel Martínez y Juan Carlos Martínez en 2024 de la anulación del procedimiento abreviado respecto a Bienvenido Martínez en febrero de 2025. La segunda se debió a que no había sido interrogado sobre esos hechos, sin decidir el fondo. El archivo provisional de Juan Carlos en Massif, recogido en el auto de 2022, es una decisión diferente. La mención de su relación familiar con María Gámez no convierte a esta en investigada ni sustituye la prueba de su participación; por ello no figura entre los implicados.
 
-  La [memoria oficial de Fiscalía de 2026](https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_II/cap_II_6_6.html) identifica la pieza sociolaboral como DP 2765/16, con calificación de 31 de julio de 2023 y pendiente de señalamiento en su tabla. La referencia de cálculo de espera del 7 de abril de 2026 no es una fecha de juicio. A 17 de octubre de 2026 siguen pendientes de contraste los escritos de acusación, los nombres definitivos de la pieza sociolaboral, los recursos posteriores y los desenlaces individuales. No se deducen continuidad o firmeza de la ausencia de noticias.
-resumen: Ayudas sociolaborales con apertura de juicio comunicada en 2025, diferenciadas de Massif y EGM; faltan
-  desenlaces individuales posteriores.
+  La rama del Plan Linares Futuro sigue en instrucción. En octubre de 2026 se conoció que el juez José Ignacio Vilaplana había [citado como investigados a dieciocho ex altos cargos y miembros del Consejo Rector de IDEA](https://www.eldiario.es/andalucia/juez-reactiva-causa-fraude-jubilaciones-santana-motor-e-imputa-18-ex-altos-cargos-junta-andalucia_1_13617957.html), entre ellos el exconsejero de Economía Antonio Ávila, por posibles delitos de prevaricación, malversación y falsedad documental. La causa examina ampliaciones de capital de Incuba, filial de IDEA, por más de 44 millones de euros, posteriores al acuerdo de liquidación de Santana Motor de 29 de abril de 2011, con las que se habrían pagado anticipos a 750 extrabajadores sin seguir el procedimiento legal. Esa cifra es el volumen de fondos investigado, no un daño declarado; la Intervención de la Junta señaló más de 900.000 euros en anticipos no recuperados. La citación no supone acusación ni condena.
+
+  La [memoria oficial de Fiscalía de 2026](https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_II/cap_II_6_6.html) identifica la pieza sociolaboral como DP 2765/16, con calificación de 31 de julio de 2023 y pendiente de señalamiento en su tabla. La referencia de cálculo de espera del 7 de abril de 2026 no es una fecha de juicio. A 24 de diciembre de 2026 siguen pendientes de contraste los escritos de acusación, los nombres definitivos de la pieza sociolaboral, los recursos posteriores y los desenlaces individuales. No se deducen continuidad o firmeza de la ausencia de noticias.
+resumen: Ayudas sociolaborales con apertura de juicio en 2025, diferenciadas de Massif y EGM. En octubre de 2026
+  el juez citó como investigados a dieciocho ex altos cargos por los fondos del Plan Linares Futuro.
 lugar: Linares, Jaén, Andalucía
 tribunal:
 - Juzgado de Instrucción número 6 de Sevilla
@@ -58,7 +60,17 @@ implicados:
 - nombre: Antonio Valverde Ramos
   cargo: Exdirector general de IDEA
   rol: 'Massif: uno de los seis investigados del auto de 2022, por posibles delitos de prevaricación, malversación
-    y falsedad. Sin fallo posterior verificado.'
+    y falsedad. Sin fallo posterior verificado. Plan Linares Futuro: citado como investigado en octubre de 2026.'
+- nombre: Antonio Ávila Cano
+  cargo: Exconsejero de Economía de la Junta de Andalucía
+  rol: 'Plan Linares Futuro: citado como investigado en octubre de 2026. El 24 de noviembre se acogió a su derecho
+    a no declarar. No consta acusación ni condena.'
+- nombre: Luis Nieto
+  cargo: Exviceconsejero de la Junta de Andalucía
+  rol: 'Plan Linares Futuro: citado como investigado en octubre de 2026. No consta acusación ni condena.'
+- nombre: Justo Mañas
+  cargo: Exviceconsejero de la Junta de Andalucía
+  rol: 'Plan Linares Futuro: citado como investigado en octubre de 2026. No consta acusación ni condena.'
 - nombre: Bienvenido Martínez
   cargo: Expresidente de Santana Motor
   rol: 'Massif: figura como Bienvenido M. M. entre los seis del auto de 2022. EGM: la Audiencia anuló respecto a
@@ -180,5 +192,21 @@ cronologia:
   urls:
   - https://www.diariodesevilla.es/juzgado_de_guardia/actualidad/duro-reproche-juez-vilaplana-junta-acusacion-particular_0_2005643561.amp.html
   type: recurso
+  relevancia: alta
+- fecha: '2026-10-27'
+  titulo: 'Dieciocho ex altos cargos, citados como investigados por el Plan Linares Futuro'
+  descripcion: 'Se conoce el auto que cita a antiguos responsables de la Junta y miembros del Consejo Rector de IDEA por los fondos canalizados a Santana Motor a través de Incuba. La instrucción se amplía hasta finales de diciembre de 2026. La fecha es la de publicación de la noticia.'
+  urls:
+  - https://www.eldiario.es/andalucia/juez-reactiva-causa-fraude-jubilaciones-santana-motor-e-imputa-18-ex-altos-cargos-junta-andalucia_1_13617957.html
+  - https://www.deia.eus/politica/2026/10/27/juez-cita-18-ex-altos-11692448.html
+  type: investigación
+  relevancia: alta
+- fecha: '2026-11-24'
+  titulo: 'Antonio Ávila se acoge a su derecho a no declarar'
+  descripcion: 'El exconsejero de Economía comparece como investigado en la rama del Plan Linares Futuro y no declara. El ejercicio de ese derecho no implica reconocimiento de los hechos.'
+  urls:
+  - https://www.democrata.es/tribunales/el-exconsejero-antonio-avila-ejerce-su-derecho-a-no-declarar-en-la-causa-por-desvio-de-fondos-a-santana-motor/
+  - https://www.vivasevilla.es/articulo/sevilla/antonio-avila-acoge-derecho-declarar-causa-fondos-santana-motor/20261124162524014068.html
+  type: investigación
   relevancia: alta
 ---

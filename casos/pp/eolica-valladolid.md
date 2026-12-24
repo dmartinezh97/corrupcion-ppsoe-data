@@ -1,38 +1,44 @@
 ---
 duplicadoDe: pp/eolico
-coste: 80000000
+coste: 57341820
 nombre: Eólica Valladolid
 partido: PP
 completado: false
 fechaFin: ''
-estadoPrincipal: Pendiente de sentencia
+estadoPrincipal: Resultados mixtos
 recursoPendiente: Sin determinar
-firmeza: No procede
-estado: Juicio concluido en enero de 2026; fallo posterior no documentado
+firmeza: No firme
+estado: 'Sentencia de la Audiencia Provincial de Valladolid de diciembre de 2026, no firme: seis condenados y cinco
+  absueltos'
 descripcion: |-
-  La trama eólica de Castilla y León examinó el presunto condicionamiento de autorizaciones de parques eólicos a la entrada de empresarios locales designados desde la Consejería de Economía de la Junta, gobernada por el PP. La acusación atribuye a Rafael Delgado, exviceconsejero y posterior secretario general de Economía, un sistema de control de licencias e intereses empresariales. El relato fiscal abarca actuaciones de distintos años, principalmente entre 2003/2004 y 2011, con un marco de investigación descrito también como 2000-2015. Son imputaciones de las acusaciones y testimonios sometidos a juicio, no hechos probados por una sentencia localizada.
+  La trama eólica de Castilla y León examinó el presunto condicionamiento de autorizaciones de parques eólicos a la entrada de empresarios locales designados desde la Consejería de Economía de la Junta, gobernada por el PP. La acusación atribuye a Rafael Delgado, exviceconsejero y posterior secretario general de Economía, un sistema de control de licencias e intereses empresariales. El relato fiscal abarca actuaciones de distintos años, principalmente entre 2003/2004 y 2011, con un marco de investigación descrito también como 2000-2015. La sentencia de diciembre de 2026, no firme, considera acreditada buena parte de ese relato y descarta otra parte.
 
   El juicio ante la Sección Cuarta de la Audiencia Provincial de Valladolid comenzó el 15 de septiembre de 2025 y quedó visto para sentencia el 21 de enero de 2026. Según Europa Press, el 7 de enero todas las acusaciones retiraron los cargos contra Rafael Icaza de la Sota, Pedro Barriuso Otaola y César Hernández Chico. No se confunde esa retirada con el mantenimiento de cargos contra los once restantes ni con una sentencia absolutoria cuyo texto se hubiera consultado. Antes del juicio habían quedado fuera Manuel Ordóñez, fallecido, y Marc Nadelar, por enfermedad, según las crónicas. Las diferencias entre recuentos de dieciséis o diecisiete encausados iniciales, catorce al inicio y once al final no se resuelven reconstruyendo identidades sin los autos y conclusiones originales.
 
   Las peticiones finales de las acusaciones sumaban unos 116 años de prisión y 648 millones de euros de multa; para Delgado se mantenían 42 años y 239 millones. Son penas solicitadas, no condenas. Las estimaciones de 75-80 millones por presuntas comisiones o plusvalías tampoco constituyen un daño judicial firme ni se suman a multas, fianzas o indemnizaciones reclamadas. La fianza de 24,1 millones exigida inicialmente a la Junta fue dejada sin efecto por un auto de la Audiencia de 5 de octubre de 2022, según la prensa: la exención de garantía no eliminaba su condición de responsable civil subsidiaria ni resolvía la responsabilidad sobre el fondo.
 
-  La información de elDiario.es publicada el 20 de julio de 2026 indicaba que aún no se había dictado sentencia. Hasta el 17 de octubre de 2026 no se ha recuperado aquí una resolución posterior, ni los escritos definitivos o los autos originales que permitan cerrar todos los estados individuales y responsabilidades civiles. Por tanto, no se presenta la ausencia de noticias como prueba de que el tribunal continúe pendiente de resolver ni se atribuye un resultado o firmeza actual. El acta oficial de la Sala de Gobierno del TSJ de 16 de diciembre de 2025 acredita medidas de apoyo para el juicio y su deliberación, pero no contiene un fallo penal. Las condenas de Perla Negra pertenecen a otro procedimiento y no se trasladan a esta causa. También existen otras fichas del mismo proceso eólico, cuyos importes no deben sumarse.
+  La Sección Cuarta de la Audiencia Provincial de Valladolid condenó a seis de los once acusados y absolvió a los otros cinco en una sentencia difundida el 2 de diciembre de 2026. Consideró acreditado que Delgado utilizó de forma arbitraria la tramitación de parques eólicos y condicionó el avance de expedientes a la entrada de determinados socios o a la transmisión de los proyectos a sociedades favorecidas. Le impuso 15 años de prisión por extorsión, cohecho y dos delitos fiscales, y lo condenó también por prevaricación. Las penas de los seis condenados suman unos 31 años de cárcel y más de 428 millones de euros en multas, según la prensa. La sentencia no es firme y puede recurrirse en apelación ante el Tribunal Superior de Justicia de Castilla y León.
+
+  El tribunal acordó el comiso de 57.341.820 euros de ganancias obtenidas con el cohecho: 47.106.080 euros de la operación San Cayetano-Ibercyl, seis millones de Industrias San Cayetano-Danta y 4.235.740 euros de la vinculada al parque de Villardefrades. Esa es la cifra que recoge esta ficha como coste registrado; no equivale a dinero público perdido y no debe sumarse a las multas ni a las indemnizaciones. Delgado debe indemnizar además a Altos del Rasero con 11.257.500 euros, con la Junta como responsable civil subsidiaria, y, junto a Rodríguez Recio, a la Hacienda Pública con 335.347,83 euros, en ambos casos más intereses.
+
+  Las condenas de Perla Negra pertenecen a otro procedimiento y no se trasladan a esta causa. También existen otras fichas del mismo proceso eólico, cuyos importes no deben sumarse.
 
   ### Acusaciones y personas
 
-  La vista concluyó el 21 de enero de 2026 después de que las acusaciones retiraran sus cargos contra Icaza, Barriuso y Hernández. Los once restantes conservaron situaciones que deben resolverse individualmente. Una retirada de acusación no se presenta como una sentencia leída, y las condenas de Perla Negra no resuelven esta causa.
+  La vista concluyó el 21 de enero de 2026 después de que las acusaciones retiraran sus cargos contra Icaza, Barriuso y Hernández. La sentencia de diciembre de 2026 condenó a seis de los once restantes y absolvió a cinco. Las condenas de Perla Negra no resuelven esta causa.
 
-  Las peticiones de prisión y multa son solicitudes de las acusaciones. La cifra de 75-80 millones por presuntas comisiones o plusvalías tampoco es una liquidación judicial del daño. La exención de fianza de la Junta comunicada en 2022 no eliminaba su condición de responsable civil subsidiaria.
+  La cifra de 75-80 millones por comisiones o plusvalías era una estimación de las acusaciones; el comiso acordado en la sentencia es de 57.341.820 euros. La exención de fianza de la Junta comunicada en 2022 no eliminaba su condición de responsable civil subsidiaria.
 
   ### Alcance temporal y documentación
 
-  La última información de fondo leída, de julio de 2026, señalaba que aún no había sentencia. No se ha obtenido una resolución posterior ni se concluye a partir del silencio que la causa siga pendiente o haya terminado. El acta de gobierno judicial de diciembre de 2025 documenta un refuerzo para juicio y deliberación, no un resultado penal.
+  La sentencia no es firme y no consta documentado si las partes han presentado recurso de apelación. El acta de gobierno judicial de diciembre de 2025 documenta un refuerzo para el juicio y la deliberación.
 
   El diario de sesiones parlamentario de 2021 se conserva como documento de una comisión de investigación. Las declaraciones de esa comisión tampoco son hechos probados judicialmente. Las fichas «Eólico» y «Trama solar» describen el mismo proceso: sus cifras no se acumulan a las de esta ficha.
 
   [Acta de la Sala de Gobierno del TSJ de 16 de diciembre de 2025](https://www.poderjudicial.es/stfls/TRIBUNALES%20SUPERIORES%20DE%20JUSTICIA/TSJ%20Castilla%20y%20Leon/ACUERDOS%20SALA%20DE%20GOBIERNO/FICHERO/20251216%20Acta%20Pleno%20Sala%20Gobierno%20TSJ%20Castilla%20y%20Le%C3%B3n.pdf), sobre el refuerzo para el juicio y la deliberación.
-resumen: 'Trama eólica de Castilla y León: juicio concluido en enero de 2026 con once acusados tras tres retiradas
-  de cargos; no se ha documentado aquí el fallo posterior'
+resumen: Una sentencia no firme de diciembre de 2026 condena a seis acusados, con 15 años de prisión para el
+  exviceconsejero Rafael Delgado, y absuelve a cinco por el amaño de autorizaciones de parques eólicos en Castilla
+  y León.
 lugar: Castilla y León (principalmente Valladolid)
 tribunal:
 - Audiencia Provincial de Valladolid (Sección 4ª)
@@ -40,14 +46,22 @@ tribunal:
 numeroSentencia: ''
 impactoSocial: La causa examinó el modelo de autorización de parques eólicos y las relaciones entre altos cargos
   autonómicos y empresarios. La investigación desembocó en un juicio de varios meses, con acusaciones y defensas
-  enfrentadas sobre el condicionamiento de licencias. No se presenta su repercusión política como prueba de culpabilidad.
+  enfrentadas sobre el condicionamiento de licencias. La sentencia de diciembre de 2026, no firme, condenó a seis personas y absolvió a cinco.
 implicados:
 - nombre: Rafael Delgado
   cargo: Exviceconsejero de Economía y Empleo de la Junta de Castilla y León (2003-2007) y secretario general de
     la Consejería de Economía (2007-2011)
-  rol: Principal acusado. La Fiscalía le atribuye haber diseñado y dirigido el sistema de condicionamiento de autorizaciones;
-    le pide 42 años de cárcel y 239 millones de multa. En el juicio sostuvo que actuaba siguiendo instrucciones
-    de Villanueva y pidió la absolución. No se ha documentado una sentencia posterior en esta causa.
+  rol: 'Condenado en diciembre de 2026, en sentencia no firme, a 15 años de prisión: cinco por extorsión continuada,
+    seis por cohecho continuado y dos por cada uno de los dos delitos contra la Hacienda Pública (2012 y 2013).
+    También se le condena por prevaricación continuada, con 172.025.460 euros de multa por el cohecho, otras dos
+    multas fiscales de 257.294,90 y 413.400,76 euros e inhabilitación de diez años por prevaricación y doce por
+    cohecho. Debe indemnizar a Altos del Rasero con 11.257.500 euros más intereses. Absuelto de tráfico de
+    influencias, blanqueo y del delito fiscal de 2011.'
+  situacionProcesal:
+    estado: Condenado
+    fechaRevision: '2026-12-24'
+    fuentes:
+      - https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica
 - nombre: Tomás Villanueva
   cargo: Exconsejero de Economía y exvicepresidente de la Junta de Castilla y León
   rol: La acusación le sitúa al frente de la decisión política de exigir socios locales. Falleció el 7 de septiembre
@@ -58,26 +72,35 @@ implicados:
     haber dictado la Instrucción 2/2004 por indicación de Delgado.
 - nombre: Alberto Esgueva
   cargo: Empresario; exconsejero delegado de ADE Internacional Excal (2003-2006)
-  rol: 'Acusado. La acusación lo señala como uno de los principales beneficiarios: habría vendido a Iberdrola por
-    unos 47 millones una participación por la que aportó unos 24.000 euros. La Fiscalía pide 12 años de cárcel y
-    68 millones de multa. No se ha documentado una sentencia posterior en esta causa.'
+  rol: Condenado en diciembre de 2026, en sentencia no firme, a dos años menos un día de prisión, 47.106.080 euros de
+    multa y siete años menos un día de inhabilitación como cooperador necesario de un delito de cohecho. Absuelto de
+    blanqueo de capitales.
+  situacionProcesal:
+    estado: Condenado
+    fechaRevision: '2026-12-24'
+    fuentes:
+      - https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica
 - nombre: Francisco Esgueva
   cargo: Empresario, hermano de Alberto Esgueva
-  rol: Acusado en la causa. No se ha documentado una sentencia posterior en esta causa.
+  rol: Condenado en diciembre de 2026, en sentencia no firme, a cuatro años de prisión, 106.212.160 euros de multa y
+    nueve años y seis meses de inhabilitación como cooperador necesario de un delito continuado de cohecho.
 - nombre: Germán José Martín Giraldo
   cargo: Empresario
-  rol: Acusado. La Fiscalía pide para él 12 años de cárcel y 14,5 millones de multa. No se ha documentado una sentencia
-    posterior en esta causa.
+  rol: Absuelto en diciembre de 2026, en sentencia no firme, de los delitos de cohecho y blanqueo de capitales.
 - nombre: Jesús Rodríguez Recio
   cargo: Abogado y empresario; exsecretario de la Consejería de Economía y Empleo
-  rol: Acusado, señalado por la acusación como presunto testaferro de Delgado. Se defendió él mismo. La Fiscalía
-    pide 10,5 años de cárcel y más de 25 millones de multa. No se ha documentado una sentencia posterior en esta
-    causa.
+  rol: Condenado en diciembre de 2026, en sentencia no firme, a cuatro años de prisión y multas de 257.294,90 y
+    413.400,76 euros como cooperador necesario de los dos delitos fiscales de Delgado (2012 y 2013). Absuelto de
+    cohecho, tráfico de influencias, blanqueo y del delito fiscal de 2011.
+  situacionProcesal:
+    estado: Condenado
+    fechaRevision: '2026-12-24'
+    fuentes:
+      - https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica
 - nombre: Ricardo Bravo Sayas
   cargo: Directivo de Ibercyl, filial de Iberdrola Renovables
-  rol: Acusado. La acusación le atribuye haber ideado con Delgado el plan de exigencia de socios locales a los promotores.
-    La Fiscalía pidió 6 años de cárcel y 100 millones de multa; su acusación no fue retirada. No se ha documentado
-    una sentencia posterior en esta causa.
+  rol: Condenado en diciembre de 2026, en sentencia no firme, a cinco años de prisión, 100 millones de euros de multa y
+    once años de inhabilitación como cooperador necesario de un delito continuado de cohecho.
 - nombre: Rafael Icaza de la Sota
   cargo: Exdirectivo de Ibercyl (Iberdrola)
   rol: Las acusaciones retiraron los cargos contra él el 7 de enero de 2026, según Europa Press. No se ha obtenido
@@ -95,24 +118,26 @@ implicados:
     mantuvieron acusaciones.
 - nombre: Patricio Llorente Muñoz
   cargo: Empresario, constructora Collosa
-  rol: Acusado de cohecho continuado; la Fiscalía pide 6 años y 45 millones de multa. No se ha documentado una sentencia
-    posterior en esta causa.
+  rol: Absuelto en diciembre de 2026, en sentencia no firme, de la acusación de cohecho. La Audiencia no considera
+    constitutiva de ese delito su actuación en las operaciones de Eólica de la Sierra del Almuerzo y Eólica de
+    Medinaceli.
 - nombre: Alejandro Llorente Muñoz
   cargo: Empresario, constructora Collosa
-  rol: Acusado de cohecho continuado; la Fiscalía pide 6 años y 45 millones de multa. No se ha documentado una sentencia
-    posterior en esta causa.
+  rol: Absuelto en diciembre de 2026, en sentencia no firme, de la acusación de cohecho. La Audiencia no considera
+    constitutiva de ese delito su actuación en las operaciones de Eólica de la Sierra del Almuerzo y Eólica de
+    Medinaceli.
 - nombre: Miguel Ángel Llorente Muñoz
   cargo: Empresario, constructora Collosa
-  rol: Acusado de cohecho continuado; la Fiscalía pide 6 años y 45 millones de multa. No se ha documentado una sentencia
-    posterior en esta causa.
+  rol: Absuelto en diciembre de 2026, en sentencia no firme, de la acusación de cohecho. La Audiencia no considera
+    constitutiva de ese delito su actuación en las operaciones de Eólica de la Sierra del Almuerzo y Eólica de
+    Medinaceli.
 - nombre: Andrés Martín de Paz
   cargo: Exdirector general de Deportes de la Junta (hasta 2003) y cofundador de Villardefrades Eólica
-  rol: Acusado de cohecho; la Fiscalía pide 6 años y 8 millones de multa. No se ha documentado una sentencia posterior
-    en esta causa.
+  rol: Condenado en diciembre de 2026, en sentencia no firme, a un año y cuatro meses de prisión, 2.117.870 euros de
+    multa y cinco años de inhabilitación como cooperador necesario de un delito de cohecho.
 - nombre: María del Mar Moreno Fernández
   cargo: Empresaria; expareja de Alberto Esgueva
-  rol: Acusada; la Fiscalía pidió 4 años y 215.000 euros de multa. No se ha documentado una sentencia posterior
-    en esta causa.
+  rol: Absuelta en diciembre de 2026, en sentencia no firme, del delito de blanqueo de capitales.
 tags:
 - corrupción
 - cohecho
@@ -235,10 +260,25 @@ cronologia:
 - fecha: '2026-07-20'
   titulo: 'Se informa: seis meses después del juicio, sigue sin sentencia'
   descripcion: elDiario.es informa de que seis meses después de terminar el juicio aún no se había dictado sentencia.
-    Es una referencia periodística de julio, no una comprobación del estado judicial de octubre de 2026. No se ha
-    recuperado aquí un fallo posterior.
   type: resumen
   urls:
   - https://www.eldiario.es/castilla-y-leon/tribunales/sentencia-trama-eolica-castilla-leon-seis-meses-despues-finalizar-juicio_1_13392708.html
   relevancia: media
+- fecha: '2026-12-02'
+  titulo: La Audiencia condena a seis acusados y absuelve a cinco
+  descripcion: La Sección Cuarta de la Audiencia Provincial de Valladolid condena a seis de los once acusados y absuelve a los
+    otros cinco. Rafael Delgado recibe 15 años de prisión por extorsión, cohecho y dos delitos fiscales, y es
+    condenado además por prevaricación; Ricardo Bravo, cinco años; Francisco Esgueva y Jesús Rodríguez Recio, cuatro
+    años cada uno; Alberto Esgueva, dos años menos un día, y Andrés Martín de Paz, un año y cuatro meses. Quedan
+    absueltos Germán José Martín Giraldo, María del Mar Moreno y los hermanos Patricio, Alejandro y Miguel Ángel
+    Llorente. El tribunal acuerda el comiso de 57.341.820 euros de ganancias del cohecho y una indemnización de
+    11.257.500 euros a Altos del Rasero, de la que la Junta responde de forma subsidiaria. La fecha es la de difusión
+    del fallo. La sentencia no es firme y puede recurrirse en apelación ante el Tribunal Superior de Justicia de
+    Castilla y León.
+  type: sentencia
+  relevancia: alta
+  urls:
+  - https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica
+  - https://www.eldiario.es/castilla-y-leon/tribunales/justicia-condena-seis-acusados-trama-eolica-31-anos-prision-multas-428-millones-euros_1_13710980.html
+  - https://www.diariodevalladolid.es/valladolid/261202/288797/sentencia-trama-eolica-condenan-a-15-anos-de-carcel-al-ex-viceconsejero-de-economia-de-castilla-y-leon.html
 ---

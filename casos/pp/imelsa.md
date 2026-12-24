@@ -5,10 +5,10 @@ completado: false
 año: 2014
 estadoPrincipal: Resultados mixtos
 recursoPendiente: Sin determinar
-firmeza: Sin determinar
+firmeza: Parcial
 estado: desconocido
 descripcion: |-
-  Imelsa-Taula es una macrocausa dividida en procedimientos con resultados distintos. La condena de Marcos Benavent a 7 años y 10 meses en Thematica fue mantenida por el Supremo el 19 de junio de 2026, con cambios en otros pronunciamientos; en julio se conoció su ingreso en prisión. Rus, Benavent y Caturla fueron condenados a cinco años en la pieza de contrataciones sin trabajo efectivo, cuya firmeza individual actual no se ha acreditado aquí. En junio de 2026 los cinco acusados de la pieza E de Cultura fueron absueltos mediante una sentencia entonces recurrible. La pieza K de contratos de Requena y Enguera afectó a otros cinco acusados, no a Rus ni a Benavent, y se documentaron recursos en septiembre de 2025. No se ha contrastado el estado de todas las piezas y recursos al 15 de octubre de 2026; por eso no se atribuye un estado procesal único ni un coste global a la macrocausa.
+  Imelsa-Taula es una macrocausa dividida en procedimientos con resultados distintos. La condena de Marcos Benavent a 7 años y 10 meses en Thematica fue mantenida por el Supremo el 19 de junio de 2026, con cambios en otros pronunciamientos; en julio se conoció su ingreso en prisión. Rus, Benavent y Caturla fueron condenados a cinco años en la pieza de contrataciones sin trabajo efectivo, y el Supremo confirmó esas penas en una sentencia conocida el 18 de noviembre de 2026. En junio de 2026 los cinco acusados de la pieza E de Cultura fueron absueltos mediante una sentencia entonces recurrible. La pieza K de contratos de Requena y Enguera afectó a otros cinco acusados, no a Rus ni a Benavent, y se documentaron recursos en septiembre de 2025. No consta el estado de todas las piezas y recursos; por eso no se atribuye un estado procesal único ni un coste global a la macrocausa.
 
   La investigación nació de una denuncia de Esquerra Unida ante Fiscalía en **julio de 2014** y pasó al juzgado en **marzo de 2015**, según la información contemporánea. No se fija un día inicial que no ha sido contrastado. Las detenciones de enero de 2016 hicieron pública una investigación que después se dividió en piezas autónomas. La cifra de investigados y las sospechas iniciales describen momentos de la instrucción, no una relación de personas culpables ni una situación procesal común en 2026.
 
@@ -16,13 +16,13 @@ descripcion: |-
 
   La casación modificó también consecuencias patrimoniales: **dejó sin efecto la responsabilidad civil de 93.186,54 euros del bloque Berceo, pero mantuvo el decomiso hasta ese límite**. La razón es que no se identificó un daño civil autónomo derivado de los delitos de blanqueo y falsedad objeto de condena en ese bloque. Además, redujo la pena de Toledo de diez a ocho meses y las costas de Benavent. Por tanto, ni esa cantidad ni el valor de los contratos se suman como un coste general de toda Taula. La noticia de julio de 2026 acredita el ingreso de Benavent para cumplir Thematica, sin extender ese dato a otros condenados o piezas.
 
-  La pieza **B**, sobre contrataciones en Imelsa y Ciegsa sin prestación efectiva o para tareas ajenas al puesto, produjo condenas de cinco años para Rus, Benavent y Caturla. No se ha acreditado aquí su desenlace definitivo en recurso. El **call center de la pieza D** tuvo, en cambio, un fallo absolutorio para todos los acusados, incluidos Rus y Benavent. El archivo del presunto blanqueo o «pitufeo» del grupo municipal del PP tampoco debe presentarse como una condena: la información de abril de 2022 describe sobreseimientos provisionales y el rechazo de una queja por razones de recurribilidad, no una sentencia del Supremo que declarase probada aquella mecánica.
+  La pieza **B**, sobre contrataciones en Imelsa y Ciegsa sin prestación efectiva o para tareas ajenas al puesto, produjo condenas de cinco años de prisión para Rus, Benavent y Caturla en la sentencia de la Audiencia de 13 de noviembre de 2023, que condenó a 19 personas. Nueve recurrieron ante el Supremo, que desestimó íntegramente siete recursos, entre ellos los de Rus y Benavent, y confirmó lo esencial del fallo. Solo estimó por completo el de una trabajadora del gabinete de prensa de la Conselleria y de Ciegsa, a la que absolvió, con la consiguiente reducción de la responsabilidad civil a favor de Ciegsa. Un magistrado de los cinco firmó un voto particular favorable a absolver a Benavent y a la exdirectora de Recursos Humanos de Imelsa. El **call center de la pieza D** tuvo, en cambio, un fallo absolutorio para todos los acusados, incluidos Rus y Benavent. El archivo del presunto blanqueo o «pitufeo» del grupo municipal del PP tampoco debe presentarse como una condena: la información de abril de 2022 describe sobreseimientos provisionales y el rechazo de una queja por razones de recurribilidad, no una sentencia del Supremo que declarase probada aquella mecánica.
 
   La **pieza G** relativa a Caturla es distinta: en junio de 2025 se informó de una condena firme por conformidad a once meses por insolvencia punible, con suspensión condicionada de la prisión y multa. La **pieza K** juzgó contrataciones de Requena y Enguera y condenó a tres exalcaldes —dos del PP y uno del PSPV—, un funcionario y un empresario. No contiene otra condena de cinco años a Rus y Benavent. Los recursos de los exalcaldes constan en septiembre de 2025, sin que se haya contrastado aquí su resolución posterior.
 
   En la **pieza E**, sobre contratos de Cultura de 2003 a 2006 y la Fundación Jaume II El Just, los cinco acusados fueron absueltos en una sentencia comunicada por el CGPJ el 23 de junio de 2026. El tribunal no consideró probado el amaño ni las comisiones y apreció también prescripción respecto de determinados delitos. La nota oficial advertía que cabía casación. Las pérdidas de la Fundación citadas como contexto no equivalen a un daño penal declarado en esa sentencia absolutoria.
 
-  El estado de la macrocausa no se puede condensar en una sola condena o archivo. Faltan resoluciones completas y comprobaciones posteriores sobre varias piezas, su firmeza y la ejecución individual al **15 de octubre de 2026**. Las personas enumeradas son una selección vinculada a los procedimientos descritos, no el conjunto de investigados de Taula. Las detenciones históricas de Serra y Llopis no permiten afirmar que sigan investigados; Barberá falleció sin condena y su causa personal se archivó por extinción de responsabilidad penal, mientras Alcón había fallecido antes de los juicios recientes.
+  El estado de la macrocausa no se puede condensar en una sola condena o archivo. Faltan resoluciones completas y comprobaciones posteriores sobre varias piezas, su firmeza y la ejecución individual de las penas. Las personas enumeradas son una selección vinculada a los procedimientos descritos, no el conjunto de investigados de Taula. Las detenciones históricas de Serra y Llopis no permiten afirmar que sigan investigados; Barberá falleció sin condena y su causa personal se archivó por extinción de responsabilidad penal, mientras Alcón había fallecido antes de los juicios recientes.
 
   La pena de Tamarit exige una cautela documental: varias crónicas publicaron cinco años y medio, pero el fallo del Bibliobús reproducido en la página 18 de la STS 419/2026 recoge una pena única de cinco años de prisión, mantenida al desestimarse su recurso. Se sigue aquí ese texto judicial; no se ha obtenido una resolución adicional que explique la diferencia.
 
@@ -37,20 +37,19 @@ tribunal:
 - Tribunal Supremo - Sala de lo Penal
 - Juzgado de lo Penal n.º 18 de Valencia (pieza G)
 numeroSentencia: 'Thematica: SAP Valencia 23/2023, de 23 de enero; STS 419/2026, de 19 de junio (ECLI:ES:TS:2026:2855).
-  Otras piezas tienen resoluciones propias.'
+  Pieza de contrataciones de Imelsa y Ciegsa: STS conocida el 18-11-2026 (ECLI:ES:TS:2026:4590). Otras piezas tienen resoluciones propias.'
 implicados:
 - nombre: Alfonso Rus
   cargo: Expresidente de la Diputación de Valencia y del PP provincial
-  rol: Condenado a 5 años de prisión en la pieza B de contrataciones sin trabajo efectivo; firmeza actual no contrastada.
-    Absuelto en la pieza D del call center; no condenado en la pieza K
+  rol: Condenado a 5 años de prisión y 14 de inhabilitación en la pieza B de contrataciones sin trabajo efectivo; condena confirmada por el Supremo en noviembre de 2026. Absuelto en la pieza D del call center; no condenado en la pieza K
 - nombre: Marcos Benavent
   cargo: Exgerente de Imelsa
   rol: 'Thematica: condena de 7 años y 10 meses mantenida por el Supremo en junio de 2026 e ingreso penitenciario
-    conocido en julio. Pieza B: condena de 5 años sin firmeza actual contrastada. Absuelto en las piezas D y E; la
+    conocido en julio. Pieza B: condena de 5 años confirmada por el Supremo en noviembre de 2026. Absuelto en las piezas D y E; la
     absolución de E era recurrible'
 - nombre: Máximo Caturla
   cargo: Exvicepresidente de la Diputación y exconsejero delegado de Ciegsa
-  rol: 'Pieza B: condenado a 5 años, firmeza actual no contrastada. Pieza G: en junio de 2025 se conoció una condena
+  rol: 'Pieza B: condenado a 5 años, pena confirmada por el Supremo en noviembre de 2026. Pieza G: en junio de 2025 se conoció una condena
     firme por conformidad a 11 meses por insolvencia punible, con prisión suspendida condicionada a no delinquir
     durante 2 años y multa de 2700 euros'
 - nombre: Rafael García Barat
@@ -158,8 +157,7 @@ cronologia:
   - https://valenciaplaza.com/sentencia-thematica1
 - fecha: '2023-11-17'
   titulo: Se conoce la condena en la pieza de contrataciones sin trabajo efectivo
-  descripcion: La Audiencia condena a Rus, Benavent y Caturla a 5 años de prisión. La noticia señala que cabe recurso;
-    no se atribuye aquí firmeza actual a esas penas.
+  descripcion: La Audiencia condena a Rus, Benavent y Caturla a 5 años de prisión. La sentencia, de 13 de noviembre, era recurrible; el Supremo la confirmó en lo esencial en noviembre de 2026.
   type: sentencia
   urls:
   - https://www.eldiario.es/comunitat-valenciana/alfonso-rus-condenado-cinco-anos-prision-contratar-trabajadores-zombies-fondos-publicos_1_10694397.html
@@ -206,4 +204,17 @@ cronologia:
   type: detencion
   urls:
   - https://cadenaser.com/comunitat-valenciana/2026/07/29/el-yonki-del-dinero-ingresa-en-la-carcel-de-picassent-para-cumplir-su-primera-condena-en-imelsa-radio-valencia/
+- fecha: '2026-11-18'
+  titulo: El Supremo confirma las penas de Rus, Benavent y Caturla por las contrataciones de Imelsa y Ciegsa
+  descripcion: La Sala de lo Penal ratifica cinco años de prisión y 14 de inhabilitación especial para cada uno por
+    delitos continuados de malversación, prevaricación y falsedad. De los nueve recursos presentados, desestima íntegramente
+    siete y absuelve a una trabajadora del gabinete de prensa de la Conselleria y de Ciegsa, lo que reduce la responsabilidad
+    civil. Un voto particular defendía absolver a Benavent y a la exdirectora de Recursos Humanos de Imelsa. La fecha
+    es la de difusión de la sentencia.
+  type: sentencia
+  relevancia: alta
+  urls:
+  - https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-cinco-anos-de-prision-al-expresidente-de-la-Diputacion-de-Valencia-Alfonso-Rus-en-el-caso-de-las-contrataciones-irregulares-de-personal-en-IMELSA-y-CIEGSA
+  - https://www.eldiario.es/comunitat-valenciana/supremo-confirma-cinco-anos-carcel-alfonso-rus-expresidente-diputacion-valencia-pp_1_13673394.html
+  - https://www.esdiario.com/comunidad-valenciana/261118/203338/supremo-confirma-cinco-anos-carcel-alfonso-rus-yonki-dinero-caso-zombies-imelsa-ciegsa.html
 ---

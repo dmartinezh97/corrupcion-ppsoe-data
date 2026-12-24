@@ -18,7 +18,7 @@ descripcion: |-
 
   Es distinto el procedimiento seguido contra el juez Manuel Penalva, el fiscal Miguel Ángel Subirán y agentes que intervinieron en las investigaciones de ORA, Cursach y otras piezas. Las crónicas de noviembre de 2023 informaron de condenas a Penalva y Subirán de nueve años y un día de prisión por obstrucción a la justicia y coacciones, además de inhabilitación por omisión del deber de perseguir filtraciones. La crónica de Europa Press publicada por Diario Siglo XXI distingue la suma de penas del límite de cumplimiento de siete años, seis meses y tres días. También recogen absolución por detenciones ilegales, tanto en relación con los funcionarios y empresarios como con la familia de Gijón.
 
-  Las crónicas distinguieron entre las sospechas que podían justificar inicialmente las detenciones y la finalidad de presión sobre Gijón apreciada por el tribunal. En la declaración como testigo de Teófilo Gijón de septiembre de 2023, sus acusaciones sobre el carácter instrumental de su arresto eran su testimonio, no todavía el fallo. El auto cautelar conocido el 28 de noviembre de 2023 denegó el ingreso preventivo de Penalva y Subirán, impuso retirada de pasaporte y comparecencias y constató recursos ante el Supremo. Una información de Última Hora del 22 de septiembre de 2026 seguía describiendo esos recursos como pendientes; no se ha recuperado una resolución del Supremo para confirmar o modificar las condenas.
+  Las crónicas distinguieron entre las sospechas que podían justificar inicialmente las detenciones y la finalidad de presión sobre Gijón apreciada por el tribunal. En la declaración como testigo de Teófilo Gijón de septiembre de 2023, sus acusaciones sobre el carácter instrumental de su arresto eran su testimonio, no todavía el fallo. El auto cautelar conocido el 28 de noviembre de 2023 denegó el ingreso preventivo de Penalva y Subirán, impuso retirada de pasaporte y comparecencias y constató recursos ante el Supremo. Una información de Última Hora del 15 de noviembre de 2026 seguía describiendo esos recursos como pendientes de admisión; no se ha recuperado una resolución del Supremo para confirmar o modificar las condenas.
 
   Límites al 17 de octubre de 2026: no se han obtenido originales verificables de los autos de archivo de ORA de 2020 y 2021, de la sentencia contra los investigadores ni de sus recursos. Los resultados se describen según las fuentes periodísticas citadas, sin inferir firmeza ni identificar seudónimos. La condena de los investigadores no es una condena de los políticos o empresarios investigados, ni convierte el archivo de ORA en una absolución judicial. No consta una cuantificación del perjuicio.
 
@@ -28,7 +28,7 @@ descripcion: |-
 
   El archivo de 2021 se describe en la cronología con atribución a [Crónica Balear](https://www.cronicabalear.es/mallorca/2021-07-28/la-audiencia-archiva-definitivamente-el-caso-ora-para-alvaro-gijon-sus-padres-y-su-hermano/). Quedan pendientes los autos, sus fechas internas y la firmeza, además del desenlace individual de los demás investigados. La retrospectiva de Majorca Daily Bulletin fecha el primer archivo en enero de 2021; las fuentes contemporáneas lo sitúan en enero de 2020.
 
-  La información sobre la condena de Penalva y Subirán distingue obstrucción y coacciones de las detenciones ilegales por las que fueron absueltos, según las crónicas citadas. No se presenta la sentencia de noviembre de 2023 como firme: consta casación en la información de 2023 y una mención periodística a recursos pendientes en septiembre de 2026. Faltan su número, fecha interna, fallo íntegro y decisión del Supremo. La petición fiscal de 2024 no equivale a una nueva condena.
+  La información sobre la condena de Penalva y Subirán distingue obstrucción y coacciones de las detenciones ilegales por las que fueron absueltos, según las crónicas citadas. No se presenta la sentencia de noviembre de 2023 como firme: consta casación en la información de 2023 y menciones periodísticas a recursos pendientes en septiembre y noviembre de 2026. Faltan su número, fecha interna, fallo íntegro y decisión del Supremo. La petición fiscal de 2024 no equivale a una nueva condena.
 
   La referencia general a octubre de 2016 procede de una retrospectiva leída, sin inventar un día. Las cifras de comisiones, presunto blanqueo e importe del contrato carecen de respaldo documental suficiente y no constituyen un daño público probado. No se agrega a esta ficha la indemnización por daño moral fijada en la causa distinta contra investigadores ni se mezcla ORA con IME o con todos los hechos del caso Cursach.
 
@@ -74,7 +74,7 @@ implicados:
   cargo: Juez instructor de ORA; posteriormente acusado en una causa distinta
   rol: La prensa informó en noviembre de 2023 de su condena a nueve años y un día de prisión por obstrucción y coacciones,
     además de inhabilitación por omisión del deber de perseguir filtraciones, y de su absolución por detenciones
-    ilegales. Recursos ante el Supremo pendientes según una noticia de septiembre de 2026; no se afirma firmeza.
+    ilegales. Recursos ante el Supremo pendientes según una noticia de noviembre de 2026; no se afirma firmeza.
 - nombre: Miguel Ángel Subirán
   cargo: Fiscal que intervino en ORA; posteriormente acusado en una causa distinta
   rol: La prensa informó en noviembre de 2023 de su condena a nueve años y un día de prisión por obstrucción y coacciones,
@@ -171,4 +171,12 @@ cronologia:
   type: recurso
   urls:
   - https://www.ultimahora.es/sucesos/ultimas/2026/09/22/2713643/ico-afirma-penalva-subiran-dieron-regalos-para-mintiera-caso-cursach.html
+- fecha: '2026-11-15'
+  titulo: El Supremo sigue sin admitir los recursos de la causa contra los investigadores
+  descripcion: Última Hora informa, al cumplirse tres años de la sentencia, de que el Supremo no ha dictado auto de
+    admisión de los recursos de los condenados ni del de la Fiscalía, que pide elevar la pena de Penalva y Subirán
+    hasta los 16 años. La absolución del exjefe del Grupo de Blanqueo sí fue declarada firme, según el mismo medio.
+  type: recurso
+  urls:
+  - https://www.ultimahora.es/sucesos/ultimas/2026/11/15/2749365/penalva-subiran-tres-anos-condenados-espera-del-tribunal-supremo.html
 ---

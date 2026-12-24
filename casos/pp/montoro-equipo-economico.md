@@ -10,7 +10,7 @@ recursoPendiente: En apelación
 firmeza: No procede
 estado: activo
 descripcion: |-
-  El Juzgado de Instrucción nº 2 de Tarragona investiga si empresas, principalmente gasistas, pagaron a Equipo Económico para obtener reformas fiscales favorables mediante sus contactos con el Ministerio de Hacienda de Cristóbal Montoro. El exministro, antiguos altos cargos y socios del despacho figuran como investigados, sin que se haya verificado apertura de juicio ni sentencia en esta causa. En julio de 2026 se conoció una nueva prórroga de seis meses desde el 26 de julio. Según la información publicada en octubre, el Supremo devolvió a la Audiencia de Tarragona la decisión sobre la petición de traslado a Madrid; esto no resuelve el fondo penal. No se han obtenido los autos originales ni una decisión posterior sobre esa petición hasta el 15 de octubre de 2026. Los ingresos del despacho y los pagos analizados no equivalen a daño público acreditado.
+  El Juzgado de Instrucción nº 2 de Tarragona investiga si empresas, principalmente gasistas, pagaron a Equipo Económico para obtener reformas fiscales favorables mediante sus contactos con el Ministerio de Hacienda de Cristóbal Montoro. El exministro, antiguos altos cargos y socios del despacho figuran como investigados, sin que se haya verificado apertura de juicio ni sentencia en esta causa. En julio de 2026 se conoció una nueva prórroga de seis meses desde el 26 de julio. En octubre, el Supremo devolvió a la Audiencia de Tarragona la decisión sobre la petición de traslado a Madrid, y en diciembre la Audiencia la rechazó: la causa sigue en Tarragona. Esto no resuelve el fondo penal. No se han obtenido los autos originales. Los ingresos del despacho y los pagos analizados no equivalen a daño público acreditado.
 
   La investigación comenzó en **2018**, a partir de correos localizados durante las pesquisas sobre una planta de Messer en Tarragona. No se ha establecido el día exacto de apertura. El origen de la prueba está discutido por las defensas: Equipo Económico pidió su nulidad por considerar que se excedió la autorización del registro. Esa petición debe distinguirse de una resolución que efectivamente anule la prueba. [RTVE, recurso sobre los correos](https://www.rtve.es/noticias/20250724/despacho-montoro-recurre-prueba-investigacion/16675754.shtml).
 
@@ -24,11 +24,13 @@ descripcion: |-
 
   La información sobre correos relativos a datos fiscales de políticos o periodistas tampoco permite presentar como acreditada una persecución desde Hacienda. En julio de 2025 se conoció que el instructor había rechazado determinadas personaciones por falta de indicios suficientes sobre esos supuestos perjuicios. Esto no equivale al archivo de la causa principal sobre reformas fiscales. [RTVE, límites de las personaciones](https://www.rtve.es/noticias/20250724/juez-montoro-no-ve-indicios-utilizacion-agencia-tributaria-perjudicar-rivales/16676569.shtml).
 
-  A 15 de octubre de 2026, la última decisión sobre competencia localizada es el auto del Supremo de **1 de octubre**, conocido por la información del día 6: devuelve a la Audiencia de Tarragona la reclamación de las partes para enviar la causa a Madrid, sin resolver el fondo. La [prórroga conocida en julio](https://www.europapress.es/nacional/noticia-juez-caso-montoro-acuerda-prorrogar-seis-meses-mas-instruccion-20260727194808.html) y las diligencias pendientes sitúan la causa en instrucción. No se ha verificado una decisión posterior sobre el traslado, el resultado de todos los recursos de nulidad ni las comparecencias individuales pendientes. Tampoco se han obtenido los autos judiciales originales para comprobar sus pronunciamientos completos y recursos. No se atribuye firmeza ni una conclusión penal individual.
+  La disputa sobre la competencia quedó resuelta en diciembre de 2026. El Supremo, por auto de **1 de octubre**, había devuelto a la Audiencia de Tarragona la reclamación de las partes para enviar la causa a Madrid. Según la prensa, la Sección Segunda desestimó las apelaciones por auto de **21 de diciembre** y confirmó la competencia del juzgado tarraconense, porque la causa se inició allí en agosto de 2018 y no consta un procedimiento anterior en Madrid; al día siguiente rechazó también la nulidad pedida por Equipo Económico, al no apreciar indefensión. [ElNacional.cat, contenido de las dos resoluciones](https://www.elnacional.cat/es/politica/audiencia-acuerda-caso-montoro-se-mantenga-tarragona_1744425_102.html).
+
+  La [prórroga conocida en julio](https://www.europapress.es/nacional/noticia-juez-caso-montoro-acuerda-prorrogar-seis-meses-mas-instruccion-20260727194808.html) y las diligencias pendientes sitúan la causa en instrucción. Otros recursos de las defensas seguían pendientes en la Audiencia, según [El Plural](https://elplural.com/sociedad/tribunales/caso-montoro-stand-by-mas-ocho-anos-despues-entre-acusaciones-imputados-artimanas_807813102) (21 de diciembre), que recoge también la petición del PSOE de citar cuanto antes a los diecisiete investigados que aún no habían declarado, entre ellos Montoro. Tampoco se han obtenido los autos judiciales originales para comprobar sus pronunciamientos completos y recursos. No se atribuye firmeza ni una conclusión penal individual.
 
   Esta investigación sobre posibles reformas fiscales a cambio de pagos debe distinguirse de otros procedimientos relativos a contratos concretos de Equipo Económico; sus importes y resultados no se trasladan a esta causa.
-resumen: Investigación de presuntos pagos a Equipo Económico para obtener reformas fiscales favorables; en instrucción,
-  con controversia sobre competencia y recursos pendientes de verificar.
+resumen: Investigación de presuntos pagos a Equipo Económico para obtener reformas fiscales favorables; en instrucción
+  en Tarragona, cuya competencia confirmó la Audiencia Provincial en diciembre de 2026.
 lugar: Tarragona / Madrid, España
 tribunal:
   - Juzgado de Instrucción nº 2 de Tarragona
@@ -177,4 +179,16 @@ cronologia:
     relevancia: alta
     urls:
       - https://www.infobae.com/espana/2026/10/06/vuelta-a-la-casilla-de-salida-en-el-caso-montoro-el-supremo-devuelve-a-tarragona-la-decision-sobre-si-la-investigacion-debe-trasladarse-a-un-juzgado-de-madrid/
+  - fecha: '2026-12-22'
+    titulo: La Audiencia de Tarragona rechaza trasladar la causa a Madrid
+    descripcion: La Sección Segunda desestima la petición de nulidad de Equipo Económico, al no apreciar indefensión.
+      El día anterior, según ElNacional.cat, había desestimado las apelaciones sobre competencia y confirmado al
+      Juzgado de Instrucción nº 2 de Tarragona, pese a la oposición de las defensas, entre ellas la de Montoro.
+      Las resoluciones se conocieron el 23 de diciembre. No deciden sobre la responsabilidad penal de los investigados.
+    type: recurso
+    relevancia: alta
+    urls:
+      - https://www.infobae.com/espana/agencias/2026/12/23/la-investigacion-del-caso-montoro-seguira-en-manos-de-un-juez-de-tarragona/
+      - https://www.eldiario.es/catalunya/audiencia-confirma-caso-montoro-queda-tarragona-rechaza-investigue-madrid_1_13735473.html
+      - https://www.elnacional.cat/es/politica/audiencia-acuerda-caso-montoro-se-mantenga-tarragona_1744425_102.html
 ---

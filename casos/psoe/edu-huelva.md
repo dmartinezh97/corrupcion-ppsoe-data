@@ -15,7 +15,7 @@ descripcion: |-
 
   EFE publicó el 5 de julio de 2018 que el Juzgado de Instrucción número 5 de Huelva había acordado el sobreseimiento y archivo de la pieza principal a petición de la Fiscalía y la Junta de Andalucía, aunque el instructor mantenía su apreciación de indicios. No hubo una declaración judicial de culpabilidad por ese archivo. En diciembre de 2018 se informó de la desestimación de una reforma contra el archivo de una pieza empresarial; en esa pieza la Fiscalía y la Junta sí recurrieron, lo que impide describir una retirada general de acusaciones sobre toda la causa.
 
-  No se ha obtenido el auto original de archivo ni se han verificado todos los resultados y recursos de las piezas empresariales hasta el 17 de octubre de 2026. La fecha exacta, la modalidad del sobreseimiento principal y su firmeza quedan pendientes de cotejo documental; por ello no se fija un cierre global y persisten esas carencias documentales.
+  La [nota oficial del Poder Judicial](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-archiva-la-pieza-principal-de-los-cursos-de-formacion-en-Huelva-tras-solicitarlo-las-acusaciones-ejercidas-por-la-Junta-y-la-Fiscalia) añade que el juez archivó también las diez piezas empresariales, con la excepción parcial de El Paraíso: se cerró en lo relativo al fraude de subvenciones y continuó por procedimiento abreviado solo por falsedad documental contra uno de los sobrinos del exalcalde de Punta Umbría. No constan la fecha exacta de los autos ni su firmeza.
 
   ### Resultado y alcance
 
@@ -25,7 +25,7 @@ descripcion: |-
 
   ### Piezas empresariales separadas
 
-  La noticia de mayo de 2016 distingue diez piezas sobre empresas de la pieza principal referida al personal de la Junta. Por su parte, la [noticia de 29 de diciembre de 2018](https://www.andaluciainformacion.es/articulo/huelva/desestiman-recursos-contra-el-archivo-de-pieza-de-cursos-de-formacion/201812291215232052212.amp.html) describe una reforma contra un archivo empresarial en la que Fiscalía y Junta sí recurrieron. No identifica la empresa ni permite concluir el resultado de las diez piezas en conjunto. Por ello no se conserva la fórmula de que ambas acusaciones abandonaron todos los procedimientos.
+  La noticia de mayo de 2016 distingue diez piezas sobre empresas de la pieza principal referida al personal de la Junta. Por su parte, la [noticia de 29 de diciembre de 2018](https://www.andaluciainformacion.es/articulo/huelva/desestiman-recursos-contra-el-archivo-de-pieza-de-cursos-de-formacion/201812291215232052212.amp.html) describe una reforma contra un archivo empresarial en la que Fiscalía y Junta sí recurrieron. No identifica la empresa ni el resultado de un eventual recurso posterior. Por ello no se conserva la fórmula de que ambas acusaciones abandonaron todos los procedimientos.
 
   Los hechos relativos a Formades, Punta Umbría, otras provincias o la pieza política instruida en Sevilla requieren identificación y resoluciones propias. Sus resultados no se trasladan a la pieza principal onubense.
 
@@ -35,9 +35,9 @@ descripcion: |-
 
   No se han obtenido originales verificables del auto principal de archivo, de los recursos o de las resoluciones individuales empresariales. El enlace judicial no ofrece una resolución accesible. La memoria de Fiscalía requiere autenticación y no está disponible para corroborar su contenido.
 
-  Al corte del **17 de octubre de 2026** no se ha localizado una actualización que permita reconstruir todos los resultados empresariales o acreditar firmeza del archivo principal. No se infiere firmeza por ausencia de noticias. No consta una fecha de cierre global. Las fechas de las seis entradas son fechas de publicación; los actos citados con otra fecha se distinguen en su texto. No están acreditados el inicio en enero de 2007 ni la apertura judicial exacta el 16 de julio de 2014.
-resumen: Archivo de la pieza principal sobre cargos de Empleo comunicado en julio de 2018; piezas empresariales
-  y firmeza pendientes de comprobación completa.
+  Al corte del **17 de octubre de 2026** no consta la firmeza del archivo principal ni la de los archivos empresariales, ni el desenlace de la falsedad documental en la pieza de El Paraíso. No se infiere firmeza por ausencia de noticias. No consta una fecha de cierre global. Las fechas de las seis entradas son fechas de publicación; los actos citados con otra fecha se distinguen en su texto. No están acreditados el inicio en enero de 2007 ni la apertura judicial exacta el 16 de julio de 2014.
+resumen: Archivo de la pieza principal sobre cargos de Empleo y de las piezas empresariales
+  comunicado en julio de 2018, salvo una falsedad documental en El Paraíso; firmeza no acreditada.
 lugar: Huelva, Andalucía
 tribunal:
 - Juzgado de Instrucción número 5 de Huelva
@@ -105,10 +105,12 @@ cronologia:
   descripcion: EFE informa de un auto de archivo del Juzgado de Instrucción número 5 de Huelva sobre el exdelegado
     y otras seis personas. Las dos acusaciones, Fiscalía y Junta, habían solicitado el archivo; el juez lo acuerda
     por falta de acusación para continuar, aunque discrepa de su valoración penal. El 5 de julio es la fecha de
-    publicación, no una fecha exacta del auto verificada. No se acredita aquí firmeza ni archivo global de todas
-    las piezas.
+    publicación, no una fecha exacta del auto verificada. La nota del Poder Judicial
+    extiende el archivo a las piezas empresariales, salvo la falsedad documental investigada en El Paraíso. No consta
+    su firmeza.
   urls:
   - https://www.lavanguardia.com/politica/20180705/45694598676/juez-archiva-pieza-principal-cursos-formacion-huelva-a-peticion-acusaciones.html
+  - https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-archiva-la-pieza-principal-de-los-cursos-de-formacion-en-Huelva-tras-solicitarlo-las-acusaciones-ejercidas-por-la-Junta-y-la-Fiscalia
   type: investigacion
   relevancia: alta
 - fecha: '2018-12-29'

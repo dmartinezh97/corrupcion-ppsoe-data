@@ -11,7 +11,7 @@ recursoPendiente: Sin determinar
 firmeza: Sin determinar
 estado: condenas en casación y archivo provisional de otra pieza
 descripcion: |-
-  Los papeles de Bárcenas, publicados en enero de 2013, dieron lugar a investigaciones sobre la contabilidad paralela del PP. Esta ficha distingue el proceso por el pago opaco de parte de la reforma de la sede de Génova a Unifica y la investigación sobre posibles donaciones a cambio de contratos públicos. No atribuye a esta pieza las penas de Gürtel ni las resoluciones sobre Kitchen, los ordenadores o la ejecución penitenciaria del extesorero.
+  Los papeles de Bárcenas, publicados en enero de 2013, dieron lugar a investigaciones sobre la contabilidad paralela del PP. Esta ficha distingue el proceso por el pago opaco de parte de la reforma de la sede de Génova a Unifica y la investigación sobre posibles donaciones a cambio de contratos públicos. No atribuye a esta pieza las penas de Gürtel ni las resoluciones sobre Kitchen, los ordenadores o la ejecución penitenciaria del extesorero. La [operación Kitchen](/casos/pp/kitchen/), sobre el espionaje policial a Bárcenas, tuvo sentencia propia el 15 de diciembre de 2026: la [Audiencia Nacional condenó a seis acusados](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-Nacional-condena-a-12-anos-de-carcel-al-exministro-de-Interior-y-al-exsecretario-de-Seguridad-acusados-en-la--operacion-Kitchen--), entre ellos el exministro Jorge Fernández Díaz, en un fallo que no es firme.
 
   La Audiencia Nacional condenó en 2021 a Luis Bárcenas y a los dos administradores de Unifica; declaró al PP responsable civil subsidiario, sin condenarlo penalmente. El Supremo confirmó la defraudación tributaria en 2024, absolvió del delito de falsedad y redujo las penas: ocho meses de prisión para Bárcenas y nueve meses para cada administrador. La pieza de supuestas donaciones finalistas había sido archivada provisionalmente en diciembre de 2022 al no quedar justificada la conexión delictiva investigada; no puede afirmarse que esta investigación probase de forma general que las donaciones compraban adjudicaciones.
 
@@ -35,7 +35,7 @@ descripcion: |-
 
   ### Información disponible
 
-  Información disponible a 17 de octubre de 2026. La copia de la sentencia de 2021 consta de 454 páginas y recoge los hechos sobre la contabilidad y el pago de las obras. La nota oficial de 15 de noviembre de 2024 y Europa Press documentan la casación; el archivo de diciembre de 2022 consta también en la Memoria de la Audiencia Nacional. La STS es de 14 de noviembre de 2024; esa fecha es distinta de la publicación de la nota.
+  Información disponible a 24 de diciembre de 2026. La copia de la sentencia de 2021 consta de 454 páginas y recoge los hechos sobre la contabilidad y el pago de las obras. La nota oficial de 15 de noviembre de 2024 y Europa Press documentan la casación; el archivo de diciembre de 2022 consta también en la Memoria de la Audiencia Nacional. La STS es de 14 de noviembre de 2024; esa fecha es distinta de la publicación de la nota.
 
   El enlace oficial del Supremo devolvió un bloqueo. La transcripción de vLex reproduce el auto de corrección en el antecedente cuarto y la segunda sentencia con sus fundamentos y fallo. Esta última indica que no cabe recurso; no se extiende esa cláusula al archivo provisional de otra pieza. No se obtuvo el PDF original de casación ni los autos originales de corrección o archivo. La transcripción llama 18 de octubre a la sentencia de instancia, frente al 28 que consta en su original: se sigue el PDF de la Audiencia. Tampoco se revisaron de forma exhaustiva las diligencias históricas previas a 2021, las costas, los intereses ni la liquidación de ejecución. No consta una nueva resolución de esta pieza que altere lo descrito; ello no demuestra la inexistencia de otros incidentes. La libertad condicional de Bárcenas y las resoluciones de Gürtel o Kitchen no se utilizan para fechar el cierre de esta pieza.
 resumen: 'Contabilidad paralela del PP: condenas por el fraude fiscal vinculado a las obras de Génova, reducidas
@@ -73,6 +73,7 @@ tags:
 - fraude fiscal
 - responsabilidad civil subsidiaria
 - donaciones
+- Luis Bárcenas
 impactoSocial: La publicación abrió un debate público sobre los controles de la financiación de los partidos. Deben
   distinguirse esa relevancia política y periodística de las responsabilidades penales y civiles concretas declaradas
   en cada pieza.

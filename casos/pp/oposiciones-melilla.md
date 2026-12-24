@@ -18,15 +18,15 @@ descripcion: |-
 
   En septiembre de 2026 la prensa informó de la inadmisión del recurso de casación de la aspirante por falta de interés casacional. No es una nueva sentencia del Supremo sobre el fondo: queda en pie el fallo contencioso. La firmeza difundida tras esa inadmisión procede de esas noticias; falta el original del Supremo y comprobar la ejecución material de la repetición de las pruebas.
 
-  El 7 de octubre de 2026 EFE informó de otra querella, presentada por la aspirante afectada, Rebeca de Juan, y admitida contra dos integrantes del cuerpo de Bomberos, entre ellos la presidenta del tribunal de selección. La agencia refiere diligencias previas y citaciones de las psicólogas como testigos. Se investigan presuntos hechos distintos de la anterior querella; su admisión no declara culpabilidad ni deja sin efecto la anulación contenciosa. Faltan ese auto original, los resultados posteriores y la identificación procesal completa de las personas afectadas al corte del 15 de octubre de 2026. No se ha acreditado un perjuicio económico cuantificado.
+  El 7 de octubre de 2026 EFE informó de otra querella, presentada por la aspirante afectada, Rebeca de Juan, y admitida contra dos integrantes del cuerpo de Bomberos, entre ellos la presidenta del tribunal de selección. La agencia refiere diligencias previas y citaciones de las psicólogas como testigos. Se investigan presuntos hechos distintos de la anterior querella; su admisión no declara culpabilidad ni deja sin efecto la anulación contenciosa. Según [elDiario.es, el 13 de diciembre de 2026](https://www.eldiario.es/andalucia/tribunal-no-legal-audios-apuntan-manipulacion-oposiciones-bombero-melilla_1_13652105.html), único medio localizado que las identifica, la querella se dirige contra María José Marcos Gómez, presidenta del tribunal de selección, y Francisco Sánchez Jiménez, bombero y padre de otro aspirante. El Tribunal de Instancia de Melilla la admitió en marzo de 2026, abrió diligencias previas por posible prevaricación administrativa y ordenó tomar declaración a la querellante, a los dos querellados y a varios testigos. El medio difunde grabaciones aportadas a la causa en las que Marcos afirma que «el tribunal no fue legal»; su valor probatorio corresponde al juzgado. No consta el resultado de esas declaraciones. No se ha acreditado un perjuicio económico cuantificado.
 
   La [convocatoria oficial](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-10677) permite distinguir las bases publicadas en 2017 de las pruebas de 2018. La [querella anunciada en septiembre de 2018](https://www.europapress.es/ceuta-y-melilla/noticia-denuncian-exviceconsejera-dos-psicologas-presunta-prevaricacion-oposiciones-bomberos-melilla-20180902180959.html) y la [aclaración de El País](https://elpais.com/politica/2019/05/14/actualidad/1557852443_983473.html) no justifican equiparar denuncia e imputación formal. No se atribuye responsabilidad penal al presidente autonómico por el mero hecho de gobernar la Ciudad.
 
   La [sentencia original del TSJA](https://www.poderjudicial.es/search/contenidos.action?action=accessToPDF&publicinterface=true&tab=AN&reference=5fa05389cfe9f678a0a8778d75e36f0d&encode=true&databasematch=AN) confirma la resolución 66/2024 de 28 de junio, no una supuesta sentencia de 2023. Su fundamento primero reproduce el fallo limitado a seis personas; los fundamentos segundo y séptimo diferencian ilegalidad administrativa y vía penal. La Sala aprecia trato de favor y confirma la anulación de las pruebas posteriores solo para la aspirante afectada. La exclusión de los anteriores asesores y tribunal se refiere a la repetición ordenada, no a toda futura selección de personal. Las costas de la apelación se limitaron a 1.000 euros más IVA si procedía: no son daño público ni una multa penal.
 
-  La [noticia de septiembre de 2026](https://melillahoy.es/el-supremo-inadmite-el-recurso-de-la-primera-mujer-bombero-de-melilla-contra-la-sentencia-que-senalo-un-supuesto-trato-de-favor-y-la-obliga-a-repetir-parte-del-proceso/) da cuenta de la inadmisión de la casación. Falta el original del Supremo para documentar sus términos exactos y no se acredita aquí la ejecución completa de las pruebas. La [información de EFE de octubre de 2026](https://efe.com/espana/2026-10-07/primera-bombera-melilla-denuncia-irregularidades/) describe una nueva causa penal promovida por la aspirante: investigar las nuevas alegaciones no equivale a estimarlas ni a revocar el fallo administrativo. Permanecen pendientes los originales penales y los desenlaces individuales.
+  La [noticia de septiembre de 2026](https://melillahoy.es/el-supremo-inadmite-el-recurso-de-la-primera-mujer-bombero-de-melilla-contra-la-sentencia-que-senalo-un-supuesto-trato-de-favor-y-la-obliga-a-repetir-parte-del-proceso/) da cuenta de la inadmisión de la casación. Falta el original del Supremo para documentar sus términos exactos y no se acredita aquí la ejecución completa de las pruebas. La [información de EFE de octubre de 2026](https://efe.com/espana/2026-10-07/primera-bombera-melilla-denuncia-irregularidades/) describe una nueva causa penal promovida por la aspirante: investigar las nuevas alegaciones no equivale a estimarlas ni a revocar el fallo administrativo. La defensa de la aspirante presentó además un incidente de nulidad tras la inadmisión de la casación, según elDiario.es; no consta su resolución.
 resumen: Anulación parcial de las pruebas de bombero de la convocatoria de 2017, casación inadmitida según la prensa
-  en 2026 y nueva querella penal de la aspirante afectada.
+  en 2026 y nueva causa penal, en diligencias previas, por la querella de la aspirante afectada.
 lugar: Melilla
 tribunal:
 - Juzgado de Instrucción nº 3 de Melilla (causa penal precedente referida en la sentencia contenciosa)
@@ -49,6 +49,14 @@ implicados:
   cargo: Aspirante que obtuvo plaza en el proceso de bombero-conductor
   rol: Recurrente contra la anulación de sus resultados y obligada a repetir la prueba junto a los cinco demandantes.
     En octubre de 2026, querellante en un procedimiento penal diferente. No se acredita una condena penal contra ella.
+- nombre: María José Marcos Gómez
+  cargo: Presidenta del tribunal de selección e integrante del cuerpo de Bomberos de Melilla
+  rol: Querellada en la causa penal abierta en 2026 por posible prevaricación administrativa, según elDiario.es. El
+    juzgado ordenó tomarle declaración; no consta el resultado ni hay condena.
+- nombre: Francisco Sánchez Jiménez
+  cargo: Bombero de Melilla y padre de otro aspirante
+  rol: Querellado en la misma causa penal, según elDiario.es. El juzgado ordenó tomarle declaración; no consta el
+    resultado ni hay condena.
 tags:
 - empleo público
 - oposiciones
@@ -115,8 +123,17 @@ cronologia:
   titulo: Se conoce la admisión de otra querella penal
   descripcion: EFE informó de que la aspirante afectada había presentado una querella contra dos miembros de Bomberos,
     incluida la presidenta del tribunal, y de su admisión a diligencias previas. Las psicólogas fueron citadas como testigos.
-    Es un procedimiento nuevo y no revoca la sentencia contenciosa; se desconoce aquí la fecha exacta del auto.
+    Es un procedimiento nuevo y no revoca la sentencia contenciosa. La admisión es de marzo de 2026, según elDiario.es.
   urls:
   - https://efe.com/espana/2026-10-07/primera-bombera-melilla-denuncia-irregularidades/
+  - https://www.publico.es/mujer/igualdad/juzgado-admite-tramite-denuncia-primera-bombera-melilla-irregularidades-verse-plaza-ocho-anos-despues.html
   type: investigacion
+- fecha: '2026-12-13'
+  titulo: Se difunden grabaciones aportadas a la causa penal
+  descripcion: elDiario.es identifica a los dos querellados y publica audios en los que la presidenta del tribunal de selección
+    dice que «el tribunal no fue legal». El juzgado pidió las grabaciones y el expediente y ordenó tomar
+    declaraciones. No hay resolución sobre los hechos.
+  type: investigacion
+  urls:
+  - https://www.eldiario.es/andalucia/tribunal-no-legal-audios-apuntan-manipulacion-oposiciones-bombero-melilla_1_13652105.html
 ---
