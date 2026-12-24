@@ -9,62 +9,40 @@ estadoPrincipal: Resultados mixtos
 recursoPendiente: Sin determinar
 firmeza: Sin determinar
 estado: revisión de condenas
-descripcion: 'La pieza del procedimiento específico de los ERE examinó la responsabilidad de veintiún antiguos altos
-  cargos de la Junta de Andalucía en el sistema de presupuestación, concesión y pago de ayudas sociolaborales y
-  a empresas en crisis. No equivale al conjunto de piezas sobre ayudas singulares ni a todos los investigados de
-  la macrocausa. Las sentencias penales apreciaron que las transferencias al IFA/IDEA permitieron prescindir de
-  procedimientos y fiscalización previa exigibles. La cifra cercana a 680 millones de euros corresponde al montante
-  de créditos y ayudas examinado; no se presenta aquí como dinero apropiado personalmente por los acusados ni como
-  una responsabilidad civil global fijada y vigente. El alcance penal de las decisiones presupuestarias fue revisado
-  por el Tribunal Constitucional y dio lugar a la cuestión prejudicial planteada en 2025.
+descripcion: |-
+  La pieza del procedimiento específico de los ERE examinó la responsabilidad de veintiún antiguos altos cargos de la Junta de Andalucía en el sistema de presupuestación, concesión y pago de ayudas sociolaborales y a empresas en crisis. No equivale al conjunto de piezas sobre ayudas singulares ni a todos los investigados de la macrocausa. Las sentencias penales apreciaron que las transferencias al IFA/IDEA permitieron prescindir de procedimientos y fiscalización previa exigibles. La cifra cercana a 680 millones de euros corresponde al montante de créditos y ayudas examinado; no se presenta aquí como dinero apropiado personalmente por los acusados ni como una responsabilidad civil global fijada y vigente. El alcance penal de las decisiones presupuestarias fue revisado por el Tribunal Constitucional y dio lugar a la cuestión prejudicial planteada en 2025.
 
+  La Audiencia de Sevilla dictó la sentencia 490/2019 el 19 de noviembre de 2019: diecinueve condenados y dos absueltos, Manuel Gómez Martínez y Francisco del Río Muñoz. El Supremo, en la sentencia 749/2022 de 13 de septiembre, cuyo fallo se había anticipado el 26 de julio, confirmó buena parte de las condenas, pero absolvió a Javier Aguado Hinojal, Juan Francisco Sánchez García y Lourdes Medina Varo y redujo la pena de Juan Márquez Contreras a tres años de prisión y siete años y seis meses de inhabilitación absoluta. No fue una confirmación íntegra de todos los resultados de 2019.
 
-  La Audiencia de Sevilla dictó la sentencia 490/2019 el 19 de noviembre de 2019: diecinueve condenados y dos absueltos,
-  Manuel Gómez Martínez y Francisco del Río Muñoz. El Supremo, en la sentencia 749/2022 de 13 de septiembre, cuyo
-  fallo se había anticipado el 26 de julio, confirmó buena parte de las condenas, pero absolvió a Javier Aguado
-  Hinojal, Juan Francisco Sánchez García y Lourdes Medina Varo y redujo la pena de Juan Márquez Contreras a tres
-  años de prisión y siete años y seis meses de inhabilitación absoluta. No fue una confirmación íntegra de todos
-  los resultados de 2019.
+  Los amparos de 2024 tuvieron resultados diferentes. Viera y Márquez vieron desestimados sus recursos. Serrano obtuvo la nulidad sin retroacción. En Griñán, Vallejo y Martínez Aguayo se anuló íntegramente la condena por malversación, sin retroacción por ese delito, y se ordenó un nuevo pronunciamiento limitado sobre prevaricación. Rodríguez Román conserva ámbitos susceptibles de nuevo examen por prevaricación y por malversación relativos a modificaciones de 2000 y 2001; Fernández no obtuvo la eliminación de toda su responsabilidad por la gestión de ayudas. Chaves, Magdalena Álvarez, Zarrías y Lozano obtuvieron amparo parcial con retroacción respecto de prevaricación, excluyendo determinados actos presupuestarios pero no todos. Por tanto, no cabe describir los amparos como absolución general ni mantener todas las penas originales como si siguieran intactas.
 
+  Por auto 657/2025 de 14 de julio, notificado el 15, la Audiencia planteó cuatro preguntas al TJUE y suspendió la tramitación relativa al cumplimiento de los mandatos del TC para los acusados afectados por la consulta. La petición se tramitó como asunto C-501/25, Partido Popular de Andalucía. En abril de 2026 se conocieron observaciones de la Comisión Europea favorables a que el TJUE se declarase incompetente o considerase inadmisibles las cuestiones. Por auto de 2 de diciembre de 2026, conocido al día siguiente, el TJUE declaró la consulta manifiestamente inadmisible, sin entrar en el fondo ni valorar las sentencias del Constitucional. La Audiencia dio después traslado de esa decisión a las partes, según se publicó el 22 de diciembre; en esa fecha aún no había dictado los nuevos fallos. La suspensión de 2025 no alcanzaba a los absueltos ni a todos los condenados. Falta completar la evolución individual de Salgueiro, Barberá y Cañete, la ejecución de penas y los recursos posteriores de cada afectado. La falta de constancia de una resolución no acredita que no exista.
 
-  Los amparos de 2024 tuvieron resultados diferentes. Viera y Márquez vieron desestimados sus recursos. Serrano
-  obtuvo la nulidad sin retroacción. En Griñán, Vallejo y Martínez Aguayo se anuló íntegramente la condena por malversación,
-  sin retroacción por ese delito, y se ordenó un nuevo pronunciamiento limitado sobre prevaricación. Rodríguez Román
-  conserva ámbitos susceptibles de nuevo examen por prevaricación y por malversación relativos a modificaciones
-  de 2000 y 2001; Fernández no obtuvo la eliminación de toda su responsabilidad por la gestión de ayudas. Chaves,
-  Magdalena Álvarez, Zarrías y Lozano obtuvieron amparo parcial con retroacción respecto de prevaricación, excluyendo
-  determinados actos presupuestarios pero no todos. Por tanto, no cabe describir los amparos como absolución general
-  ni mantener todas las penas originales como si siguieran intactas.
+  La pieza específica juzgó la responsabilidad por el sistema de ayudas y sus decisiones presupuestarias. Las controversias sobre beneficiarios, intrusos y ayudas concretas pertenecen también a otras piezas: sus cuantías y condenas no se acumulan automáticamente aquí.
 
+  La secuencia judicial incluye resultados de signo distinto. Dos acusados fueron absueltos en 2019 y otros tres en casación. El Supremo redujo además la pena de Márquez. En 2024 el Constitucional examinó recursos individuales: algunos fueron desestimados y otros estimados parcialmente, con diferencias entre nulidad sin retroacción y obligación de dictar un nuevo pronunciamiento sobre actos determinados. La nulidad de malversación para Griñán no equivale a absolución de toda prevaricación; el resultado de Rodríguez Román tampoco coincide con el de Vallejo o Martínez Aguayo.
 
-  Por auto 657/2025 de 14 de julio, notificado el 15, la Audiencia planteó cuatro preguntas al TJUE y suspendió
-  la tramitación relativa al cumplimiento de los mandatos del TC para los acusados afectados por la consulta. La
-  prensa de abril de 2026 identifica la petición como C-501/25, Partido Popular de Andalucía; no se ha podido consultar
-  íntegramente el registro europeo por los obstáculos de acceso. En abril de 2026 se conocieron observaciones de
-  la Comisión Europea favorables a que el TJUE se declarase incompetente o considerase inadmisibles las cuestiones.
-  Son alegaciones, no una decisión del TJUE. No se ha verificado una resolución posterior de este tribunal ni los
-  nuevos fallos nacionales; tampoco puede extenderse la suspensión a los absueltos o a todos los condenados. Falta
-  completar la evolución individual de Salgueiro, Barberá y Cañete, la ejecución de penas y los recursos posteriores
-  de cada afectado. La ficha permanece incompleta por esas lagunas; la falta de una resolución localizada no acredita
-  que no exista.'
+  La Audiencia planteó en 2025 una cuestión prejudicial y suspendió el cumplimiento de los mandatos constitucionales respecto de los afectados por esa consulta. El TJUE la inadmitió el 2 de diciembre de 2026: entendió que no se había acreditado un riesgo para los intereses financieros de la Unión y que el reparto de competencias entre el Constitucional y los tribunales ordinarios es una cuestión de Derecho nacional. Esa decisión no confirma ni anula condenas. Corresponde a la Audiencia de Sevilla dictar los nuevos pronunciamientos dentro de los límites fijados por el Constitucional.
+
+  La cifra aproximada de 680 millones identifica el volumen presupuestario examinado. No se presenta como responsabilidad civil global firme ni como dinero recibido personalmente por todos los acusados. El estado de cada condenado y la ejecución de su pena deben distinguirse de las cifras del sistema y de otras piezas.
 resumen: Pieza sobre el sistema de ayudas sociolaborales de la Junta de Andalucía, con condenas y absoluciones en
-  2019 y 2022 y amparos de alcance individual en 2024. La Audiencia planteó en 2025 una cuestión prejudicial antes
-  de dictar nuevos pronunciamientos; no se ha verificado su resolución posterior.
+  2019 y 2022 y amparos de alcance individual en 2024. El TJUE inadmitió en diciembre
+  de 2026 la cuestión prejudicial de la Audiencia de Sevilla, que debe dictar los nuevos pronunciamientos.
 lugar: Sevilla, Andalucía
 tribunal:
 - Audiencia Provincial de Sevilla, Sección Primera
 - Tribunal Supremo, Sala Segunda
 - Tribunal Constitucional
-- Tribunal de Justicia de la Unión Europea (cuestión prejudicial C-501/25)
-numeroSentencia: AP Sevilla 490/2019; TS 749/2022; amparos TC 2024; auto AP 657/2025
+- Tribunal de Justicia de la Unión Europea (cuestión prejudicial C-501/25, inadmitida)
+numeroSentencia: AP Sevilla 490/2019; TS 749/2022; amparos TC 2024; auto AP 657/2025; auto TJUE de 2 de diciembre de 2026 (C-501/25)
 implicados:
 - nombre: José Antonio Griñán Martínez
   cargo: Expresidente de la Junta de Andalucía (2009-2013) y exconsejero de Economía y Hacienda (2004-2009) - PSOE
   rol: Condenado en 2019 a seis años y dos días de prisión y quince años y dos días de inhabilitación absoluta por
     prevaricación y malversación. La STC 100/2024, de 16 de julio, anuló íntegramente la condena por malversación
     sin retroacción y limitó el nuevo pronunciamiento a posible prevaricación por la modificación del programa 32
-    H de 9 de diciembre 2004. No es una absolución global ni una pena nueva ya fijada. Afectado por la controversia
-    prejudicial; nuevo fallo no verificado.
+    H de 9 de diciembre 2004. No es una absolución global ni una pena nueva ya fijada. Inadmitida la consulta
+    europea en diciembre de 2026, queda pendiente el nuevo fallo de la Audiencia.
 - nombre: Manuel Chaves González
   cargo: Expresidente de la Junta de Andalucía (1990-2009) - PSOE
   rol: Condenado en 2019 a nueve años de inhabilitación por prevaricación. La STC 99/2024 de 16 de julio ordenó
@@ -119,7 +97,7 @@ implicados:
     julio: nuevo pronunciamiento sobre posible malversación vinculada a modificaciones 22 E2000–2001 y posible prevaricación
     por estas y 32 H9 de diciembre 2004. No obtuvo anulación íntegra de malversación sin retroacción como otros
     recurrentes.'
-- nombre: Agustín Barberá Albalat
+- nombre: Agustín Barberá Salvador
   cargo: Exviceconsejero de Empleo de la Junta de Andalucía
   rol: 'Pena impuesta en 2019: Condenado a 7 años y 1 día de prisión por prevaricación y malversación. Falta completar
     la documentación individual de amparo, recursos y ejecución posterior; no se le traslada automáticamente el
@@ -339,12 +317,21 @@ cronologia:
   - https://www.elmundo.es/andalucia/2026/04/20/69e5ccbfe4d4d8db3e8b4582.html
   - https://www.rtve.es/noticias/20260420/comision-europea-propone-tjue-se-declare-incompetente-caso-ere-andalucia/17033022.shtml
   - https://www.eldiario.es/andalucia/moreno-tropieza-von-der-leyen-reabrir-caso-ere-justicia-europea-abstracto-e-hipotetico_1_13159195.html
+- fecha: '2026-12-02'
+  titulo: 'El TJUE inadmite la cuestión prejudicial de la Audiencia de Sevilla'
+  descripcion: 'El Tribunal de Justicia considera que la Audiencia no acreditó un riesgo para los intereses financieros de la Unión y que la controversia sobre las competencias del Constitucional pertenece al Derecho nacional. No entra en el fondo ni valora las sentencias de amparo. El auto se conoció el 3 de diciembre y devuelve el asunto a la Audiencia de Sevilla.'
+  type: recurso
+  relevancia: alta
+  urls:
+  - https://www.canalsur.es/noticias/andalucia/justicia-europea-rechaza-intervenir-revision_1_1458769.html
+  - https://www.diariodesevilla.es/juzgado_de_guardia/actualidad/justicia-europea-rechaza-cuestion-prejudicial-caso-ere-audiencia-sevilla_0_2008656196.html
+  - https://www.eldiario.es/andalucia/justicia-europea-frustra-pp-revisar-sentencias-tc-anularon-condenas-caso-ere_1_13715183.html
+- fecha: '2026-12-22'
+  titulo: 'La Audiencia de Sevilla retoma la revisión de las condenas'
+  descripcion: 'La Sección Primera da por recibido el auto europeo y acuerda dar traslado a las partes personadas, paso previo a los nuevos pronunciamientos exigidos por el Constitucional. La fecha es la de publicación de la noticia. No es una sentencia ni fija nuevas penas.'
+  type: recurso
+  relevancia: alta
+  urls:
+  - https://www.diariodesevilla.es/juzgado_de_guardia/actualidad/audiencia-sevilla-vuelve-caso-ere_0_2008798835.html
+  - https://www.eldebate.com/espana/andalucia/sevilla/20261223/tribunal-ere-activa-revision-sentencias-chaves-grinan-reves-europa_494719.html
 ---
-
-La pieza específica juzgó la responsabilidad por el sistema de ayudas y sus decisiones presupuestarias. Las controversias sobre beneficiarios, intrusos y ayudas concretas pertenecen también a otras piezas: sus cuantías y condenas no se acumulan automáticamente aquí.
-
-La secuencia judicial incluye resultados de signo distinto. Dos acusados fueron absueltos en 2019 y otros tres en casación. El Supremo redujo además la pena de Márquez. En 2024 el Constitucional examinó recursos individuales: algunos fueron desestimados y otros estimados parcialmente, con diferencias entre nulidad sin retroacción y obligación de dictar un nuevo pronunciamiento sobre actos determinados. La nulidad de malversación para Griñán no equivale a absolución de toda prevaricación; el resultado de Rodríguez Román tampoco coincide con el de Vallejo o Martínez Aguayo.
-
-La Audiencia planteó en 2025 una cuestión prejudicial y suspendió el cumplimiento de los mandatos constitucionales respecto de los afectados por esa consulta. Las observaciones de la Comisión Europea conocidas en 2026 cuestionan la competencia del TJUE, pero no son una resolución de este. La evolución europea y los nuevos fallos nacionales requieren documentación posterior; no se infiere su resultado del tiempo transcurrido.
-
-La cifra aproximada de 680 millones identifica el volumen presupuestario examinado. No se presenta como responsabilidad civil global firme ni como dinero recibido personalmente por todos los acusados. El estado de cada condenado y la ejecución de su pena deben distinguirse de las cifras del sistema y de otras piezas.

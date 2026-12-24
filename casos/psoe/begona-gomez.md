@@ -9,29 +9,38 @@ estadoPrincipal: Pendiente de juicio
 recursoPendiente: Sin determinar
 firmeza: No procede
 estado: pendiente de juicio
-descripcion: 'La causa investiga la actividad profesional de María Begoña Gómez Fernández, esposa del presidente
-  del Gobierno Pedro Sánchez, en la cátedra extraordinaria de Transformación Social Competitiva de la Universidad
-  Complutense de Madrid (UCM), las gestiones relativas a su software y el supuesto aprovechamiento de su relación
-  con el presidente. Se abrió el 16 de abril de 2024 a raíz de una denuncia de Manos Limpias. Las sospechas y los
-  relatos de las acusaciones no son hechos probados.
+descripcion: |-
+  La causa investiga la actividad profesional de María Begoña Gómez Fernández, esposa del presidente del Gobierno Pedro Sánchez, en la cátedra extraordinaria de Transformación Social Competitiva de la Universidad Complutense de Madrid (UCM), las gestiones relativas a su software y el supuesto aprovechamiento de su relación con el presidente. Se abrió el 16 de abril de 2024 a raíz de una denuncia de Manos Limpias. Las sospechas y los relatos de las acusaciones no son hechos probados.
 
+  El auto 655/2026 de la Audiencia Provincial de Madrid, fechado el 13 de julio y firmado y difundido el 16, limitó el procedimiento del jurado a Gómez por presuntos delitos de tráfico de influencias y malversación, y a María Cristina Álvarez Rodríguez por presunta malversación exclusivamente en relación con el desvío del software. Sobreseyó para todos la corrupción en los negocios, descartó la apropiación indebida como calificación independiente y separó a Juan Carlos Barrabés del jurado para investigar las adjudicaciones por otro cauce. El sobreseimiento de Álvarez por tráfico de influencias fue parcial y provisional. El auto de apelación se declara firme; no es una sentencia de culpabilidad.
 
-  El auto 655/2026 de la Audiencia Provincial de Madrid, fechado el 13 de julio y firmado y difundido el 16, limitó
-  el procedimiento del jurado a Gómez por presuntos delitos de tráfico de influencias y malversación, y a María
-  Cristina Álvarez Rodríguez por presunta malversación exclusivamente en relación con el desvío del software. Sobreseyó
-  para todos la corrupción en los negocios, descartó la apropiación indebida como calificación independiente y separó
-  a Juan Carlos Barrabés del jurado para investigar las adjudicaciones por otro cauce. El sobreseimiento de Álvarez
-  por tráfico de influencias fue parcial y provisional. El auto de apelación se declara firme; no es una sentencia
-  de culpabilidad.
+  Según Europa Press y RTVE, el instructor abrió de nuevo juicio oral el 21 de septiembre de 2026 con ese alcance. Fiscalía y defensas solicitan la absolución; la acusación popular unificada pide penas de prisión. La Audiencia de Madrid rechazó en diciembre el recurso de Álvarez contra la audiencia preliminar y devolvió la documentación al juzgado para corregir deficiencias antes del juicio, que a 21 de diciembre de 2026 no tenía fecha. No hay sentencia. Quedan pendientes el cotejo del original del auto de septiembre y la comprobación completa del alcance posterior de las investigaciones separadas sobre Barrabés. La UCM reclama 113.509,32 euros por el software, sin que esta cifra sea un daño establecido en sentencia.
 
+  ### Objeto de la causa
 
-  Según Europa Press y RTVE, el instructor abrió de nuevo juicio oral el 21 de septiembre de 2026 con ese alcance.
-  Fiscalía y defensas solicitan la absolución; la acusación popular unificada pide penas de prisión. No se ha verificado
-  un señalamiento oficial ni una sentencia al 15 de octubre de 2026. Quedan pendientes el cotejo del original del
-  auto de septiembre y la comprobación completa del alcance posterior de las investigaciones separadas sobre Barrabés.
-  La UCM reclama 113.509,32 euros por el software, sin que esta cifra sea un daño establecido en sentencia.'
+  La investigación nació de una denuncia de Manos Limpias y se amplió con otras querellas. La [información contemporánea sobre la apertura](https://amp.rtve.es/noticias/20240424/juzgado-abre-diligencias-contra-begona-gomez-presunto-trafico-influencias-corrupcion-negocios/16074318.shtml) sitúa el auto inicial el 16 de abril de 2024; la fecha de la denuncia no debe confundirse con la de incoación. Las actuaciones examinaron las cartas de apoyo a empresas vinculadas a Barrabés, la cátedra extraordinaria de la UCM, su software y la actividad de la asistente de Gómez. La relación con Pedro Sánchez explica la vinculación política de la ficha, pero no supone que el PSOE sea acusado en este procedimiento.
+
+  La delimitación judicial dejó fuera asuntos que habían aparecido en las denuncias iniciales. En [mayo de 2025](https://www.rtve.es/noticias/20250527/juez-peinado-archiva-causa-contra-rector-complutense-juan-jose-gueemes-caso-begona-gomez/16598589.shtml) se conoció la ejecución de la resolución de la Audiencia que excluía recabar información sobre el rescate de Air Europa y dejaba sin efecto la condición de investigados de Goyache y Güemes. No se les atribuye el estado procesal de las personas enviadas a juicio en 2026.
+
+  ### Qué resolvió la Audiencia
+
+  El [auto de 11 de abril de 2026](https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf), firmado el 13, acordó continuar el procedimiento y sobreseer el intrusismo. Su parte dispositiva está en las páginas 38 y 39. El [auto 655/2026](https://cita.es/auto/begona-gomez-software.pdf), fechado el 13 de julio y firmado el 16, revisó los recursos y redujo el objeto del jurado. En las páginas 43 y 52 distingue la presunta malversación de Gómez por el destino del software y la utilización privada de trabajo público; para Álvarez limita la participación al software, como cooperadora necesaria, y sobresee parcial y provisionalmente el tráfico de influencias respecto de ella. La corrupción en los negocios se sobresee para todos. La apropiación indebida y la administración desleal no se mantienen como calificaciones separadas.
+
+  La Audiencia separó a Barrabés del jurado para continuar investigando la legalidad de adjudicaciones mediante diligencias previas. Ordenó además repetir la fase intermedia y alzar la retirada de pasaporte, prohibición de salida y comparecencias periódicas. La obligación de permanecer a disposición del órgano judicial y comunicar cambios de domicilio o paradero sí se conserva. El fallo, páginas 61 a 63, declara firme esta resolución de apelación: esa firmeza procesal no acredita los hechos ni representa una condena.
+
+  ### Juicio acordado y posiciones de las partes
+
+  [Europa Press](https://www.europapress.es/nacional/noticia-juez-peinado-envia-nuevo-juicio-begona-gomez-presuntos-delitos-malversacion-trafico-influencias-20260921121357.html) y [RTVE](https://www.rtve.es/noticias/20260921/juez-peinado-abre-juicio-oral-contra-begona-gomez-por-presuntos-delitos-trafico-influencias-malversacion/17233341.shtml) informan de una nueva apertura de juicio oral de 21 de septiembre, adaptada al alcance fijado por la Audiencia. La acusación popular unificada dirigida por Hazte Oír pide trece años de prisión para Gómez y seis para Álvarez. Fiscalía y defensas solicitan la absolución. Las peticiones de prisión, multa y responsabilidad civil son pretensiones que deberá resolver el tribunal, no sanciones impuestas. El 15 de diciembre se notificó la desestimación del recurso de Álvarez contra la audiencia preliminar: la Audiencia de Madrid no apreció indefensión por la citación con 24 horas. El 21 de diciembre se conoció que la Sección Segunda, encargada del enjuiciamiento, pidió al juzgado retirar del testimonio las declaraciones que no deben llegar al jurado, foliar las actuaciones y precisar si quedan recursos. El magistrado presidente será Ignacio Torres Guajardo. A esa fecha el juicio no estaba señalado; las previsiones periodísticas para 2027 no constituyen un señalamiento. Falta cotejar el texto original completo del auto de septiembre, por lo que persisten esas carencias documentales.
+
+  La investigación sobre los contratos de Barrabés tiene un recorrido propio. La [información de 4 de agosto](https://www.libertaddigital.com/espana/2026-08-04/el-juez-peinado-autoriza-devolver-a-la-fiscalia-europea-un-expediente-de-barrabes-del-caso-begona-gomez-7445318/amp.html) identifica un auto de 27 de julio que acepta la avocación europea respecto del expediente Red.es 044/20-ED. [El País](https://elpais.com/espana/2026-08-04/el-juez-peinado-devuelve-a-la-fiscalia-europea-la-investigacion-a-barrabes-por-presunto-fraude-en-una-adjudicacion-de-redes.html?outputType=amp) también informa de esa remisión y de que Gómez no forma parte de esa pieza. No se extiende automáticamente ese traslado a todas las adjudicaciones ni se deduce una acusación de Gómez ante la Fiscalía Europea. Queda pendiente verificar íntegramente las resoluciones originales y el alcance posterior de cada investigación separada.
+
+  ### Cantidades y procedimientos distintos
+
+  La página 38 del auto de apelación recoge la valoración de la UCM de 113.509,32 euros: 108.765,79 por contratación relacionada con el software y 4.743,53 por personal. Es la valoración que sostiene la universidad como perjudicada, no una cuantía declarada probada en sentencia. No se suma a presupuestos de contratos, aportaciones de patrocinadores, retribuciones de la asistente o multas solicitadas; tampoco se expresa como daño cero la ausencia de condena.
+
+  El [comunicado del CGPJ de 28 de julio](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/En-Portada/El-CGPJ-acuerda-remitir-al-TSJ-de-Madrid-dos-diligencias-informativas-incoadas-al-magistrado-Juan-Carlos-Peinado-para-que-valore-si-pudo-incurrir-en-sendas-faltas-leves-de-desconsideracion-y-de-retraso) se refiere a diligencias informativas sobre el instructor y a propuestas de archivo de quejas. No es una resolución sobre la responsabilidad de las acusadas ni una sanción firme a Peinado. El [BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19944) acredita su jubilación con efectos de 27 de septiembre de 2026. Las controversias disciplinarias y otros litigios personales no alteran por sí mismos el resultado de la causa penal aquí descrita.
 resumen: Abierto juicio oral con jurado contra Gómez por presunto tráfico de influencias y malversación, y contra
-  Álvarez por malversación del software; sin sentencia verificada.
+  Álvarez por malversación del software; a diciembre de 2026, sin fecha de juicio.
 lugar: Madrid, España
 tribunal:
 - Sección de Instrucción del Tribunal de Instancia de Madrid, plaza n.º 41 (anterior Juzgado de Instrucción n.º
@@ -157,7 +166,7 @@ cronologia:
   titulo: Primera apertura de juicio oral y medidas personales
   descripcion: El instructor abre juicio oral e impone retirada de pasaporte, prohibición de salida y comparecencias.
     El auto 655/2026 examina esta resolución; posteriormente obliga a repetir la fase intermedia y levanta esas
-    medidas. No se presentan como vigentes al cierre de la revisión.
+    medidas. No se presentan como vigentes a la fecha indicada.
   type: juicio
   relevancia: alta
   urls:
@@ -250,28 +259,25 @@ cronologia:
   relevancia: baja
   urls:
   - https://www.ondacero.es/noticias/espana/caso-begona-gomez-fiscalia-afea-juez-peinado-sus-decisiones-tomadas-precipitacion-celeridad_202609286aba59acf8fc5f73abbc4368.html
+- fecha: '2026-12-15'
+  titulo: La Audiencia rechaza el recurso de Álvarez contra la audiencia preliminar
+  descripcion: La Audiencia Provincial de Madrid descarta que la citación con 24 horas de antelación o la ausencia
+    de Álvarez, que estaba fuera de España, causaran indefensión. La resolución se notificó este día y mantiene la
+    apertura de juicio oral de septiembre; no se pronuncia sobre la culpabilidad.
+  type: recurso
+  relevancia: alta
+  urls:
+  - https://www.eldebate.com/espana/20261215/audiencia-madrid-cierra-ultimo-intento-anular-juicio-contra-begona-gomez-asistente_491971.html
+  - https://www.estrelladigital.es/espana/tribunales/audiencia-madrid-rechaza-recurso-asesora-begona-gomez-juicio-jurado/20261215171619455208.html
+- fecha: '2026-12-21'
+  titulo: Se conoce la devolución de la documentación al juzgado para corregirla
+  descripcion: EFE informa de una diligencia de la Sección Segunda de la Audiencia de Madrid que aprecia
+    deficiencias en el testimonio remitido. Pide retirar las declaraciones que la ley del jurado no permite incluir,
+    foliar las actuaciones, unir las piezas de situación personal y responsabilidad civil y aclarar si hay recursos
+    pendientes, en línea con lo solicitado por la defensa de Gómez. No anula la causa. El juicio sigue sin fecha.
+  type: juicio
+  relevancia: media
+  urls:
+  - https://www.infobae.com/espana/agencias/2026/12/21/la-audiencia-de-madrid-ordena-subsanar-deficiencias-en-la-causa-de-begona-gomez/
+  - https://elplural.com/sociedad/tribunales/audiencia-obliga-corregir-causa-contra-begona-gomez-antes-llevarla-juicio_807831102
 ---
-
-## Objeto de la causa
-
-La investigación nació de una denuncia de Manos Limpias y se amplió con otras querellas. La [información contemporánea sobre la apertura](https://amp.rtve.es/noticias/20240424/juzgado-abre-diligencias-contra-begona-gomez-presunto-trafico-influencias-corrupcion-negocios/16074318.shtml) sitúa el auto inicial el 16 de abril de 2024; la fecha de la denuncia no debe confundirse con la de incoación. Las actuaciones examinaron las cartas de apoyo a empresas vinculadas a Barrabés, la cátedra extraordinaria de la UCM, su software y la actividad de la asistente de Gómez. La relación con Pedro Sánchez explica la vinculación política de la ficha, pero no supone que el PSOE sea acusado en este procedimiento.
-
-La delimitación judicial dejó fuera asuntos que habían aparecido en las denuncias iniciales. En [mayo de 2025](https://www.rtve.es/noticias/20250527/juez-peinado-archiva-causa-contra-rector-complutense-juan-jose-gueemes-caso-begona-gomez/16598589.shtml) se conoció la ejecución de la resolución de la Audiencia que excluía recabar información sobre el rescate de Air Europa y dejaba sin efecto la condición de investigados de Goyache y Güemes. No se les atribuye el estado procesal de las personas enviadas a juicio en 2026.
-
-## Qué resolvió la Audiencia
-
-El [auto de 11 de abril de 2026](https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf), firmado el 13, acordó continuar el procedimiento y sobreseer el intrusismo. Su parte dispositiva está en las páginas 38 y 39. El [auto 655/2026](https://cita.es/auto/begona-gomez-software.pdf), fechado el 13 de julio y firmado el 16, revisó los recursos y redujo el objeto del jurado. En las páginas 43 y 52 distingue la presunta malversación de Gómez por el destino del software y la utilización privada de trabajo público; para Álvarez limita la participación al software, como cooperadora necesaria, y sobresee parcial y provisionalmente el tráfico de influencias respecto de ella. La corrupción en los negocios se sobresee para todos. La apropiación indebida y la administración desleal no se mantienen como calificaciones separadas.
-
-La Audiencia separó a Barrabés del jurado para continuar investigando la legalidad de adjudicaciones mediante diligencias previas. Ordenó además repetir la fase intermedia y alzar la retirada de pasaporte, prohibición de salida y comparecencias periódicas. La obligación de permanecer a disposición del órgano judicial y comunicar cambios de domicilio o paradero sí se conserva. El fallo, páginas 61 a 63, declara firme esta resolución de apelación: esa firmeza procesal no acredita los hechos ni representa una condena.
-
-## Juicio acordado y posiciones de las partes
-
-[Europa Press](https://www.europapress.es/nacional/noticia-juez-peinado-envia-nuevo-juicio-begona-gomez-presuntos-delitos-malversacion-trafico-influencias-20260921121357.html) y [RTVE](https://www.rtve.es/noticias/20260921/juez-peinado-abre-juicio-oral-contra-begona-gomez-por-presuntos-delitos-trafico-influencias-malversacion/17233341.shtml) informan de una nueva apertura de juicio oral de 21 de septiembre, adaptada al alcance fijado por la Audiencia. La acusación popular unificada dirigida por Hazte Oír pide trece años de prisión para Gómez y seis para Álvarez. Fiscalía y defensas solicitan la absolución. Las peticiones de prisión, multa y responsabilidad civil son pretensiones que deberá resolver el tribunal, no sanciones impuestas. No se ha verificado una fecha oficial de juicio ni sentencia al 15 de octubre de 2026; las previsiones periodísticas para 2027 no constituyen un señalamiento. Falta cotejar el texto original completo del auto de septiembre, por lo que la revisión permanece incompleta.
-
-La investigación sobre los contratos de Barrabés tiene un recorrido propio. La [información de 4 de agosto](https://www.libertaddigital.com/espana/2026-08-04/el-juez-peinado-autoriza-devolver-a-la-fiscalia-europea-un-expediente-de-barrabes-del-caso-begona-gomez-7445318/amp.html) identifica un auto de 27 de julio que acepta la avocación europea respecto del expediente Red.es 044/20-ED. [El País](https://elpais.com/espana/2026-08-04/el-juez-peinado-devuelve-a-la-fiscalia-europea-la-investigacion-a-barrabes-por-presunto-fraude-en-una-adjudicacion-de-redes.html?outputType=amp) también informa de esa remisión y de que Gómez no forma parte de esa pieza. No se extiende automáticamente ese traslado a todas las adjudicaciones ni se deduce una acusación de Gómez ante la Fiscalía Europea. Queda pendiente verificar íntegramente las resoluciones originales y el alcance posterior de cada investigación separada.
-
-## Cantidades y procedimientos distintos
-
-La página 38 del auto de apelación recoge la valoración de la UCM de 113.509,32 euros: 108.765,79 por contratación relacionada con el software y 4.743,53 por personal. Es la valoración que sostiene la universidad como perjudicada, no una cuantía declarada probada en sentencia. No se suma a presupuestos de contratos, aportaciones de patrocinadores, retribuciones de la asistente o multas solicitadas; tampoco se expresa como daño cero la ausencia de condena.
-
-El [comunicado del CGPJ de 28 de julio](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/En-Portada/El-CGPJ-acuerda-remitir-al-TSJ-de-Madrid-dos-diligencias-informativas-incoadas-al-magistrado-Juan-Carlos-Peinado-para-que-valore-si-pudo-incurrir-en-sendas-faltas-leves-de-desconsideracion-y-de-retraso) se refiere a diligencias informativas sobre el instructor y a propuestas de archivo de quejas. No es una resolución sobre la responsabilidad de las acusadas ni una sanción firme a Peinado. El [BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19944) acredita su jubilación con efectos de 27 de septiembre de 2026. Las controversias disciplinarias y otros litigios personales no alteran por sí mismos el resultado de la causa penal aquí descrita.

@@ -8,53 +8,38 @@ fechaFin: ''
 estadoPrincipal: Resultados mixtos
 recursoPendiente: Sin determinar
 firmeza: Sin determinar
-estado: activo
-descripcion: 'Azud investiga presuntas comisiones, regalos y contratos simulados a cambio de adjudicaciones y decisiones
-  urbanísticas en Valencia y otros municipios de la Comunitat Valenciana. La causa, abierta judicialmente en 2017,
-  se instruye en la plaza número 13 de la Sección de Instrucción del Tribunal de Instancia de Valencia, antes Juzgado
-  de Instrucción nº 13. La nota judicial sitúa su antecedente en una denuncia presentada por la Agencia Tributaria
-  ante la Fiscalía en 2016 contra el despacho del abogado José María Corbín Navarrete, cuñado de Rita Barberá.
+estado: Juicio oral abierto para 31 acusados, sin fecha; archivos individuales previos
+descripcion: |-
+  Azud investiga presuntas comisiones, regalos y contratos simulados a cambio de adjudicaciones y decisiones urbanísticas en Valencia y otros municipios de la Comunitat Valenciana. La causa, abierta judicialmente en 2017, se instruye en la plaza número 13 de la Sección de Instrucción del Tribunal de Instancia de Valencia, antes Juzgado de Instrucción nº 13. La nota judicial sitúa su antecedente en una denuncia presentada por la Agencia Tributaria ante la Fiscalía en 2016 contra el despacho del abogado José María Corbín Navarrete, cuñado de Rita Barberá.
 
+  La investigación abarca operaciones distintas. En Valencia se examinan la contratación de saneamiento adjudicada a una UTE de Acciona, operaciones del Grupo Axis de Jaime María Febrer Rovira, el PAI del Grao, la ayuda a domicilio y la llamada «operación colegios»: entrega de parcelas a Mediterránea de Actuaciones Integradas (MAI) a cambio de asumir una deuda municipal con congregaciones religiosas. La instrucción atribuye presuntas comisiones al exvicealcalde del PP Alfonso Grau Alonso, a Corbín y al exportavoz socialista Rafael Rubio Martínez, entre otros; Jorge Bellver Casaña, exconcejal del PP, continúa encausado por su intervención municipal y presuntos regalos. Son atribuciones indiciarias, no hechos establecidos por una sentencia penal.
 
-  La investigación abarca operaciones distintas. En Valencia se examinan la contratación de saneamiento adjudicada
-  a una UTE de Acciona, operaciones del Grupo Axis de Jaime María Febrer Rovira, el PAI del Grao, la ayuda a domicilio
-  y la llamada «operación colegios»: entrega de parcelas a Mediterránea de Actuaciones Integradas (MAI) a cambio
-  de asumir una deuda municipal con congregaciones religiosas. La instrucción atribuye presuntas comisiones al exvicealcalde
-  del PP Alfonso Grau Alonso, a Corbín y al exportavoz socialista Rafael Rubio Martínez, entre otros; Jorge Bellver
-  Casaña, exconcejal del PP, continúa encausado por su intervención municipal y presuntos regalos. Son atribuciones
-  indiciarias, no hechos establecidos por una sentencia penal.
+  En Xixona se investigan el PAI El Espartal, la adquisición de terrenos de la entonces alcaldesa del PP Rosa María Verdú Ramos y su familia y los gastos de su campaña de 2007 presuntamente pagados por empresas del promotor. También se examinan las gestiones del abogado José Luis Vera Llorens y del exdirectivo de Acuamed Joan Navarro Martínez para obtener recursos hídricos para ese desarrollo, y el supuesto pago de gastos electorales del PSPV-PSOE como contraprestación. Los archivos por prescripción de José María Cataluña y Enrique Gimeno, conocidos el 30 de julio de 2026, no equivalen a una absolución tras juicio ni cierran las atribuciones a Rubio, Vera o los demás encausados de esta rama. Otros investigados obtuvieron archivos al no quedar acreditada su participación. Las crónicas discrepan sobre el total de beneficiarios de aquellos autos —trece o quince— y no se dispone de sus originales para resolver la diferencia y delimitar todos los pronunciamientos.
 
+  El 3 de septiembre de 2026 se notificó el auto que acuerda continuar por procedimiento abreviado contra 38 personas, según el CGPJ. Concluye la instrucción y abre la fase intermedia, con traslado por diez días a las acusaciones para solicitar juicio oral, sobreseimiento o diligencias complementarias. No es un auto de apertura del juicio oral ni una condena. La resolución admitía reforma y apelación; el juzgado desestimó los recursos de reforma de las defensas, según la información publicada el 10 de noviembre, y no consta qué ha resuelto la Audiencia Provincial en apelación. La jueza admitió además una declaración voluntaria de Vera para septiembre; la prensa local informó de su comparecencia el día 16, en la que negó cobros en negro. El PP anunció el 18 de septiembre su retirada como acusación popular, lo que no puso fin al procedimiento.
 
-  En Xixona se investigan el PAI El Espartal, la adquisición de terrenos de la entonces alcaldesa del PP Rosa María
-  Verdú Ramos y su familia y los gastos de su campaña de 2007 presuntamente pagados por empresas del promotor. También
-  se examinan las gestiones del abogado José Luis Vera Llorens y del exdirectivo de Acuamed Joan Navarro Martínez
-  para obtener recursos hídricos para ese desarrollo, y el supuesto pago de gastos electorales del PSPV-PSOE como
-  contraprestación. Los archivos por prescripción de José María Cataluña y Enrique Gimeno, conocidos el 30 de julio
-  de 2026, no equivalen a una absolución tras juicio ni cierran las atribuciones a Rubio, Vera o los demás encausados
-  de esta rama. Otros investigados obtuvieron archivos al no quedar acreditada su participación. Las crónicas discrepan
-  sobre el total de beneficiarios de aquellos autos —trece o quince— y no se dispone de sus originales para resolver
-  la diferencia y delimitar todos los pronunciamientos.
+  El 18 de diciembre de 2026 se notificó el escrito de acusación de la Fiscalía Anticorrupción, de 305 páginas, que pide 43 años de prisión para Corbín, 25 para Febrer, 20 para Grau, 12 para Rubio, 9 para Montoro, 8 para Ferrando, 6 para Vera, Verdú y Doménech y 5 para Bellver. La titular de la plaza 13 abrió juicio oral contra 31 personas en un auto que Europa Press fecha el 17 de diciembre y que se conoció el día 21. Las defensas tienen diez días para presentar sus escritos y no hay fecha para la vista. Las tres hijas de Corbín figuran en ese auto como partícipes a título lucrativo, una responsabilidad civil y no penal. Son peticiones de la acusación: no hay sentencia en Azud. La fecha exacta del auto comunicado en septiembre no queda acreditada con la nota oficial; algunas crónicas lo fechan en agosto. Tampoco se ha acreditado el día exacto de incoación judicial en 2017. No se fija un daño público total: el efectivo investigado, las supuestas comisiones, los pagos electorales, los importes de contratos y los bienes intervenidos son categorías distintas que no pueden sumarse. La prisión provisional de varios investigados en 2019 y 2021 fue una medida cautelar, no una pena, y sus condenas o absoluciones en Taula, Clepsidra, Imelsa u otras causas no resuelven Azud.
 
+  ### Ámbitos de la investigación
 
-  El 3 de septiembre de 2026 se notificó el auto que acuerda continuar por procedimiento abreviado contra 38 personas,
-  según el CGPJ. Concluye la instrucción y abre la fase intermedia, con traslado por diez días a las acusaciones
-  para solicitar juicio oral, sobreseimiento o diligencias complementarias. No es un auto de apertura del juicio
-  oral ni una condena. La resolución admitía reforma y apelación; la prensa de septiembre documentó recursos de
-  las defensas, sin que se haya localizado su desenlace. La jueza admitió además una declaración voluntaria de Vera
-  para septiembre; la prensa local informó de su comparecencia el día 16, en la que negó cobros en negro. El PP
-  anunció el 18 de septiembre su retirada como acusación popular, lo que no puso fin al procedimiento.
+  Azud reúne contratos de servicios, operaciones urbanísticas y movimientos societarios. La actuación investigada de cada persona depende de la operación concreta. El saneamiento municipal y los pagos al despacho de Corbín se distinguen de las operaciones del Grupo Axis y de la trama de generación de efectivo atribuida a sociedades y empresarios. La operación colegios conecta a MAI, promotores, responsables municipales y personas vinculadas al PSPV por las comisiones que les atribuye la instrucción.
 
+  En El Espartal de Xixona se examinan la actuación de Rosa María Verdú y Francisco Doménech, las compras de terrenos familiares y la financiación de una campaña del PP. Las gestiones sobre agua ante Acuamed y los presuntos pagos de gastos electorales del PSPV constituyen otra parte de ese relato indiciario. El archivo de Cataluña y Gimeno por prescripción no es una absolución general de la rama socialista: Rubio, Vera y Navarro figuran entre los encausados en septiembre de 2026.
 
-  Al 15 de octubre de 2026 no se han localizado el auto íntegro de procedimiento abreviado, los escritos completos
-  de acusación ni una resolución de apertura de juicio oral, sentencia o constancia de firmeza de los autos. La
-  fecha exacta del auto comunicado en septiembre no queda acreditada con la nota oficial; algunas crónicas lo fechan
-  en agosto. Tampoco se ha acreditado el día exacto de incoación judicial en 2017. No se fija un daño público total:
-  el efectivo investigado, las supuestas comisiones, los pagos electorales, los importes de contratos y los bienes
-  intervenidos son categorías distintas que no pueden sumarse. La prisión provisional de varios investigados en
-  2019 y 2021 fue una medida cautelar, no una pena, y sus condenas o absoluciones en Taula, Clepsidra, Imelsa u
-  otras causas no resuelven Azud.'
-resumen: Presuntas comisiones urbanísticas y contractuales vinculadas a cargos del PP y del PSPV; procedimiento
-  abreviado para 38 personas, con recursos y eventual apertura de juicio sin desenlace confirmado.
+  ### Estado de las personas y del procedimiento
+
+  El auto de procedimiento abreviado comunicado el 3 de septiembre de 2026 situó a 38 personas en la fase intermedia. Entre ellas figuran Grau, Corbín, Febrer, Rubio, Bellver, Vera, Montoro, Ferrando, Verdú y Elum. También están las tres hijas de Corbín; María Asunción Corbín Barberá no debe confundirse con su madre María Asunción Barberá Nolla, fallecida durante la instrucción y cuya responsabilidad penal quedó extinguida.
+
+  Las atribuciones y los delitos del listado periodístico de encausados son indiciarios. La apertura de juicio oral de diciembre de 2026 alcanza a 31 de esas personas y no constituye una condena. La condición de investigado de Bellver fue confirmada en apelación en junio; su defensa pidió después un examen forense y la suspensión del procedimiento por razones de salud, que el juzgado rechazó al remitir esa comprobación al momento del juicio. Las condenas o absoluciones de estas personas en otras causas no resuelven las imputaciones de Azud.
+
+  Los archivos conocidos en julio tienen fundamentos distintos: prescripción para Cataluña y Gimeno y falta de participación acreditada para otros investigados. Sin los autos originales no se afirma su firmeza ni se resuelve la discrepancia periodística sobre el número total de personas afectadas.
+
+  ### Importes y medidas cautelares
+
+  La deuda con los colegios, el valor atribuido a parcelas, las supuestas comisiones, los gastos electorales y el efectivo generado por sociedades no son magnitudes equivalentes. No se ofrece una cifra agregada de daño público. La fianza de unos 631.000 euros exigida a Corbín y a su sociedad en el auto de apertura de juicio oral cubre las cuotas tributarias presuntamente defraudadas, y los 3.609.696 euros de comisiones que le atribuye la Fiscalía son una cifra de la acusación. Tampoco los fondos y bienes cuya gestión se encargó a la ORGA en 2025 constituyen un decomiso definitivo o una indemnización declarada en sentencia: la información disponible describe medidas patrimoniales durante la instrucción.
+
+  La prisión provisional acordada en 2019 y 2021 respondió a riesgos procesales. Las libertades posteriores no fueron archivos ni absoluciones, del mismo modo que aquellas prisiones no constituyeron penas.
+resumen: Presuntas comisiones urbanísticas y contractuales vinculadas a cargos del PP y del PSPV; juicio oral abierto en diciembre de 2026 contra 31 acusados, sin fecha de vista ni sentencia.
 lugar: Valencia (Comunitat Valenciana)
 tribunal:
   - Plaza nº 13 de la Sección de Instrucción del Tribunal de Instancia de Valencia (anterior Juzgado de Instrucción
@@ -65,42 +50,33 @@ implicados:
   - nombre: Alfonso Grau Alonso
     cargo: Exvicealcalde y concejal de Economía, Hacienda y Grandes Proyectos del Ayuntamiento de Valencia (1995-2015)
       y expresidente de AUMSA
-    rol: Incluido entre los 38 encausados por el auto de procedimiento abreviado comunicado en septiembre de 2026;
-      indicios de cohecho, prevaricación, malversación y blanqueo; en prisión provisional en 2021; sin condena acreditada
+    rol: Acusado en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. La Fiscalía pide 20 años de prisión por cohecho, blanqueo, asociación ilícita y malversación, entre otros delitos; en prisión provisional en 2021; sin condena acreditada
       en Azud. Las decisiones de otras causas no se trasladan a esta.
   - nombre: José María Corbín Navarrete
     cargo: Abogado, administrador de Corbín Abogados S.L.; cuñado de la exalcaldesa Rita Barberá
-    rol: Incluido entre los 38 encausados por el auto de procedimiento abreviado comunicado en septiembre de 2026;
-      presunto «conseguidor» de comisiones mediante contratos simulados
+    rol: Acusado en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. La Fiscalía pide 43 años de prisión por cohecho, delitos contra la Hacienda Pública, blanqueo, falsedad documental y asociación ilícita; presunto «conseguidor» de comisiones mediante contratos simulados
   - nombre: Jaime María Febrer Rovira
     cargo: Empresario y promotor inmobiliario, propietario del Grupo Axis
-    rol: Incluido entre los 38 encausados por el auto de procedimiento abreviado comunicado en septiembre de 2026;
-      presunto pagador y articulador de la trama
+    rol: Acusado en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. La Fiscalía pide 25 años de prisión; presunto pagador y articulador de la trama
   - nombre: Rafael Rubio Martínez
     cargo: Exportavoz del grupo municipal socialista y exsubdelegado del Gobierno en Valencia (PSOE)
-    rol: Incluido entre los 38 encausados por el auto de procedimiento abreviado comunicado en septiembre de 2026;
-      presuntos 300.000 euros en comisiones por no fiscalizar la «operación colegios»
+    rol: Acusado en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. La Fiscalía pide 12 años de prisión por cohecho y blanqueo; presuntos 300.000 euros en comisiones por no fiscalizar la «operación colegios»
   - nombre: Jorge Bellver Casaña
     cargo: Exconcejal de Valencia, con responsabilidades en Urbanismo; exdiputado autonómico; director general
       de Transparencia del Consell cuando puso el cargo a disposición en junio de 2026
-    rol: Investigado y encausado en el procedimiento abreviado comunicado en septiembre de 2026 por presuntos cohecho,
-      prevaricación y tráfico de influencias. La Audiencia confirmó su condición de investigado, según noticias
-      de junio. Puso su cargo a disposición el 10 de junio; no se ha acreditado aquí la fecha del cese formal. Su
-      defensa pidió un examen forense por razones de salud, según la prensa de septiembre; no consta su resolución.
+    rol: Acusado en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. La Fiscalía pide 5 años de prisión por cohecho. La Audiencia confirmó su condición de investigado, según noticias
+      de junio. Puso su cargo a disposición el 10 de junio; no se ha acreditado aquí la fecha del cese formal. El juzgado rechazó suspender el procedimiento por sus razones de salud y remitió esa comprobación al momento del juicio.
   - nombre: José Luis Vera Llorens
     cargo: Abogado, exjefe de los servicios jurídicos de la empresa pública Divalterra
-    rol: Incluido entre los 38 encausados por el auto de procedimiento abreviado comunicado en septiembre de 2026;
-      presunto intermediario de comisiones vinculado al PSPV-PSOE; presuntas gestiones en Acuamed para El Espartal
+    rol: Acusado en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. La Fiscalía pide 6 años de prisión por cohecho continuado y falsedad; presunto intermediario de comisiones vinculado al PSPV-PSOE; presuntas gestiones en Acuamed para El Espartal
       y otras operaciones. La prensa informó de que negó cobros en negro en su declaración voluntaria del 16 de
       septiembre de 2026. No se le extiende el archivo de Cataluña y Gimeno.
   - nombre: Federico Ferrando Giner
     cargo: Empresario, socio fundador de Gesfesa y consejero de Mediterránea de Actuaciones Integradas
-    rol: Incluido entre los 38 encausados por el auto de procedimiento abreviado comunicado en septiembre de 2026;
-      presunta participación en la «operación colegios»
+    rol: Acusado en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. La Fiscalía pide 8 años de prisión; presunta participación en la «operación colegios»
   - nombre: Mónica Montoro Soriano
     cargo: Empresaria, consejera de Mediterránea de Actuaciones Integradas y del Grupo Nueva Esfera
-    rol: Incluida entre los 38 encausados por el auto de procedimiento abreviado comunicado en septiembre de 2026;
-      presunto diseño de la tabla de costes con comisiones
+    rol: Acusada en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. La Fiscalía pide 9 años de prisión; presunto diseño de la tabla de costes con comisiones
   - nombre: José María Cataluña
     cargo: Exsecretario de Finanzas del PSPV-PSOE
     rol: Archivo por prescripción de las imputaciones relativas a los hechos electorales y contractuales examinados
@@ -108,12 +84,10 @@ implicados:
       todos los encausados vinculados al PSPV. Sin original del auto ni firmeza acreditada.
   - nombre: Rosa María Verdú Ramos
     cargo: Exalcaldesa de Xixona (PP)
-    rol: Incluida entre los 38 encausados por el auto de procedimiento abreviado comunicado en septiembre de 2026;
-      presuntos cohecho, prevaricación y tráfico de influencias en el PAI El Espartal
+    rol: Acusada en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. La Fiscalía pide 6 años de prisión por cohecho y 10 de inhabilitación por prevaricación en el PAI El Espartal
   - nombre: Diego Daniel Elum Macias
     cargo: Abogado, administrador de Delum Abogados S.L.
-    rol: Incluido entre los 38 encausados por el auto de procedimiento abreviado comunicado en septiembre de 2026;
-      presunto intermediario de Acciona y firmante de contratos simulados
+    rol: Acusado en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. Presunto intermediario de Acciona y firmante de contratos simulados
   - nombre: María Asunción Barberá Nolla
     cargo: Hermana y jefa de gabinete de la exalcaldesa Rita Barberá y esposa de José María Corbín
     rol: Investigada durante la instrucción como supuesta beneficiaria de fondos; falleció en 2023. Su responsabilidad
@@ -126,29 +100,29 @@ implicados:
       otras causas.
   - nombre: Joan Navarro Martínez
     cargo: Exdirector de Relaciones Institucionales de Acuamed
-    rol: Incluido en el procedimiento abreviado comunicado en septiembre de 2026. La instrucción le atribuye presunta
+    rol: Acusado en el auto de apertura de juicio oral conocido el 21 de diciembre de 2026. La instrucción le atribuye presunta
       intermediación en el acuerdo de recursos hídricos de El Espartal, según el listado de encausados publicado
       por EFE; sin condena acreditada.
   - nombre: Francisco Doménech Asensi
     cargo: Exconcejal del PP en Xixona
-    rol: Incluido en el procedimiento abreviado de 2026 por presuntos cohecho y prevaricación en El Espartal; la
+    rol: Incluido en el procedimiento abreviado de septiembre de 2026. La Fiscalía pide 6 años de prisión por cohecho y 10 de inhabilitación por prevaricación en El Espartal; la
       instrucción le atribuye exigencias sobre la inclusión y venta de terrenos familiares. No consta condena en
       Azud.
   - nombre: María José Corbín Barberá
     cargo: Hija de José María Corbín Navarrete y María Asunción Barberá Nolla; sobrina de Rita Barberá
-    rol: Incluida entre los 38 encausados en 2026 por presunto blanqueo derivado de fondos recibidos de su padre,
-      según el listado de EFE. La defensa niega indicios penales y plantea, en su caso, una participación a título
-      lucrativo. No consta condena ni resolución de esos recursos.
+    rol: Incluida entre los 38 encausados de septiembre de 2026 por presunto blanqueo de fondos recibidos de su padre.
+      El auto de apertura de juicio oral de diciembre la considera partícipe a título lucrativo, una responsabilidad
+      civil y no penal. Sin condena.
   - nombre: María Rita Corbín Barberá
     cargo: Hija de José María Corbín Navarrete y María Asunción Barberá Nolla; sobrina de Rita Barberá
-    rol: Incluida entre los 38 encausados en 2026 por presunto blanqueo derivado de fondos recibidos de su padre,
-      según el listado de EFE. La defensa niega indicios penales y plantea, en su caso, una participación a título
-      lucrativo. No consta condena ni resolución de esos recursos.
+    rol: Incluida entre los 38 encausados de septiembre de 2026 por presunto blanqueo de fondos recibidos de su padre.
+      El auto de apertura de juicio oral de diciembre la considera partícipe a título lucrativo, una responsabilidad
+      civil y no penal. Sin condena.
   - nombre: María Asunción Corbín Barberá
     cargo: Hija de José María Corbín Navarrete y María Asunción Barberá Nolla; sobrina de Rita Barberá
-    rol: Incluida entre los 38 encausados en 2026 por presunto blanqueo derivado de fondos recibidos de su padre,
-      según el listado de EFE. La defensa niega indicios penales y plantea, en su caso, una participación a título
-      lucrativo. No consta condena ni resolución de esos recursos.
+    rol: Incluida entre los 38 encausados de septiembre de 2026 por presunto blanqueo de fondos recibidos de su padre.
+      El auto de apertura de juicio oral de diciembre la considera partícipe a título lucrativo, una responsabilidad
+      civil y no penal. Sin condena.
 tags:
   - corrupción
   - cohecho
@@ -161,8 +135,7 @@ tags:
   - corrupción urbanística
   - financiación irregular
 impactoSocial: Azud afecta a la fiscalización de contratos y decisiones urbanísticas de varias administraciones
-  y a las relaciones entre promotores, cargos del PP y personas vinculadas al PSPV-PSOE. La fase intermedia de 2026
-  mantiene abiertas atribuciones contra 38 personas, con archivos individuales de alcance diferente. Las medidas
+  y a las relaciones entre promotores, cargos del PP y personas vinculadas al PSPV-PSOE. El juicio oral abierto en diciembre de 2026 afecta a 31 acusados, tras archivos individuales de alcance diferente. Las medidas
   sobre personas y patrimonios no anticipan la responsabilidad que deba decidir un eventual juicio.
 documentos: []
 cronologia:
@@ -392,24 +365,39 @@ cronologia:
       - https://www.elmundo.es/comunidad-valenciana/2026/09/18/6aad3fa6fdddffb9648b4596.html
     type: resumen
     relevancia: media
+  - fecha: '2026-11-10'
+    titulo: Se conoce el rechazo de los recursos contra el procedimiento abreviado
+    descripcion: El Español informa de que el juez sustituto de la plaza 13 desestima los recursos de Corbín, Grau,
+      Febrer, Vera y otros investigados, a petición de la Fiscalía. También rechaza la suspensión solicitada por
+      la defensa de Bellver por razones de salud. La fecha es la de publicación; no consta la decisión de la Audiencia
+      Provincial en apelación.
+    urls:
+      - https://www.elespanol.com/valencia/20261110/juzgado-caso-azud-desestima-recursos-cunado-rita-barbera-exvicealcalde-valencia/1003744451549_0.html
+    type: recurso
+    relevancia: media
+  - fecha: '2026-12-18'
+    titulo: La Fiscalía Anticorrupción pide 43 años de prisión para Corbín y 20 para Grau
+    descripcion: El escrito de acusación, de 305 páginas, pide además 25 años para Jaime Febrer, 12 para Rafael
+      Rubio, 9 para Mónica Montoro, 8 para Federico Ferrando, 6 para José Luis Vera, Rosa María Verdú y Francisco
+      Doménech y 5 para Jorge Bellver. Atribuye a Corbín 3.609.696 euros en comisiones de empresas adjudicatarias
+      y a Grau un mínimo de 802.924,12 euros. Son peticiones y cifras de la acusación, no hechos probados.
+    urls:
+      - https://www.elespanol.com/valencia/20261218/anticorrupcion-pide-anos-carcel-cunado-rita-barbera-exvicealcalde-valencia/1003744500172_0.html
+      - https://www.esdiario.com/comunidad-valenciana/valencia/261218/206041/anticorrupcion-pide-43-anos-carcel-cunado-rita-barbera-caso-azud.html
+      - https://www.eldebate.com/espana/comunidad-valenciana/20261219/regalos-navidad-loteria-chale-rita-claves-acusacion-caso-azud_493533.html
+      - https://alicanteplaza.es/alicanteplaza/alacanti/caso-azud-la-fiscalia-pide-seis-anos-de-prision-para-rosa-maria-verdu-y-francisco-domenech-por-la-operacion-urbanistica-de-xixona
+    type: imputación
+    relevancia: alta
+  - fecha: '2026-12-21'
+    titulo: Se conoce la apertura de juicio oral contra 31 acusados
+    descripcion: La titular de la plaza 13 abre juicio oral contra Corbín, Grau, Bellver, Rubio y otras 27 personas
+      y da diez días a las defensas para presentar sus escritos. Considera partícipes a título lucrativo a las tres
+      hijas de Corbín y a otras seis personas físicas o jurídicas, y exige fianzas por unos 631.000 euros a Corbín
+      y su sociedad y por 41.458 euros a Grau, Febrer, Montoro y Ferrando. Europa Press fecha el auto el 17 de diciembre.
+      No hay fecha para el juicio.
+    urls:
+      - https://www.ultimahora.es/noticias/comunidades/2026/12/21/2774577/jueza-abre-juicio-oral-por-caso-azud-presunta-trama-mordidas-ayuntamiento-valencia.html
+      - https://www.eldiario.es/comunitat-valenciana/valencia/juzgado-caso-azud-exige-cunado-rita-barbera-fianza-631-000-euros-presunto-fraude-hacienda_1_13752058.html
+    type: juicio
+    relevancia: alta
 ---
-
-## Ámbitos de la investigación
-
-Azud reúne contratos de servicios, operaciones urbanísticas y movimientos societarios. La actuación investigada de cada persona depende de la operación concreta. El saneamiento municipal y los pagos al despacho de Corbín se distinguen de las operaciones del Grupo Axis y de la trama de generación de efectivo atribuida a sociedades y empresarios. La operación colegios conecta a MAI, promotores, responsables municipales y personas vinculadas al PSPV por las comisiones que les atribuye la instrucción.
-
-En El Espartal de Xixona se examinan la actuación de Rosa María Verdú y Francisco Doménech, las compras de terrenos familiares y la financiación de una campaña del PP. Las gestiones sobre agua ante Acuamed y los presuntos pagos de gastos electorales del PSPV constituyen otra parte de ese relato indiciario. El archivo de Cataluña y Gimeno por prescripción no es una absolución general de la rama socialista: Rubio, Vera y Navarro figuran entre los encausados en septiembre de 2026.
-
-## Estado de las personas y del procedimiento
-
-El auto de procedimiento abreviado comunicado el 3 de septiembre de 2026 sitúa a 38 personas en la fase intermedia. Entre ellas figuran Grau, Corbín, Febrer, Rubio, Bellver, Vera, Montoro, Ferrando, Verdú y Elum. También están las tres hijas de Corbín; María Asunción Corbín Barberá no debe confundirse con su madre María Asunción Barberá Nolla, fallecida durante la instrucción y cuya responsabilidad penal quedó extinguida.
-
-Las atribuciones y los delitos del listado periodístico de encausados son indiciarios. No consta sentencia en Azud ni apertura de juicio oral localizada al 15 de octubre de 2026. La prensa documenta recursos contra el auto y una declaración voluntaria de Vera, pero no su desenlace. La condición de investigado de Bellver fue confirmada en apelación en junio; su defensa solicitó posteriormente un examen forense, cuya resolución no consta. Las condenas o absoluciones de estas personas en otras causas no resuelven las imputaciones de Azud.
-
-Los archivos conocidos en julio tienen fundamentos distintos: prescripción para Cataluña y Gimeno y falta de participación acreditada para otros investigados. Sin los autos originales no se afirma su firmeza ni se resuelve la discrepancia periodística sobre el número total de personas afectadas.
-
-## Importes y medidas cautelares
-
-La deuda con los colegios, el valor atribuido a parcelas, las supuestas comisiones, los gastos electorales y el efectivo generado por sociedades no son magnitudes equivalentes. No se ofrece una cifra agregada de daño público. Tampoco los fondos y bienes cuya gestión se encargó a la ORGA en 2025 constituyen un decomiso definitivo o una indemnización declarada en sentencia: la información disponible describe medidas patrimoniales durante la instrucción.
-
-La prisión provisional acordada en 2019 y 2021 respondió a riesgos procesales. Las libertades posteriores no fueron archivos ni absoluciones, del mismo modo que aquellas prisiones no constituyeron penas.
